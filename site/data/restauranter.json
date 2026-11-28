@@ -164,5 +164,35 @@
     "web": "https://camposteria.no/",
     "webLabel": "camposteria.no",
     "extra": "Bestill bord på telefon 22 44 44 44 eller 924 32 222, eller via nettsiden. Reduserer du antall gjester mindre enn 48 timer før, kan det bli gebyr."
+  },
+  {
+    "id": "palace-grill",
+    "name": "Palace Grill",
+    "kind": "Bar og gourmetrestaurant",
+    "cat": "Restaurant",
+    "area": "Frogner",
+    "awning": [
+      "#3a1f1a",
+      "#d9a441",
+      "#3a1f1a"
+    ],
+    "wall": "#efe2d2",
+    "motif": "dining",
+    "desc": "Ikonisk bar og liten gourmetrestaurant ved Solli plass, med stor personlighet og egen stemning. Menyen er en tirettersmeny som skifter hver dag etter kokkenes humør og hvilke råvarer som finnes, og den kan tilpasses til en mengde som passer deg. Bare sju bord og 24 stoler, så bordbestilling er nødvendig.",
+    "labels": [
+      "Bordbestilling"
+    ],
+    "tags": [
+      "Tirettersmeny",
+      "Dagens meny",
+      "Bar",
+      "Sju bord"
+    ],
+    "address": "Solligata 2, 0254 Oslo",
+    "phone": "23 13 11 40",
+    "web": "https://www.palacegrill.no/",
+    "webLabel": "palacegrill.no",
+    "extra": "Stengt i sommerferien (midten av juli til begynnelsen av august), i jula og i påsken.",
+    "note": "Restaurantens egen nettside kunne ikke leses i detalj. Beskrivelsen er fra VisitOslo. Åpningstider er ikke bekreftet."
   }
 ]
