@@ -478,5 +478,39 @@
     "webLabel": "oslosferskeste.no",
     "extra": "Bestillingsfrist onsdag ved midnatt. De fleste varer har minstebestilling på 5 kg eller 5 stk. Du kan også hente fra båt ved kaia. Telefonen er åpen alle dager 9–18.",
     "note": "Drives av Vippetangen Fisk & Kolonial AS."
+  },
+  {
+    "id": "fenaknoken",
+    "name": "Fenaknoken",
+    "kind": "Norsk tradisjonsmat",
+    "cat": "Mat",
+    "area": "Sentrum",
+    "awning": [
+      "#7a2e1f",
+      "#f4e3c1",
+      "#7a2e1f"
+    ],
+    "wall": "#f4e9d8",
+    "motif": "deli",
+    "desc": "Spesialbutikk for tradisjonell norsk mat i Oslo sentrum, med kjøtt og fisk knyttet til norsk matkultur og mattradisjoner. Utvalget omtales blant annet med elg, rein og spekemat, og butikken fører brunost fra flere produsenter.",
+    "labels": [
+      "Spekemat",
+      "Vilt",
+      "Sjømat",
+      "Norsk tradisjonsmat"
+    ],
+    "tags": [
+      "Fenalår",
+      "Spekemat",
+      "Elg og rein",
+      "Brunost"
+    ],
+    "address": "Tordenskiolds gate 12, 0160 Oslo",
+    "hours": "Ikke bekreftet",
+    "phone": "22 42 34 57",
+    "email": "post@fenaknoken.no",
+    "web": "https://www.facebook.com/Fenaknok/",
+    "webLabel": "Facebook",
+    "note": "Butikkens egen nettside (fenaknoken.no) svarte ikke, og Facebook-siden kunne ikke leses. Opplysningene kommer fra VisitOslo, In Your Pocket og Afar. Yelp og OpenStreetMap oppgir man–fre 10–17 og lør 10–16, men det er ikke bekreftet av butikken."
   }
 ]
