@@ -331,5 +331,42 @@
     "webLabel": "lillecocodille.no",
     "extra": "Tar imot pent brukt tøy og sko til kommisjonssalg i åpningstiden, helst nyvasket merketøy. Akkurat nå tas det bare imot sesongklær og -sko.",
     "note": "Nettsiden sier at butikken er stengt til og med 4. januar. Ligger på Stabekk i Bærum, like utenfor Oslo."
+  },
+  {
+    "id": "frognerspecial",
+    "name": "FrognerSpecial",
+    "kind": "Ostebutikk, delikatesser og catering",
+    "cat": "Mat",
+    "area": "Frogner",
+    "awning": [
+      "#2b3a67",
+      "#ffffff",
+      "#c8102e"
+    ],
+    "wall": "#eef0f7",
+    "motif": "cheese",
+    "desc": "Ostebutikk med norske og franske oster, tilbehør, kjøtt og spekemat. Egen kokk lager hverdagsmat og catering. Butikken holder også ostekurs og grillkurs, og arrangerer pop-up-restaurant og andre kvelder.",
+    "labels": [
+      "Ost",
+      "Spekemat",
+      "Catering",
+      "Kurs",
+      "Gaver",
+      "Åpent søndag"
+    ],
+    "tags": [
+      "Norske og franske oster",
+      "Spekemat",
+      "Hverdagsmat",
+      "Sjokolade",
+      "Champagnepakker",
+      "Gavekort"
+    ],
+    "address": "Bygdøy allé 56B, 0265 Oslo",
+    "hours": "Man–tir 10–17, ons–fre 10–18, lør–søn 10–16",
+    "phone": "95 91 26 23",
+    "web": "https://www.frognerspecial.com/",
+    "webLabel": "frognerspecial.com",
+    "extra": "Catering bestilles på nettsiden. Ligger i samme bygård som Fjelberg Fisk & Vilt."
   }
 ]
