@@ -368,5 +368,38 @@
     "web": "https://www.frognerspecial.com/",
     "webLabel": "frognerspecial.com",
     "extra": "Catering bestilles på nettsiden. Ligger i samme bygård som Fjelberg Fisk & Vilt."
+  },
+  {
+    "id": "ostebutikken",
+    "name": "Ostebutikken",
+    "kind": "Delikatesse og bistro",
+    "cat": "Mat",
+    "area": "Grünerløkka",
+    "awning": [
+      "#d9a400",
+      "#14202e",
+      "#d9a400"
+    ],
+    "wall": "#fbf3d9",
+    "motif": "cheese",
+    "desc": "Delikatesse og bistro i Thorvald Meyers gate på Grünerløkka. Har åpent om kvelden, med kjøkken til 21.30.",
+    "labels": [
+      "Ost",
+      "Servering",
+      "Bordbestilling",
+      "Åpent søndag"
+    ],
+    "tags": [
+      "Delikatesse",
+      "Bistro"
+    ],
+    "address": "Thorvald Meyers gate 27, 0555 Oslo",
+    "hours": "Man–fre 16–23, lør 13–23, søn 16–22. Kjøkkenet stenger 21.30 (søndag 21).",
+    "phone": "22 37 80 65",
+    "email": "post@ostebutikken.com",
+    "web": "https://ostebutikken.com/",
+    "webLabel": "ostebutikken.com",
+    "extra": "Bestill bord på e-post til post@ostebutikken.com. Menyen ligger som PDF på nettsiden.",
+    "note": "Nettsiden beskriver ikke konseptet, og sier ikke om du kan kjøpe ost med hjem."
   }
 ]
