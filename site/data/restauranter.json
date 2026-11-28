@@ -101,5 +101,34 @@
     "webLabel": "blanche.no",
     "booking": "https://booking.resdiary.com/widget/Standard/BrasserieBlanche/48185",
     "extra": "Chambre séparée for 20–70 gjester."
+  },
+  {
+    "id": "vadio",
+    "name": "Vadio Restaurante & Bar",
+    "sign": "Vadio",
+    "kind": "Portugisisk restaurant og bar",
+    "cat": "Restaurant",
+    "area": "Briskeby",
+    "awning": [
+      "#0b5e3c",
+      "#ffffff",
+      "#c8102e"
+    ],
+    "wall": "#f1ebe1",
+    "motif": "dining",
+    "desc": "Restaurant og bar drevet av tre venner som har kokket på noen av verdens beste kjøkken. Konseptet feirer portugisisk kultur, sjel og mat, inspirert av mennesker, minner og opplevelser hjemmefra. Navnet betyr vagabond, reisende, regelbryter og fri sjel.",
+    "labels": [
+      "Bordbestilling"
+    ],
+    "tags": [
+      "Portugisisk",
+      "Restaurant og bar"
+    ],
+    "address": "Briskebyveien 26a, Oslo",
+    "email": "hello@vadio-oslo.com",
+    "web": "https://www.vadio-oslo.com/",
+    "webLabel": "vadio-oslo.com",
+    "booking": "https://www.vadio-oslo.com/book",
+    "note": "Nettsiden oppgir ikke åpningstider eller telefon."
   }
 ]
