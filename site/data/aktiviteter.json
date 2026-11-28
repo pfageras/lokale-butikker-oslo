@@ -666,5 +666,333 @@
     "eventsNote": "Blås egen side viste ikke programmet. Listen er satt sammen fra Ticketmaster, Songkick, Jambase og Bandsintown, og er ikke nødvendigvis komplett.",
     "eventsUpdated": "2026-11-28",
     "note": "Nettsiden oppgir ikke telefon eller e-post på forsiden. Se kontaktsiden: blaaoslo.no/kontakt-oss."
+  },
+  {
+    "id": "cosmopolite",
+    "name": "Cosmopolite",
+    "kind": "Konsertscene for jazz og verdensmusikk",
+    "cat": "Konserter",
+    "area": "Torshov",
+    "awning": [
+      "#b8452f",
+      "#f6e7c8",
+      "#b8452f"
+    ],
+    "wall": "#f3e9dc",
+    "motif": "stage",
+    "desc": "Oslos scene for jazz, verdensmusikk og alt som ligger mellom, i den gamle Soria Moria-kinoen fra 1928 på Torshov. Startet av Miloud Guiderk i 1992 på Majorstuen, og har holdt til her siden 2008. Hovedsalen tar 750 stående eller 550 sittende, og klubbscenen Belleville rundt 200. Arrangerer Djangofestivalen hver januar.",
+    "tags": [
+      "Jazz",
+      "Verdensmusikk",
+      "Soul",
+      "Belleville klubbscene"
+    ],
+    "address": "Vogts gate 64, 0477 Oslo",
+    "web": "https://cosmopolite.no/",
+    "webLabel": "cosmopolite.no",
+    "events": [
+      {
+        "date": "2026-11-29",
+        "title": "Stacey Kent"
+      },
+      {
+        "date": "2026-12-06",
+        "time": "12:00",
+        "title": "CosmopoLITEN: Du og jeg og vi 2-3-4 (for barn)"
+      },
+      {
+        "date": "2026-12-06",
+        "time": "20:00",
+        "title": "The Harlem Spirit of Gospel by Anthony Morgan",
+        "genres": [
+          "Gospel"
+        ]
+      },
+      {
+        "date": "2026-12-12",
+        "time": "19:00",
+        "title": "Hanne Leland – All I Want for Christmas Is Pop",
+        "genres": [
+          "Pop",
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-12",
+        "time": "20:00",
+        "title": "ULD (utsolgt)",
+        "genres": [
+          "Folk"
+        ]
+      },
+      {
+        "date": "2026-12-13",
+        "time": "19:00",
+        "title": "Oslo Hit Ensemble – julekonsert",
+        "genres": [
+          "Pop",
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-15",
+        "title": "The Organ Club: Julespesial",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-16",
+        "title": "Vokalgruppen Host – Julileumskonsert",
+        "genres": [
+          "Pop",
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-16",
+        "time": "21:00",
+        "title": "Verdens beste show 3",
+        "genres": [
+          "Humor"
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "time": "19:00",
+        "title": "The Source: of Christmas (utsolgt)",
+        "genres": [
+          "Jazz",
+          "Jul"
+        ],
+        "url": "https://cosmopolite.no/en/program/cosmopolite/2026/december/source-christmas-0"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "19:00",
+        "title": "The Source: of Christmas",
+        "genres": [
+          "Jazz",
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "title": "The Switch med venner: Jul på Torshov",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2027-01-09",
+        "title": "ELVIS – For en dag",
+        "genres": [
+          "Rock"
+        ]
+      },
+      {
+        "date": "2027-01-21",
+        "title": "Djangofestivalen 2027 (21.–23. januar)"
+      },
+      {
+        "date": "2027-03-18",
+        "title": "Orchestra Baobab"
+      },
+      {
+        "date": "2027-04-02",
+        "title": "MARIAM: Amadou & Mariam"
+      }
+    ],
+    "eventsMore": {
+      "text": "Hele programmet",
+      "url": "https://cosmopolite.no/program"
+    },
+    "eventsNote": "Cosmopolites egen side kunne ikke leses direkte. Listen er satt sammen fra programsiden slik søkemotoren viser den, Songkick, VisitOslo, Hva skjer i Oslo og Teaterfabrikken. Sjanger er Cosmopolites egne tagger.",
+    "eventsUpdated": "2026-11-28"
+  },
+  {
+    "id": "det-andre-teatret",
+    "name": "Det Andre Teatret",
+    "sign": "Det Andre Teatret",
+    "kind": "Improteater",
+    "cat": "Standup",
+    "area": "Torshov",
+    "awning": [
+      "#e4572e",
+      "#ffffff",
+      "#e4572e"
+    ],
+    "wall": "#fbe9e1",
+    "motif": "stage",
+    "desc": "Norges største improteater, med egen teaterbar og uteservering. Forestillingene er improvisert, og teatret holder også improkurs, workshops, barneforestillinger og firmaarrangementer.",
+    "tags": [
+      "Impro",
+      "Teaterbar",
+      "Improkurs"
+    ],
+    "address": "Ivan Bjørndals gate 28, 0472 Oslo",
+    "email": "hei@detandreteatret.no",
+    "web": "https://detandreteatret.no/",
+    "webLabel": "detandreteatret.no",
+    "events": [
+      {
+        "date": "2026-11-28",
+        "time": "13:00",
+        "title": "Fantasikontoret",
+        "url": "https://detandreteatret.no/forestillinger/fantasikontoret?spilletid=181918"
+      },
+      {
+        "date": "2026-11-28",
+        "time": "19:00",
+        "title": "Jævla klassiker",
+        "url": "https://detandreteatret.no/forestillinger/jævla-klassiker?spilletid=183660"
+      },
+      {
+        "date": "2026-11-28",
+        "time": "22:00",
+        "title": "Olli Wermskogs Improvors",
+        "url": "https://detandreteatret.no/forestillinger/olli-wermskogs-improvors?spilletid=181302"
+      },
+      {
+        "date": "2026-12-02",
+        "time": "19:30",
+        "title": "Maestro Impro",
+        "url": "https://detandreteatret.no/forestillinger/maestro-impro?spilletid=178643"
+      },
+      {
+        "date": "2026-12-03",
+        "time": "19:00",
+        "title": "Tre nøtter til HVEM?!",
+        "url": "https://detandreteatret.no/forestillinger/tre-nøtter-til-who?spilletid=194212"
+      },
+      {
+        "date": "2026-12-04",
+        "time": "19:00",
+        "title": "Tre nøtter til HVEM?! (premiere)",
+        "url": "https://detandreteatret.no/forestillinger/tre-nøtter-til-who?spilletid=184445"
+      },
+      {
+        "date": "2026-12-04",
+        "time": "21:00",
+        "title": "Juleimpro",
+        "url": "https://detandreteatret.no/forestillinger/late-night-juleimpro?spilletid=185427"
+      },
+      {
+        "date": "2027-01-12",
+        "time": "19:00",
+        "title": "Tirsdagsimpro",
+        "url": "https://detandreteatret.no/forestillinger/tirsdagsimpro?spilletid=190715"
+      },
+      {
+        "date": "2027-01-13",
+        "time": "19:00",
+        "title": "Instant Broadway",
+        "url": "https://detandreteatret.no/forestillinger/instant-broadway?spilletid=190150"
+      }
+    ],
+    "eventsMore": {
+      "text": "Hele programmet",
+      "url": "https://detandreteatret.no/program"
+    },
+    "eventsNote": "Fra teatrets egen nettside.",
+    "eventsUpdated": "2026-11-28",
+    "note": "Teatret driver med impro, ikke standup."
+  },
+  {
+    "id": "latter",
+    "name": "Latter",
+    "kind": "Standup og humorscene",
+    "cat": "Standup",
+    "area": "Aker Brygge",
+    "awning": [
+      "#f2c14e",
+      "#14202e",
+      "#f2c14e"
+    ],
+    "wall": "#fbf3dc",
+    "motif": "stage",
+    "desc": "Underholdningshus på Aker Brygge med standup, humorforestillinger, restaurant og bar. Slagordet er «Spis, drikk og vær glad på Latter». Drives av Stand Up Norge AS, en del av All Things Live.",
+    "tags": [
+      "Standup",
+      "Humorforestillinger",
+      "Restaurant og bar"
+    ],
+    "address": "Holmens gate 1, 0250 Oslo",
+    "phone": "23 11 88 00",
+    "email": "mail@latter.no",
+    "web": "https://www.latter.no/",
+    "webLabel": "latter.no",
+    "events": [
+      {
+        "date": "2026-11-28",
+        "time": "17:00",
+        "title": "Finn tre feil",
+        "url": "https://latter.no/forestillinger/finn-tre-feil?date=2026-11-28&locationId=2650"
+      },
+      {
+        "date": "2026-11-28",
+        "time": "18:30",
+        "title": "Alle gode ting er tre",
+        "url": "https://latter.no/forestillinger/alle-gode-ting-er-tre?date=2026-11-28&locationId=2650"
+      },
+      {
+        "date": "2026-11-28",
+        "time": "19:00",
+        "title": "Finn tre feil (utsolgt)",
+        "url": "https://latter.no/forestillinger/finn-tre-feil?date=2026-11-28&locationId=2650"
+      },
+      {
+        "date": "2026-11-28",
+        "time": "20:30",
+        "title": "Standup på Latter (utsolgt)",
+        "url": "https://latter.no/forestillinger/stand-up-på-klubbscenen-3?date=2026-11-28&locationId=2650"
+      },
+      {
+        "date": "2026-12-06",
+        "title": "Jula er nær – en julekonsert",
+        "url": "https://latter.no/forestillinger/jula-er-nær-en-julekonsert?date=2026-12-06"
+      },
+      {
+        "date": "2027-01-21",
+        "title": "Ringrev (21.–30. januar)",
+        "url": "https://latter.no/forestillinger/ringrev?date=2027-01-21"
+      },
+      {
+        "date": "2027-01-21",
+        "title": "Verdens beste jenter (fra 21. januar)",
+        "url": "https://latter.no/forestillinger/verdens-beste-jenter"
+      },
+      {
+        "date": "2027-01-28",
+        "title": "Fire bokstaver",
+        "url": "https://latter.no/forestillinger/fire-bokstaver?date=2027-01-28"
+      },
+      {
+        "date": "2027-01-30",
+        "title": "Treretters (30. januar–13. mars)",
+        "url": "https://latter.no/forestillinger/treretters?date=2027-01-15"
+      },
+      {
+        "date": "2027-02-04",
+        "title": "BitterSweet",
+        "url": "https://latter.no/forestillinger/bitter-sweet?date=2027-02-04"
+      },
+      {
+        "date": "2027-02-16",
+        "title": "Micky Overman – EU Tour 2027",
+        "url": "https://latter.no/forestillinger/micky-overman-eu-tour-2027?date=2027-02-16"
+      },
+      {
+        "date": "2027-02-17",
+        "title": "Patrick Spicer – EU Tour 2027",
+        "url": "https://latter.no/forestillinger/patrick-spicer-eu-tour-2027?date=2027-02-17"
+      }
+    ],
+    "eventsMore": {
+      "text": "Hele programmet",
+      "url": "https://www.latter.no/"
+    },
+    "eventsNote": "Fra Latters egen nettside. Forestillinger med lang spilleperiode står med første dato. Forestillinger som allerede går (som Lykkelig deprimert og Dr. Bergland) er ikke med.",
+    "eventsUpdated": "2026-11-28"
   }
 ]

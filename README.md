@@ -69,6 +69,8 @@ Hold listen kort – bruk bare disse:
 - Restauranter: Bordbestilling, Private selskaper, Åpent søndag
 - Aktiviteter: Storskjerm, Quiz, Åpent søndag
 
+Farger: merker og sjangre får farge fra `GENRE_COLORS` øverst i `assets/app.js`. Nye verdier uten egen farge får en fast farge fra paletten.
+
 Beskrivende detaljer (merkevarer, retter osv.) hører hjemme i `tags` (utvalg), som er søkbart.
 
 Siden kan også sorteres etter gruppe, navn, område eller antall merker. Valg av gruppe, merker, søk og

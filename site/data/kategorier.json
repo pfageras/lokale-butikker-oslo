@@ -35,13 +35,14 @@
     "slug": "aktiviteter",
     "title": "Aktiviteter",
     "nav": "Aktiviteter",
-    "lead": "Fotball, konserter og andre ting å gjøre i Oslo. Trykk på en fasade for å gå rett til stedet.",
+    "lead": "Fotball, konserter, standup og andre ting å gjøre i Oslo. Trykk på en fasade for å gå rett til stedet.",
     "item": "sted",
     "accent": "#b5452a",
     "accentDeep": "#6e2716",
     "groups": [
       "Fotball",
       "Konserter",
+      "Standup",
       "Annet"
     ],
     "groupLinks": {
