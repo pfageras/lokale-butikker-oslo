@@ -11,6 +11,19 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const maps = a => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(a);
 const osm = a => "https://www.openstreetmap.org/search?query=" + encodeURIComponent(a);
 const getJSON = p => fetch(ROOT + "/data/" + p, {cache: "no-cache"}).then(r => { if (!r.ok) throw new Error(p); return r.json(); });
+const GENRE_COLORS = {
+  "Rock": "#e0483e", "Pop": "#e4579d", "Jazz": "#3b7ddd", "Blues": "#4a5bd0", "Klassisk": "#b08a3e",
+  "Opera": "#9b4fd1", "Country": "#d7892a", "Gospel": "#d9a81e", "Metal": "#6b6f7a", "Elektronisk": "#17b0b0",
+  "Hiphop": "#ef7d2d", "Indie": "#3fae73", "Folk": "#8a9a2e", "Funk": "#c43f98", "Jul": "#2e8b57", "Ikke oppgitt": "#8a93a3",
+  /* merker */
+  "Sjømat": "#1f7fb8", "Ost": "#d9a81e", "Spekemat": "#c0392b", "Italiensk": "#2e8b57", "Nettbutikk": "#4a5bd0",
+  "Levering": "#139a9a", "Catering": "#d7892a", "Åpent søndag": "#9b4fd1", "Mat": "#d7892a", "Bordbestilling": "#3b7ddd",
+  "Arrangementer": "#c43f98", "Naturvin": "#3fae73", "Champagne": "#c9a227", "Private selskaper": "#8a6d3b",
+  "Storskjerm": "#2e8b57", "Quiz": "#e4579d"
+};
+const TAG_PALETTE = ["#3b7ddd", "#e0483e", "#3fae73", "#d7892a", "#9b4fd1", "#17b0b0", "#e4579d", "#b08a3e", "#4a5bd0", "#c43f98"];
+const tagColor = t => GENRE_COLORS[t] || TAG_PALETTE[[...String(t)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % TAG_PALETTE.length];
+const tc = t => ` style="--tc:${tagColor(t)}"`;
 const safeColor = c => /^#[0-9a-f]{3,8}$/i.test(c || "") ? c : "#1d4f91";
 
 /* ---------- Motiver i utstillingsvinduet ---------- */
@@ -204,7 +217,7 @@ function categoryPage(cat, items) {
     const ordered = [...allLabels].sort((a, b) => (st.tags.includes(b) - st.tags.includes(a)) || (n(b) - n(a)) || a.localeCompare(b, "no"));
     tagbar.innerHTML = `<span class="tb-label">Merker</span>` + ordered.map(tag => {
       const on = st.tags.includes(tag), c = n(tag);
-      return `<button class="tag" type="button" aria-pressed="${on}" data-t="${esc(tag)}"${!on && !c ? " disabled" : ""}>${esc(tag)} <span class="n">${on ? "✕" : c}</span></button>`;
+      return `<button class="tag" type="button"${tc(tag)} aria-pressed="${on}" data-t="${esc(tag)}"${!on && !c ? " disabled" : ""}>${esc(tag)} <span class="n">${on ? "✕" : c}</span></button>`;
     }).join("");
     const any = st.tags.length || st.group !== "Alle" || q.value.trim();
     active.hidden = !any;
@@ -228,7 +241,7 @@ function categoryPage(cat, items) {
     <div class="body">
       <p class="kind">${esc(s.kind)}${s.area ? " · " + esc(s.area) : ""}</p>
       <h2>${esc(s.name)}</h2>
-      ${labelsOf(s).length ? `<div class="labels">${labelsOf(s).map(l => `<button type="button" class="tag sm" data-t="${esc(l)}" aria-pressed="${st.tags.includes(l)}" title="Vis alle med «${esc(l)}»">${esc(l)}</button>`).join("")}</div>` : ""}
+      ${labelsOf(s).length ? `<div class="labels">${labelsOf(s).map(l => `<button type="button" class="tag sm"${tc(l)} data-t="${esc(l)}" aria-pressed="${st.tags.includes(l)}" title="Vis alle med «${esc(l)}»">${esc(l)}</button>`).join("")}</div>` : ""}
       <p>${esc(s.desc)}</p>
       ${s.tags && s.tags.length ? `<ul class="tags" aria-label="Utvalg">${s.tags.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
       <dl>
@@ -305,8 +318,6 @@ function categoryPage(cat, items) {
 
 /* ---------- Samleside for konserter ---------- */
 function concertsPage(cat, items) {
-  document.documentElement.style.setProperty("--accent", safeColor(cat.accent));
-  document.documentElement.style.setProperty("--accentDeep", safeColor(cat.accentDeep || cat.accent));
   const MONTHS = ["januar", "februar", "mars", "april", "mai", "juni", "juli", "august", "september", "oktober", "november", "desember"];
   const DAYS = ["søndag", "mandag", "tirsdag", "onsdag", "torsdag", "fredag", "lørdag"];
   const t = new Date(), today = new Date(t.getTime() - t.getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
@@ -332,20 +343,20 @@ function concertsPage(cat, items) {
     if (skip !== "v" && st.venues.length && !st.venues.includes(e.venue.id)) return false;
     return true;
   };
-  const chip = (attr, val, label, on, n) => `<button class="tag" type="button" ${attr}="${esc(val)}" aria-pressed="${on}"${!on && !n ? " disabled" : ""}>${esc(label)} <span class="n">${on ? "✕" : n}</span></button>`;
+  const chip = (attr, val, label, on, n, col) => `<button class="tag" type="button"${col ? tc(label) : ""} ${attr}="${esc(val)}" aria-pressed="${on}"${!on && !n ? " disabled" : ""}>${esc(label)} <span class="n">${on ? "✕" : n}</span></button>`;
   const draw = () => {
-    gBox.innerHTML = `<span class="tb-label">Sjanger</span>` + genreList.map(g => chip("data-g", g, g, st.genres.includes(g), all.filter(e => match(e, "g") && e.genres.includes(g)).length)).join("");
+    gBox.innerHTML = `<span class="tb-label">Sjanger</span>` + genreList.map(g => chip("data-g", g, g, st.genres.includes(g), all.filter(e => match(e, "g") && e.genres.includes(g)).length, true)).join("");
     vBox.innerHTML = `<span class="tb-label">Scene</span>` + venues.map(v => chip("data-v", v.id, v.name, st.venues.includes(v.id), all.filter(e => match(e, "v") && e.venue.id === v.id).length)).join("");
     const list = all.filter(e => match(e));
     const days = [...new Set(list.map(e => e.date))];
     cal.innerHTML = days.map(day => {
       const [y, m, dd] = day.split("-").map(Number), wd = DAYS[new Date(y, m - 1, dd).getDay()];
       const label = day === today ? "I dag" : `${wd[0].toUpperCase() + wd.slice(1)} ${dd}. ${MONTHS[m - 1]}${y !== new Date().getFullYear() ? " " + y : ""}`;
-      return `<section class="day"><h2 class="day-h">${esc(label)}</h2><ul>${list.filter(e => e.date === day).map(e => `<li class="gig">
+      return `<section class="day"><h2 class="day-h">${esc(label)}</h2><ul>${list.filter(e => e.date === day).map(e => `<li class="gig"${tc(e.genres[0])}>
         <span class="gig-time">${e.time ? esc(e.time) : "–"}</span>
         <span class="gig-main">${e.url ? `<a class="gig-title" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : `<span class="gig-title">${esc(e.title)}</span>`}
           <span class="gig-venue"><a href="../aktiviteter/#${esc(e.venue.id)}">${esc(e.venue.name)}</a>${e.place && e.place !== e.venue.name ? " · " + esc(e.place) : ""}</span></span>
-        <span class="gig-genres">${e.genres.map(g => `<button type="button" class="tag sm${g === NONE ? " none" : ""}" data-g="${esc(g)}" aria-pressed="${st.genres.includes(g)}">${esc(g)}</button>`).join("")}</span>
+        <span class="gig-genres">${e.genres.map(g => `<button type="button" class="tag sm${g === NONE ? " none" : ""}"${tc(g)} data-g="${esc(g)}" aria-pressed="${st.genres.includes(g)}">${esc(g)}</button>`).join("")}</span>
       </li>`).join("")}</ul></section>`;
     }).join("");
     empty.hidden = list.length > 0;
