@@ -401,5 +401,44 @@
     "webLabel": "ostebutikken.com",
     "extra": "Bestill bord på e-post til post@ostebutikken.com. Menyen ligger som PDF på nettsiden.",
     "note": "Nettsiden beskriver ikke konseptet, og sier ikke om du kan kjøpe ost med hjem."
+  },
+  {
+    "id": "felloni-piersante",
+    "name": "Felloni & Piersante",
+    "sign": "Felloni & Piersante",
+    "kind": "Italiensk delikatesse og fersk pasta",
+    "cat": "Mat",
+    "area": "Grünerløkka",
+    "awning": [
+      "#2e8b57",
+      "#ffffff",
+      "#c8102e"
+    ],
+    "wall": "#f4ecdc",
+    "motif": "deli",
+    "desc": "Italiensk delikatesse ved Sofienbergparken med egenproduserte og kortreiste produkter fra ulike regioner i Italia. Målet er at du skal få alt du trenger til ekte pastaretter hjemme. Fersk fylt pasta lages bak disken hver dag.",
+    "labels": [
+      "Italiensk",
+      "Spekemat",
+      "Fersk pasta",
+      "Takeaway",
+      "Catering",
+      "Åpent søndag"
+    ],
+    "tags": [
+      "Ravioli og tortelli",
+      "Spekemat og ferske pølser",
+      "Porchetta",
+      "Pesto",
+      "Olivenolje",
+      "Focaccia og piadina",
+      "Tiramisu"
+    ],
+    "address": "Gøteborggata 1, 0566 Oslo",
+    "hours": "Tir–tor 12–18, fre–lør 11–18, søn 11–17.30. Stengt mandag.",
+    "phone": "32 69 96 60",
+    "web": "https://www.felloniogpiersante.no/",
+    "webLabel": "felloniogpiersante.no",
+    "extra": "Dagsferske takeaway-retter i butikken. Catering bestilles via nettsiden (F&P Catering)."
   }
 ]
