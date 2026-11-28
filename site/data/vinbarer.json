@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "enoteca",
+    "name": "Enoteca Bygdøy Allé",
+    "sign": "Enoteca",
+    "kind": "Italiensk vin og mat",
+    "cat": "Italiensk",
+    "area": "Frogner",
+    "awning": [
+      "#7a1f3d",
+      "#ffffff",
+      "#2e6b3a"
+    ],
+    "wall": "#f3e4e8",
+    "motif": "wine",
+    "desc": "Lite og intimt sted med italiensk mat og vin, åpnet i 2001. Stort utvalg italienske viner, både på flaske og glass, og et kjøkken med salater, pasta, italienske klassikere og pizza.",
+    "tags": [
+      "Italienske viner",
+      "Vin på glass",
+      "Pasta",
+      "Pizza fra kl. 16",
+      "Takeaway"
+    ],
+    "address": "Bygdøy allé 59, 0265 Oslo",
+    "hours": "Tir–tor fra 16, fre–lør fra 12, åpent til sent. Kjøkkenet stenger 21.30. Stengt søn–man.",
+    "phone": "23 27 09 27",
+    "email": "mail@enoteca.no",
+    "web": "https://www.enoteca.no/",
+    "webLabel": "enoteca.no",
+    "booking": "https://www.enoteca.no/reservation",
+    "extra": "Bestill bord til kvelden i god tid på telefon.",
+    "note": "Nettsiden beskriver Enoteca som restaurant og vinsted. Adressen står både som Bygdøy allé 59 og 59c."
+  }
+]
