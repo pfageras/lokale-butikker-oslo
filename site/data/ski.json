@@ -124,7 +124,7 @@
     "extra": "Buss 240 fra Sandvika bussterminal stopper rett utenfor. Gratis parkering.",
     "note": "Opplysningene er hentet fra VisitNorway og VisitOslo. Jeg fikk ikke lest anleggets egen side.",
     "kind": "Alpinanlegg",
-    "cat": "Alpint i nabokommunene",
+    "cat": "Alpint rundt Oslo",
     "motif": "slope"
   },
   {
@@ -156,7 +156,7 @@
     "extra": "Buss 150 til Steinsskogen. Tre parkeringsplasser, alle gratis. Den øvre fylles fort, så bruk de nedre på travle dager. Rullebåndet i Knøtten er gratis.",
     "note": "Opplysningene er hentet fra Aktiv i Oslo, VisitNorway og skiresort.info. Jeg fikk ikke bekreftet anleggets egen nettside.",
     "kind": "Alpinanlegg",
-    "cat": "Alpint i nabokommunene",
+    "cat": "Alpint rundt Oslo",
     "motif": "slope"
   },
   {
@@ -187,7 +187,7 @@
     "extra": "Buss 210 til Slalomveien, så omtrent 400 meter å gå. Gratis utlån av ski- og snowboardutstyr til barn og unge.",
     "note": "Opplysningene er hentet fra VisitNorway og anleggets billettside.",
     "kind": "Alpinanlegg",
-    "cat": "Alpint i nabokommunene",
+    "cat": "Alpint rundt Oslo",
     "motif": "slope"
   },
   {
@@ -219,7 +219,7 @@
     "bookingLabel": "Kjøp heiskort",
     "note": "Åpningstidene står på den engelske siden deres. Jeg vet ikke om de gjelder hele sesongen.",
     "kind": "Alpinanlegg",
-    "cat": "Alpint i nabokommunene",
+    "cat": "Alpint rundt Oslo",
     "motif": "slope"
   },
   {
@@ -249,7 +249,7 @@
     "web": "https://snooslo.no/",
     "webLabel": "snooslo.no",
     "extra": "Omtrent 500 meter å gå fra Lørenskog stasjon. Skipass kjøpes på forhånd på nettsiden. Åpningstider: se snooslo.no.",
-    "cat": "Alpint i nabokommunene",
+    "cat": "Alpint rundt Oslo",
     "motif": "slope"
   },
   {
@@ -275,7 +275,7 @@
     "extra": "Med bil: E18 til Mastemyr, av mot Kolbotn, til høyre ved Kolbotn sentrum før tunnelen og videre Kolbotnveien omtrent 1 km.",
     "note": "Opplysningene er hentet fra VisitOslo og skiresort.info. Jeg fant ikke anleggets egen nettside.",
     "kind": "Alpinanlegg",
-    "cat": "Alpint i nabokommunene",
+    "cat": "Alpint rundt Oslo",
     "motif": "slope"
   },
   {
@@ -297,8 +297,42 @@
     "phone": "929 94 383",
     "note": "Opplysningene er hentet fra VisitNorway. Jeg fant ikke anleggets egen nettside, så åpningstider og priser mangler.",
     "kind": "Alpinanlegg",
-    "cat": "Alpint i nabokommunene",
+    "cat": "Alpint rundt Oslo",
     "motif": "slope"
+  },
+  {
+    "id": "vardasen",
+    "name": "Vardåsen skisenter",
+    "sign": "Vardåsen",
+    "kind": "Alpinanlegg",
+    "cat": "Alpint rundt Oslo",
+    "area": "Asker",
+    "awning": [
+      "#b5452a",
+      "#ffffff",
+      "#b5452a"
+    ],
+    "wall": "#f6ece8",
+    "motif": "slope",
+    "desc": "Kommunalt alpinanlegg på Borgen i Asker. Én bred trasé med et bratt parti som kan være utfordrende, skålheis og en liten barnebakke.",
+    "labels": [
+      "Kollektiv",
+      "Parkering"
+    ],
+    "tags": [
+      "Kveldsåpent",
+      "Barnebakke",
+      "Utlån av utstyr"
+    ],
+    "address": "Trettestykket 39, 1388 Borgen",
+    "phone": "97 32 81 15",
+    "hours": "Man–fre 17–21, lør–søn 11–17.",
+    "web": "https://www.asker.kommune.no/kultur-idrett-og-fritid/idrett/idrettshaller-og-anlegg/vardasen-skisenter/",
+    "webLabel": "Asker kommune",
+    "booking": "https://www.facebook.com/OffentligskianleggAskerKommune",
+    "bookingLabel": "Status (Facebook)",
+    "extra": "Dagskort voksen 310 kr, barn 270 kr. Kveldskort voksen 270 kr, barn 210 kr. Barn under 6 kjører gratis med voksen. Sesongkort til halv pris fram til 24. desember 2026. Buss 281 fra Asker til Barlindbekken, eller 10 minutter å gå i lysløype fra Gullhella stasjon. 200 meter fra parkeringen i Trettestykket. BUA låner ut alpin- og snowboardutstyr lørdager 12–16.",
+    "note": "Drives av private, og oppdatert info om åpningstider og priser legges ut på Facebook-siden. Kommunens side sier fortsatt at anlegget var stengt sesongen 24/25."
   },
   {
     "id": "holmenkollen",
