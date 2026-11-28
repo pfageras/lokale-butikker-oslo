@@ -1156,5 +1156,121 @@
     },
     "eventsNote": "Fra Kulturkirken Jakobs egen programside. Sjanger er satt ut fra arrangementenes beskrivelser.",
     "eventsUpdated": "2026-11-28"
+  },
+  {
+    "id": "oslo-spektrum",
+    "name": "Oslo Spektrum",
+    "sign": "Oslo Spektrum",
+    "kind": "Arena for konserter og show",
+    "cat": "Konserter",
+    "area": "Sentrum",
+    "awning": [
+      "#2a2f6b",
+      "#ffffff",
+      "#e0483e"
+    ],
+    "wall": "#e6e8f2",
+    "motif": "stage",
+    "desc": "Innendørs flerbruksarena for konserter, show og store arrangementer, mellom Oslo City og Radisson Blu Plaza midt i sentrum. Oppført i 1990, med plass til 10 800 når det er stoler på gulvet. Arenaen fikk Oslo bys arkitekturpris i 2004.",
+    "tags": [
+      "Store konserter",
+      "Show",
+      "Arena"
+    ],
+    "address": "Sonja Henies plass 2, 0185 Oslo",
+    "phone": "22 05 29 00",
+    "web": "https://oslospektrum.no/",
+    "webLabel": "oslospektrum.no",
+    "events": [
+      {
+        "date": "2026-11-28",
+        "title": "Lars Winnerbäck",
+        "url": "https://oslospektrum.no/arrangementer/lars-winnerback-2/"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Emma Steinbakken – Emmas jul (11. og 12. desember)",
+        "url": "https://oslospektrum.no/arrangementer/emma-steinbakken-emmas-jul/",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-15",
+        "title": "Helene Bøksle og Sølvguttene",
+        "url": "https://oslospektrum.no/arrangementer/helene-boksle-og-solvguttene/"
+      },
+      {
+        "date": "2027-01-30",
+        "title": "Chris Holsten",
+        "url": "https://oslospektrum.no/arrangementer/chris-holsten/"
+      },
+      {
+        "date": "2027-02-06",
+        "title": "Roc Boyz",
+        "url": "https://oslospektrum.no/arrangementer/roc-boyz/"
+      },
+      {
+        "date": "2027-03-06",
+        "title": "Tobias Sten",
+        "url": "https://oslospektrum.no/arrangementer/tobias-sten-2/"
+      },
+      {
+        "date": "2027-03-12",
+        "title": "Soppgirobygget",
+        "url": "https://oslospektrum.no/arrangementer/soppgirobygget/"
+      },
+      {
+        "date": "2027-03-20",
+        "title": "Ka2",
+        "url": "https://oslospektrum.no/arrangementer/ka2/"
+      },
+      {
+        "date": "2027-03-23",
+        "title": "Brandi Carlile",
+        "url": "https://oslospektrum.no/arrangementer/brandi-carlile/"
+      },
+      {
+        "date": "2027-04-03",
+        "title": "Honningbarna",
+        "url": "https://oslospektrum.no/arrangementer/honningbarna/"
+      },
+      {
+        "date": "2027-04-17",
+        "title": "Moillrock",
+        "url": "https://oslospektrum.no/arrangementer/moillrock/"
+      },
+      {
+        "date": "2027-04-23",
+        "title": "Simple Minds",
+        "url": "https://oslospektrum.no/arrangementer/simple-minds/"
+      },
+      {
+        "date": "2027-05-03",
+        "title": "Bryan Adams: Roll with the Punches",
+        "url": "https://oslospektrum.no/arrangementer/bryan-adams-roll-with-the-punches/"
+      },
+      {
+        "date": "2027-05-29",
+        "title": "Weezer",
+        "url": "https://oslospektrum.no/arrangementer/weezer/"
+      },
+      {
+        "date": "2027-06-08",
+        "title": "Jorja Smith",
+        "url": "https://oslospektrum.no/arrangementer/jorja-smith/"
+      },
+      {
+        "date": "2027-10-02",
+        "title": "Matoma presents: Timeless",
+        "url": "https://oslospektrum.no/arrangementer/matoma-presents-timeless/"
+      }
+    ],
+    "eventsMore": {
+      "text": "Alle arrangementer",
+      "url": "https://oslospektrum.no/arrangementer/"
+    },
+    "eventsNote": "Fra Oslo Spektrums egen arrangementsside, som ikke oppgir klokkeslett. In Flames, Within Temptation og Santana står der uten fullstendig dato og er ikke tatt med.",
+    "eventsUpdated": "2026-11-28"
   }
 ]
