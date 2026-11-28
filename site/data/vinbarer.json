@@ -134,5 +134,42 @@
     "webLabel": "victors.no",
     "extra": "Tar ikke imot bordbestilling. Førstemann til mølla, med 7 bord ute, 8 inne og 2 loungebord.",
     "note": "Nettsiden oppgir ikke åpningstider."
+  },
+  {
+    "id": "bobler",
+    "name": "Bobler Vinbar",
+    "sign": "Bobler",
+    "kind": "Vinbar",
+    "cat": "Vinbar",
+    "area": "Frogner",
+    "awning": [
+      "#b08d57",
+      "#ffffff",
+      "#b08d57"
+    ],
+    "wall": "#f5efe3",
+    "motif": "wine",
+    "desc": "Rolig vinbar gjemt bort i Prinsessealléen, der vinen står i sentrum. Flaskene er valgt for terroir, håndverk og langsom produksjon, med naturvin og nøye utvalgte glass. Kjøkkenet serverer småretter som følger sesongen, og personalet guider deg gjennom vinkartet.",
+    "labels": [
+      "Naturvin",
+      "Servering",
+      "Bordbestilling",
+      "Vinsmaking",
+      "Åpent søndag"
+    ],
+    "tags": [
+      "Naturvin",
+      "Vin på glass",
+      "Sesongbaserte småretter",
+      "Vinmakermiddager"
+    ],
+    "address": "Prinsessealléen 2A, 0256 Oslo",
+    "hours": "Tir–tor 15–23, fre 15–00, lør 14–00, søn 14–23. Stengt mandag.",
+    "phone": "452 26 498",
+    "email": "post@bobleroslo.com",
+    "web": "https://bobleroslo.com/",
+    "webLabel": "bobleroslo.com",
+    "booking": "https://bobleroslo.com/index-v5.html",
+    "extra": "Arrangerer vinsmaking og vinmakermiddager (se arrangementer på nettsiden)."
   }
 ]
