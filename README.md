@@ -29,7 +29,7 @@ Legg til et objekt i `site/data/<kategori>.json`:
   "area": "Grünerløkka",
   "awning": ["#7a1f3d", "#ffffff", "#7a1f3d"],
   "wall": "#f3e4e8",
-  "motif": "wine",                 // deli | roses | cheese | fish | wine | blank
+  "motif": "wine",                 // deli | roses | cheese | fish | wine | barber | blank
   "desc": "Beskrivelse.",
   "tags": ["Stikkord"],
   "address": "Gate 1, 0000 Oslo",
@@ -38,7 +38,8 @@ Legg til et objekt i `site/data/<kategori>.json`:
   "email": "post@eksempel.no",
   "web": "https://eksempel.no/",
   "webLabel": "eksempel.no",
-  "booking": "https://…",          // valgfritt, gir «Bestill bord»-knapp
+  "booking": "https://…",          // valgfritt, gir bestillingsknapp
+  "bookingLabel": "Bestill time",  // valgfritt, standard er «Bestill bord»
   "extra": "Praktisk info.",       // valgfritt
   "note": "Forbehold om kilder."   // valgfritt
 }

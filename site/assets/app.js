@@ -56,6 +56,14 @@ const motifs = {
     s += `<rect x="${x+w*.8}" y="${y+h*.4}" width="${w*.07}" height="${h*.26}" rx="3" fill="#2f4a2a"/><rect x="${x+w*.82}" y="${y+h*.34}" width="${w*.03}" height="${h*.08}" fill="#2f4a2a"/>`;
     return s;
   },
+  barber(x, y, w, h) {
+    let s = `<rect x="${x+w*.55}" y="${y+h*.1}" width="${w*.36}" height="${h*.42}" rx="4" fill="#cfe3f3" stroke="#8a6a45" stroke-width="3"/>`;
+    s += `<rect x="${x+w*.18}" y="${y+h*.5}" width="${w*.3}" height="${h*.12}" rx="6" fill="#7a2e2e"/><rect x="${x+w*.2}" y="${y+h*.24}" width="${w*.26}" height="${h*.28}" rx="8" fill="#8f3a3a"/>`;
+    s += `<rect x="${x+w*.31}" y="${y+h*.62}" width="${w*.04}" height="${h*.22}" fill="#9aa5b1"/><rect x="${x+w*.2}" y="${y+h*.84}" width="${w*.26}" height="${h*.05}" rx="3" fill="#9aa5b1"/>`;
+    s += `<rect x="${x+w*.06}" y="${y+h*.1}" width="${w*.07}" height="${h*.6}" rx="${w*.035}" fill="#fff" stroke="#14202e"/>`;
+    for (let i = 0; i < 5; i++) s += `<path d="M${x+w*.06} ${y+h*(.14+i*.12)} l${w*.07} ${-h*.05} v${h*.05} l${-w*.07} ${h*.05} Z" fill="${i%2?"#1d4f91":"#d6453d"}"/>`;
+    return s;
+  },
   blank(x, y, w, h) { return `<rect x="${x+w*.2}" y="${y+h*.4}" width="${w*.6}" height="${h*.4}" fill="#9fb4c8" opacity=".4"/>`; }
 };
 
@@ -141,7 +149,7 @@ function categoryPage(cat, items) {
       ${s.note ? `<p class="note">${esc(s.note)}</p>` : ""}
       <div class="links">
         ${s.address ? `<a href="${esc(maps(s.address))}" target="_blank" rel="noopener">Vis i kart</a>` : ""}
-        ${s.booking ? `<a class="alt" href="${esc(s.booking)}" target="_blank" rel="noopener">Bestill bord</a>` : ""}
+        ${s.booking ? `<a class="alt" href="${esc(s.booking)}" target="_blank" rel="noopener">${esc(s.bookingLabel || "Bestill bord")}</a>` : ""}
         ${s.web ? `<a class="alt" href="${esc(s.web)}" target="_blank" rel="noopener">${esc(s.webLabel || "Nettside")}</a>` : ""}
         ${s.address ? `<a class="alt" href="${esc(osm(s.address))}" target="_blank" rel="noopener">OpenStreetMap</a>` : ""}
       </div>

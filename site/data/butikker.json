@@ -186,5 +186,34 @@
     "webLabel": "iomat.no",
     "extra": "Ingen vanlig butikk i Oslo. Du forhåndsbestiller i nettbutikken (oppdateres hver uke, betaling med Vipps) og henter for eksempel hos Ille brød på Sinsen, Kafeteria August i sentrum, Lillebetong i Bjørvika, Bakeriet ved Credo på Solli plass, Cappelens forslag eller Havens kolonial på Fagerborg. Se hentetider på nettsiden.",
     "note": "Fabrikkutsalget ligger i Apotekergården på Stabekk i Bærum, like utenfor Oslo."
+  },
+  {
+    "id": "studio47",
+    "name": "Studio 47",
+    "kind": "Barbersalong",
+    "cat": "Annet",
+    "area": "Hausmanns gate",
+    "awning": [
+      "#14202e",
+      "#ffffff",
+      "#d6453d"
+    ],
+    "wall": "#ece8e1",
+    "motif": "barber",
+    "desc": "Barbersalong for herreklipp og skjeggpleie, som beskriver seg selv med presisjon, personlig service og individuell stil. Klassisk barberhåndverk med et moderne preg.",
+    "tags": [
+      "Herreklipp",
+      "Skjeggtrim",
+      "Barbering",
+      "Kombipakker"
+    ],
+    "address": "Hausmanns gate 47, 0182 Oslo",
+    "hours": "Man–lør 10–18",
+    "phone": "46 61 42 25",
+    "email": "hei@studio47.no",
+    "web": "https://studio47.no/",
+    "webLabel": "studio47.no",
+    "booking": "https://bestill.timma.no/studio47",
+    "bookingLabel": "Bestill time"
   }
 ]
