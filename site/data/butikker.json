@@ -509,5 +509,76 @@
     "webLabel": "Facebook",
     "note": "Opplysningene er fra Googles bedriftsprofil. Butikkens egen nettside svarte ikke. Eldre omtaler oppgir adressen Tordenskiolds gate 12.",
     "extra": "Ligger inne i Oslo Fiskehall, samme sted som Oslos ferskeste henter ut sjømat."
+  },
+  {
+    "id": "gutta-fra-havet",
+    "name": "Gutta fra Havet",
+    "sign": "Gutta fra Havet",
+    "kind": "Fiskebutikk og delikatesse",
+    "cat": "Mat",
+    "area": "Sandvika",
+    "awning": [
+      "#14466b",
+      "#ffffff",
+      "#14466b"
+    ],
+    "wall": "#e8eef3",
+    "motif": "fish",
+    "desc": "Fiskebutikk i en gammel murbygning tett ved togstasjonen i Sandvika. Fersk fisk, skalldyr og skjell hver dag, delvis etter sesong. I tillegg oster laget i samarbeid med Gutta på Haugen, spekemat og delikatesser. Kokkene lager mat hver dag, blant annet sildeprodukter, fiskekaker og fiskegrateng, og skagenrøren deres vant Aftenpostens best i test.",
+    "labels": [
+      "Sjømat",
+      "Ost",
+      "Spekemat",
+      "Catering",
+      "Levering"
+    ],
+    "tags": [
+      "Fersk fisk og skalldyr",
+      "Levende og kokt hummer",
+      "Skagenrøre",
+      "Fiskekaker",
+      "Røkt laks",
+      "Oster",
+      "Kongekrabbe"
+    ],
+    "address": "Willy Greiners vei 22, 1337 Sandvika",
+    "hours": "Man 11–17, tir–fre 10–18, lør 10–16. Stengt søndag.",
+    "phone": "67 54 84 70",
+    "email": "sandvika@guttafrahavet.no",
+    "web": "https://guttafrahavet.no/",
+    "webLabel": "guttafrahavet.no",
+    "extra": "Parkering utenfor. Sender over hele Norge, med gratis frakt over 1 500 kr. Catering til middager, firmaarrangementer og feiringer.",
+    "note": "Ligger i Sandvika i Bærum, like utenfor Oslo."
+  },
+  {
+    "id": "flyvefisken",
+    "name": "Flyvefisken",
+    "kind": "Fiskebutikk",
+    "cat": "Mat",
+    "area": "Lilletorget",
+    "awning": [
+      "#0f4c75",
+      "#ffffff",
+      "#e07a5f"
+    ],
+    "wall": "#e3edf5",
+    "motif": "fish",
+    "desc": "Kaller seg Oslos eldste og mest tradisjonsrike fiskebutikk, etablert i 1923. Fersk fisk, skalldyr og delikatesser fra Norskehavet, Nordsjøen og Barentshavet, i tillegg til utvalgte råvarer fra Middelhavet.",
+    "labels": [
+      "Sjømat",
+      "Over 100 år"
+    ],
+    "tags": [
+      "Fersk fisk",
+      "Skalldyr",
+      "Røkte delikatesser"
+    ],
+    "address": "Lilletorget 1, 0184 Oslo",
+    "hours": "Man–lør 9–19. Stengt søndag.",
+    "phone": "22 17 12 30",
+    "email": "post@flyvefisken.no",
+    "web": "https://www.flyvefisken.no/",
+    "webLabel": "flyvefisken.no",
+    "note": "Åpningstidene er fra butikkens egen nettside. Yelp oppgir kortere tider (man–fre 9–17, lør 9–16)."
   }
 ]
