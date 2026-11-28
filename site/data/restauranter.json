@@ -194,5 +194,39 @@
     "webLabel": "palacegrill.no",
     "extra": "Stengt i sommerferien (midten av juli til begynnelsen av august), i jula og i påsken.",
     "note": "Restaurantens egen nettside kunne ikke leses i detalj. Beskrivelsen er fra VisitOslo. Åpningstider er ikke bekreftet."
+  },
+  {
+    "id": "lille-herbern",
+    "name": "Lille Herbern",
+    "sign": "Lille Herbern",
+    "kind": "Restaurant på øy",
+    "cat": "Restaurant",
+    "area": "Bygdøy",
+    "awning": [
+      "#1d5f8a",
+      "#ffffff",
+      "#e8b04a"
+    ],
+    "wall": "#e4f0f6",
+    "motif": "dining",
+    "desc": "Restaurant med bar og terrasse ved vannet på den lille øya Lille Herbern, en kort fergetur fra Bygdøy. Uformelt sted med bølger mot strandkanten og rolig musikk i baren, og innendørs selskapslokale for opptil 65 til sommerfester, firmaarrangementer, bryllup og konferanser.",
+    "labels": [
+      "Bordbestilling",
+      "Private selskaper"
+    ],
+    "tags": [
+      "Øy",
+      "Terrasse ved sjøen",
+      "Bar",
+      "Selskapslokale for 65"
+    ],
+    "address": "Herbernveien v/brygge, 0286 Oslo",
+    "hours": "Stengt for sesongen, åpner igjen 1. mai 2027. Uteservering hver dag fra 1. mai til midten av september.",
+    "phone": "22 44 97 00",
+    "email": "post@lilleherbern.no",
+    "web": "https://www.lilleherbern.no/",
+    "webLabel": "lilleherbern.no",
+    "booking": "https://lilleherbern.superbexperience.com/reserve/experience",
+    "extra": "Fergen MS Lille Herbern går fra Herbernveien brygge, tar 11 personer om gangen og koster 60 kr tur-retur (legges på regningen). Siste båt til land går 23.30. Buss 30 til Herbernveien, eller båten fra Rådhusbrygga til Bygdøynes og gå til brygga."
   }
 ]
