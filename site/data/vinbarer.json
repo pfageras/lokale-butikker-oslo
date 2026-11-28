@@ -233,5 +233,39 @@
     "webLabel": "chatdor.com",
     "booking": "https://chatdor.superbexperience.com",
     "extra": "Gavekort selges på nettsiden. Private arrangementer utenom vanlige åpningsdager etter avtale."
+  },
+  {
+    "id": "barramon",
+    "name": "Barramon",
+    "kind": "Pintxos- og vinbar",
+    "cat": "Vinbar",
+    "area": "Frogner",
+    "awning": [
+      "#b01f24",
+      "#f2c14e",
+      "#b01f24"
+    ],
+    "wall": "#f6ebdd",
+    "motif": "wine",
+    "desc": "Tradisjonell pintxosbar med vin, som serverer tapas fra Baskerland på et stykke brød. Små bord og plasser i baren, i første etasje på Sommerro ved Solli plass. Barramon har også bar og egen delikatesse i Mathallen.",
+    "labels": [
+      "Mat",
+      "Bordbestilling",
+      "Åpent søndag"
+    ],
+    "tags": [
+      "Pintxos",
+      "Spansk vin",
+      "Baskisk",
+      "Mathallen"
+    ],
+    "address": "Sommerrogata 1, 0255 Oslo",
+    "hours": "Sommerro: tir–tor 12–23, fre–lør 12–00, stengt søn. Mathallen: tir–lør 10–21, søn 11–19.",
+    "phone": "919 27 725",
+    "email": "barramonbooking@gmail.com",
+    "web": "https://www.barramon.no/",
+    "webLabel": "barramon.no",
+    "extra": "Også i Mathallen, Maridalsveien 17 A på Vulkan. Bare noen av bordene på Sommerro kan bestilles, resten er for drop-in. Bestill på e-post.",
+    "note": "Mandag står ikke oppført på nettsiden."
   }
 ]
