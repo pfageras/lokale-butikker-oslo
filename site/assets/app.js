@@ -74,6 +74,16 @@ const motifs = {
     s += `<rect x="${x+w*.06}" y="${y+h*.86}" width="${w*.88}" height="${h*.05}" fill="#8a6a45"/>`;
     return s;
   },
+  dining(x, y, w, h) {
+    let s = `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#3b2f2a" opacity=".8"/>`;
+    s += `<rect x="${x+w*.62}" y="${y+h*.1}" width="${w*.26}" height="${h*.3}" fill="#c8a04a"/><rect x="${x+w*.64}" y="${y+h*.13}" width="${w*.22}" height="${h*.24}" fill="#6b8f71"/>`;
+    s += `<path d="M${x+w*.08} ${y+h*.62} h${w*.84} l${-w*.06} ${h*.08} h${-w*.72} Z" fill="#f7f3ea"/>`;
+    s += `<rect x="${x+w*.18}" y="${y+h*.7}" width="${w*.04}" height="${h*.22}" fill="#7a5a3a"/><rect x="${x+w*.78}" y="${y+h*.7}" width="${w*.04}" height="${h*.22}" fill="#7a5a3a"/>`;
+    s += `<ellipse cx="${x+w*.32}" cy="${y+h*.61}" rx="${w*.09}" ry="${h*.025}" fill="#fff" stroke="#c9c2b4"/><ellipse cx="${x+w*.62}" cy="${y+h*.61}" rx="${w*.09}" ry="${h*.025}" fill="#fff" stroke="#c9c2b4"/>`;
+    s += `<rect x="${x+w*.465}" y="${y+h*.46}" width="${w*.03}" height="${h*.14}" fill="#f7f3ea"/><ellipse cx="${x+w*.48}" cy="${y+h*.43}" rx="${w*.015}" ry="${h*.03}" fill="#f2c14e"/>`;
+    s += `<circle cx="${x+w*.48}" cy="${y+h*.43}" r="${h*.09}" fill="#f2c14e" opacity=".18"/>`;
+    return s;
+  },
   blank(x, y, w, h) { return `<rect x="${x+w*.2}" y="${y+h*.4}" width="${w*.6}" height="${h*.4}" fill="#9fb4c8" opacity=".4"/>`; }
 };
 
@@ -265,9 +275,10 @@ async function hubPage(cats) {
   const lists = await Promise.all(cats.map(c => getJSON(c.slug + ".json").catch(() => [])));
   box.innerHTML = cats.map((c, i) => {
     const items = lists[i];
-    const W = 480, H = 220, n = Math.max(items.length, 1), w = W / Math.min(n, 4);
-    const row = (items.length ? items.slice(0, 4) : [{name: "Ledig", motif: "blank"}])
-      .map((s, j) => `<g transform="translate(${j*w} 0) scale(${w/230} ${H/260})">${facade(s, 230, 260)}</g>`).join("");
+    const W = 480, H = 220, shown = items.length ? items.slice(0, 4) : [{name: "Ledig", motif: "blank"}];
+    const k = Math.min((H - 10) / 260, W / shown.length / 230), fw = 230 * k, gap = (W - fw * shown.length) / (shown.length + 1);
+    const row = `<rect width="${W}" height="${H}" fill="var(--street)"/>` + shown
+      .map((s, j) => `<g transform="translate(${gap + j*(fw+gap)} ${H - 10 - 260*k}) scale(${k})">${facade(s, 230, 260)}</g>`).join("");
     return `<a class="cat" href="${ROOT}/${encodeURIComponent(c.slug)}/" style="--accent:${safeColor(c.accent)}">
       <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${row}<rect y="${H-10}" width="${W}" height="10" fill="${safeColor(c.accent)}"/></svg>
       <div class="body"><h2>${esc(c.title)}</h2><p class="kind">${items.length} ${items.length === 1 ? esc(c.item) : esc(c.item) + "er"}</p><p>${esc(c.lead)}</p></div></a>`;

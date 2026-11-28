@@ -7,12 +7,14 @@ Ingen byggesteg – alt innhold ligger i JSON-filer.
 site/
   index.html              forside med alle kategorier
   butikker/index.html     kategoriside (lik mal for alle kategorier)
-  vinbarer/index.html
+  vinbarer/index.html       (kategorien heter «Vin»)
+  restauranter/index.html
   assets/style.css        felles utseende
   assets/app.js           felles logikk: meny, gaterad, kort, søk, filter
   data/kategorier.json    liste over kategorier (styrer meny og forside)
   data/butikker.json      stedene i hver kategori
   data/vinbarer.json
+  data/restauranter.json
 ```
 
 ## Legge til et sted
@@ -29,7 +31,7 @@ Legg til et objekt i `site/data/<kategori>.json`:
   "area": "Grünerløkka",
   "awning": ["#7a1f3d", "#ffffff", "#7a1f3d"],
   "wall": "#f3e4e8",
-  "motif": "wine",                 // deli | roses | cheese | fish | wine | barber | clothes | blank
+  "motif": "wine",                 // deli | roses | cheese | fish | wine | barber | clothes | dining | blank
   "desc": "Beskrivelse.",
   "labels": ["Nettbutikk", "Levering"], // merker: klikkbare, brukes til filtrering (alle valgte må passe)
   "tags": ["Stikkord"],            // utvalg: beskrivende stikkord, vises på kortet og er søkbare

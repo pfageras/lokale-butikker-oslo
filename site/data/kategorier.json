@@ -21,5 +21,14 @@
     "item": "sted",
     "accent": "#7a1f3d",
     "accentDeep": "#4a1226"
+  },
+  {
+    "slug": "restauranter",
+    "title": "Restauranter",
+    "nav": "Restauranter",
+    "lead": "Gode restauranter i Oslo. Trykk på en fasade for å gå rett til restauranten.",
+    "item": "restaurant",
+    "accent": "#2f5d3a",
+    "accentDeep": "#1c3a24"
   }
 ]

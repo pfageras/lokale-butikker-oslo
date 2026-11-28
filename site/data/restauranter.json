@@ -1,0 +1,37 @@
+[
+  {
+    "id": "hos-thea",
+    "name": "hos Thea",
+    "kind": "Restaurant",
+    "cat": "Restaurant",
+    "area": "Frogner",
+    "awning": [
+      "#2f5d3a",
+      "#ffffff",
+      "#2f5d3a"
+    ],
+    "wall": "#f3efe6",
+    "motif": "dining",
+    "desc": "Liten restaurant åpnet 9. juni 1987, da Sergio tok over en 100 år gammel slakterbutikk på Skillebekk. Han lager maten selv på åpent kjøkken, med en liten sesongmeny. Filosofien er gourmetopplevelse uten fordyrende elementer, og stedet er kjent for maten, interiøret og maleriene, med en hjemlig stemning.",
+    "labels": [
+      "Bordbestilling",
+      "Sesongmeny",
+      "Åpent kjøkken",
+      "Private selskaper",
+      "Familiedrevet"
+    ],
+    "tags": [
+      "Sesongbasert meny",
+      "Vinkart",
+      "Åpent kjøkken"
+    ],
+    "address": "Gabels gate 11, 0272 Oslo",
+    "phone": "22 44 68 74",
+    "email": "post@hosthea.no",
+    "web": "https://www.hosthea.no/",
+    "webLabel": "hosthea.no",
+    "booking": "http://booking.hosthea.no/bestilling",
+    "extra": "Fikk i første driftsår Dagens Næringslivs «gryte» for beste restaurant, American Express' servicepris og Publikums beste. Avbestilling må skje på telefon.",
+    "note": "Nettsiden oppgir ikke åpningstider. En Primeur Club oppgir man–lør 17–23, stengt søndag."
+  }
+]
