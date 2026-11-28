@@ -68,5 +68,39 @@
       "Vinkurs",
       "Temakvelder"
     ]
+  },
+  {
+    "id": "gabels-vinbar",
+    "name": "Gabels Vinbar",
+    "sign": "Gabels",
+    "kind": "Vinbar",
+    "cat": "Vinbar",
+    "area": "Frogner",
+    "awning": [
+      "#5a2a3c",
+      "#ffffff",
+      "#5a2a3c"
+    ],
+    "wall": "#f1e6ea",
+    "motif": "wine",
+    "desc": "Nabolagsvinbar der du kan stikke innom for noe godt i glasset. Kjøkkenet serverer snacks, småretter og et par klassikere, og personalet hjelper deg å finne vin som passer til retten.",
+    "labels": [
+      "Servering",
+      "Bordbestilling",
+      "Leie av lokale"
+    ],
+    "tags": [
+      "Vin",
+      "Snacks",
+      "Småretter"
+    ],
+    "address": "Gabels gate 47, 0262 Oslo",
+    "hours": "Ons–tor 16.30–23, fre 16.30–00, lør 16–00",
+    "email": "booking@gabelsmatogvin.no",
+    "web": "https://www.gabelsvinbar.no/",
+    "webLabel": "gabelsvinbar.no",
+    "booking": "https://www.gabelsvinbar.no/reserverbord",
+    "extra": "Lokalet kan leies («Rent-a-bar» på nettsiden).",
+    "note": "Nettsiden oppgir ikke telefonnummer eller åpningstider for søndag–tirsdag."
   }
 ]
