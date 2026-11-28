@@ -1272,5 +1272,39 @@
     },
     "eventsNote": "Fra Oslo Spektrums egen arrangementsside, som ikke oppgir klokkeslett. In Flames, Within Temptation og Santana står der uten fullstendig dato og er ikke tatt med.",
     "eventsUpdated": "2026-11-28"
+  },
+  {
+    "id": "fore",
+    "name": "FORE",
+    "kind": "Golfsimulator, minigolf og bar",
+    "cat": "Annet",
+    "area": "Frogner",
+    "awning": [
+      "#1f5c3a",
+      "#ffffff",
+      "#1f5c3a"
+    ],
+    "wall": "#e5efe8",
+    "motif": "pub",
+    "desc": "Golfsimulatorer og golfklubb på Frogner, med sju TrackMan-simulatorer, innendørs minigolf, dart, bar og kafé, og skap til utstyr. Golf uten ventetid, værforbehold eller greenfee, for både nybegynnere og erfarne. Baren og kaféen drives av folkene bak Gallery Tiffany.",
+    "labels": [
+      "Åpent søndag"
+    ],
+    "tags": [
+      "Golfsimulator",
+      "Minigolf",
+      "Dart",
+      "Bar og kafé",
+      "Medlemskap"
+    ],
+    "address": "Frognerveien 30, 0263 Oslo",
+    "hours": "Man–tor 10–22, fre–lør 10–01, søn 10–22",
+    "phone": "400 31 163",
+    "email": "abtin@fore.no",
+    "web": "https://fore.no/",
+    "webLabel": "fore.no",
+    "booking": "https://fore.no/book",
+    "bookingLabel": "Book en boks",
+    "extra": "Medlemskap fra 649 kr i måneden (inkluderer én time i måneden). Arrangerer også firmaarrangementer og afterwork."
   }
 ]
