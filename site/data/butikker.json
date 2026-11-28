@@ -440,5 +440,43 @@
     "web": "https://www.felloniogpiersante.no/",
     "webLabel": "felloniogpiersante.no",
     "extra": "Dagsferske takeaway-retter i butikken. Catering bestilles via nettsiden (F&P Catering)."
+  },
+  {
+    "id": "oslos-ferskeste",
+    "name": "Oslos ferskeste",
+    "sign": "Oslos ferskeste",
+    "kind": "Sjømat på forhåndsbestilling",
+    "cat": "Mat",
+    "area": "Vippetangen",
+    "awning": [
+      "#0e5a78",
+      "#ffffff",
+      "#e07a5f"
+    ],
+    "wall": "#e2eff4",
+    "motif": "fish",
+    "desc": "Nettbutikk for sjømat og skalldyr der du bestiller først, og så hentes sjømaten direkte fra kilden. Det skal gi ferskere varer uten mellomlagring og mindre matsvinn, fordi bare det som er bestilt blir hentet. Du henter ved Oslo Fiskehall på Vippetangen eller får det levert.",
+    "labels": [
+      "Sjømat",
+      "Nettbutikk",
+      "Levering",
+      "Forhåndsbestilling"
+    ],
+    "tags": [
+      "Skalldyrkasse",
+      "Hummer",
+      "Reker",
+      "Levende sjøkreps",
+      "Krabbeskjell",
+      "Kaviar"
+    ],
+    "address": "Akershusstranda 23, 0150 Oslo",
+    "hours": "Henting fre 13–15 og lør 11–13. Utkjøring fre 15–17 og lør 11–13.",
+    "phone": "22 34 30 04",
+    "email": "post@oslosferskeste.no",
+    "web": "https://oslosferskeste.no/",
+    "webLabel": "oslosferskeste.no",
+    "extra": "Bestillingsfrist onsdag ved midnatt. De fleste varer har minstebestilling på 5 kg eller 5 stk. Du kan også hente fra båt ved kaia. Telefonen er åpen alle dager 9–18.",
+    "note": "Drives av Vippetangen Fisk & Kolonial AS."
   }
 ]
