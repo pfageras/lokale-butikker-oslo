@@ -105,7 +105,7 @@
       "#1d4f91"
     ],
     "wall": "#e8eef6",
-    "desc": "Asker og Bærums største alpinanlegg, ved Vøyenenga nær Sandvika. Tre heiser og fire nedfarter for alle nivåer, stor barnebakke og terrengpark med rails og hopp. Drives av Bærums Skiklub.",
+    "desc": "Alpinanlegg ved Vøyenenga i Bærum, nå en del av Skimore. Alpinbakke og terrengpark, med plass til både lek, læring og nye utfordringer.",
     "labels": [
       "Kollektiv",
       "Parkering",
@@ -116,16 +116,17 @@
       "Barnebakke"
     ],
     "address": "Borkenveien 4, 1339 Vøyenenga",
-    "phone": "67 13 04 32",
-    "web": "https://www.kirkerudbakken.no/",
-    "webLabel": "kirkerudbakken.no",
-    "booking": "https://kirkerudbakken.skiperformance.com/",
-    "bookingLabel": "Kjøp heiskort",
-    "extra": "Buss 240 fra Sandvika bussterminal stopper rett utenfor. Gratis parkering.",
-    "note": "Opplysningene er hentet fra VisitNorway og VisitOslo. Jeg fikk ikke lest anleggets egen side.",
+    "phone": "22 14 36 10",
+    "web": "https://www.skimore.no/kirkerudbakken",
+    "webLabel": "skimore.no/kirkerudbakken",
+    "booking": "https://www.skimore.no/kirkerudbakken/status",
+    "bookingLabel": "Status og løyper",
+    "extra": "Sesongen startet 16. november, og bakkene åpnes gradvis. Åpningstider: skimore.no/kirkerudbakken/apningstider. Priser: skimore.no/kirkerudbakken/priser. Skimore-medlemmer får 20 % rabatt på skiutleie. Buss 240 fra Sandvika bussterminal stopper rett utenfor.",
+    "note": "Telefon og e-post går til Skimores kundeservice. Adressen og bussen er hentet fra VisitNorway, fordi Skimores side ikke oppgir dem.",
     "kind": "Alpinanlegg",
     "cat": "Alpint rundt Oslo",
-    "motif": "slope"
+    "motif": "slope",
+    "email": "support@skimore.no"
   },
   {
     "id": "kolsas",
@@ -138,7 +139,7 @@
       "#2e8b57"
     ],
     "wall": "#eaf3ee",
-    "desc": "På østsiden av Kolsåstoppen, 10 minutter fra Bekkestua. Fire heiser og bakker for hele familien, fra Knøtten for de minste til Kolsåsbakken. Eies av Stabæk IF, Fossum IF og Haslum IL.",
+    "desc": "Bærums største alpinanlegg, på østsiden av Kolsåstoppen 10 minutter fra Bekkestua. Bakker for hele familien, fra Knøtten for de minste via Mygghenget til Kolsåsbakken. Eies av Stabæk IF, Fossum IF og Haslum IL.",
     "labels": [
       "Kollektiv",
       "Parkering",
@@ -151,13 +152,16 @@
     ],
     "address": "Gamle Ringeriksvei 222, 1353 Bærums Verk",
     "email": "post@kolsas-skisenter.no",
-    "booking": "https://kolsas.skiperformance.com/",
-    "bookingLabel": "Kjøp heiskort",
-    "extra": "Buss 150 til Steinsskogen. Tre parkeringsplasser, alle gratis. Den øvre fylles fort, så bruk de nedre på travle dager. Rullebåndet i Knøtten er gratis.",
-    "note": "Opplysningene er hentet fra Aktiv i Oslo, VisitNorway og skiresort.info. Jeg fikk ikke bekreftet anleggets egen nettside.",
+    "booking": "https://kolsasbakken.no/heiskort-priser/",
+    "bookingLabel": "Heiskort og priser",
+    "extra": "Sesongen 2026/27 starter snart, og det jobbes med nytt lysanlegg denne høsten. Buss 150 til Steinskogen. Gratis parkering på tre plasser, og den øvre fylles fort. Åpningstider: kolsasbakken.no/apningstider.",
+    "note": "At anlegget har fire heiser og at parkeringen er gratis, er hentet fra Aktiv i Oslo.",
     "kind": "Alpinanlegg",
     "cat": "Alpint rundt Oslo",
-    "motif": "slope"
+    "motif": "slope",
+    "phone": "46 46 31 47 / 97 68 78 59",
+    "web": "https://kolsasbakken.no/",
+    "webLabel": "kolsasbakken.no"
   },
   {
     "id": "lommedalen",
@@ -263,20 +267,26 @@
       "#9b4fd1"
     ],
     "wall": "#f1edf5",
-    "desc": "Slalåmbakke sørvest for Kolbotn, ved nordenden av Gjersjøen. Fire nedfarter (2 × 500 m og 2 × 170 m) og familieområde med egen nybegynnerbakke og barnevennlig heis.",
+    "desc": "Familievennlig slalåmbakke sørvest for Kolbotn, ved nordenden av Gjersjøen, med sol hele dagen og lite kø. Fire nedfarter (2 × 500 m og 2 × 170 m), familieområde, halfpipe, hopp og rails. Partneranlegg i Skimore.",
     "labels": [
-      "Parkering"
+      "Parkering",
+      "Skiutleie",
+      "Kunstsnø"
     ],
     "tags": [
-      "Familieområde"
+      "Familieområde",
+      "Terrengpark",
+      "Halfpipe"
     ],
     "address": "Ingierveien 19, 1410 Kolbotn",
     "phone": "412 12 870",
-    "extra": "Med bil: E18 til Mastemyr, av mot Kolbotn, til høyre ved Kolbotn sentrum før tunnelen og videre Kolbotnveien omtrent 1 km.",
-    "note": "Opplysningene er hentet fra VisitOslo og skiresort.info. Jeg fant ikke anleggets egen nettside.",
+    "extra": "Ifølge Skimore har anlegget Europas første permanente snøproduksjonsanlegg med stor kapasitet. Rikelig med gratis parkering. Alle må ha keycard (80 kr). Ski- og snowboardskole og utleie. Med bil: E18 til Mastemyr, av mot Kolbotn, til høyre ved Kolbotn sentrum før tunnelen og videre Kolbotnveien omtrent 1 km.",
+    "note": "Adresse og telefon er hentet fra skiresort.info. Jeg fikk ikke lest Skimores side om anlegget, bare et utdrag fra søk.",
     "kind": "Alpinanlegg",
     "cat": "Alpint rundt Oslo",
-    "motif": "slope"
+    "motif": "slope",
+    "web": "https://www.skimore.no/meny-partneranlegg/ingierkollen-slal%C3%A5msenter",
+    "webLabel": "Skimore"
   },
   {
     "id": "ringkollen",
@@ -289,16 +299,18 @@
       "#3e5c46"
     ],
     "wall": "#edf2ee",
-    "desc": "Alpinsenter og snøpark på Krokskogen, omtrent 600 meter over havet og en times kjøring fra Oslo.",
+    "desc": "Alpinsenter og snøpark på Krokskogen, omtrent 600 meter over havet og en times kjøring fra Oslo. Hovedvekten ligger på terrengparken, med rails og bokser.",
     "tags": [
       "Snøpark"
     ],
     "address": "Ringkollveien, Ringerike",
     "phone": "929 94 383",
-    "note": "Opplysningene er hentet fra VisitNorway. Jeg fant ikke anleggets egen nettside, så åpningstider og priser mangler.",
+    "note": "Åpningstider og priser er hentet fra VisitNorway (oppdatert januar 2024). Jeg fant ikke anleggets egen nettside.",
     "kind": "Alpinanlegg",
     "cat": "Alpint rundt Oslo",
-    "motif": "slope"
+    "motif": "slope",
+    "hours": "Lør–søn 10–16.",
+    "extra": "Dagskort 150 kr for voksne (15 år og eldre), 100 kr for barn."
   },
   {
     "id": "vardasen",
