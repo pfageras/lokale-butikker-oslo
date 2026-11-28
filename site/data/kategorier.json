@@ -53,6 +53,10 @@
       "Konserter": {
         "text": "Se alle konserter samlet, med sjanger",
         "url": "../konserter/"
+      },
+      "Standup": {
+        "text": "Se alle standupshow i Oslo på Oslo Standup",
+        "url": "https://www.oslostandup.no/"
       }
     }
   }
