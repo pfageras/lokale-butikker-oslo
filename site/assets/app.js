@@ -84,6 +84,24 @@ const motifs = {
     s += `<circle cx="${x+w*.48}" cy="${y+h*.43}" r="${h*.09}" fill="#f2c14e" opacity=".18"/>`;
     return s;
   },
+  pub(x, y, w, h) {
+    let s = `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#3b2a20" opacity=".85"/>`;
+    s += `<rect x="${x+w*.2}" y="${y+h*.1}" width="${w*.6}" height="${h*.38}" rx="3" fill="#14202e"/><rect x="${x+w*.23}" y="${y+h*.14}" width="${w*.54}" height="${h*.3}" fill="#3f8f4a"/>`;
+    s += `<line x1="${x+w*.5}" y1="${y+h*.14}" x2="${x+w*.5}" y2="${y+h*.44}" stroke="#fff" stroke-width="1"/><circle cx="${x+w*.5}" cy="${y+h*.29}" r="${h*.06}" fill="none" stroke="#fff" stroke-width="1"/>`;
+    s += `<circle cx="${x+w*.6}" cy="${y+h*.33}" r="${h*.025}" fill="#fff"/>`;
+    s += `<rect x="${x+w*.06}" y="${y+h*.66}" width="${w*.88}" height="${h*.06}" fill="#8a6a45"/>`;
+    [.22, .42, .62, .8].forEach(a => { s += `<rect x="${x+w*a-w*.035}" y="${y+h*.52}" width="${w*.07}" height="${h*.14}" rx="2" fill="#f2c14e" opacity=".9"/><rect x="${x+w*a-w*.035}" y="${y+h*.52}" width="${w*.07}" height="${h*.035}" fill="#fff"/>`; });
+    return s;
+  },
+  stage(x, y, w, h) {
+    let s = `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#1b1424"/>`;
+    s += `<path d="M${x} ${y} h${w*.18} q${-w*.05} ${h*.4} 0 ${h*.7} h${-w*.18} Z" fill="#8f1d2c"/><path d="M${x+w} ${y} h${-w*.18} q${w*.05} ${h*.4} 0 ${h*.7} h${w*.18} Z" fill="#8f1d2c"/>`;
+    [[.3, "#f2c14e"], [.5, "#ffffff"], [.7, "#e07a5f"]].forEach(([a, col]) => { s += `<path d="M${x+w*a} ${y} L${x+w*(a-.12)} ${y+h*.72} L${x+w*(a+.12)} ${y+h*.72} Z" fill="${col}" opacity=".18"/>`; });
+    s += `<rect x="${x}" y="${y+h*.72}" width="${w}" height="${h*.08}" fill="#5a4636"/>`;
+    s += `<circle cx="${x+w*.5}" cy="${y+h*.47}" r="${h*.05}" fill="#14202e"/><rect x="${x+w*.47}" y="${y+h*.52}" width="${w*.06}" height="${h*.2}" rx="3" fill="#14202e"/>`;
+    for (let i = 0; i < 9; i++) s += `<circle cx="${x+w*(.08+i*.105)}" cy="${y+h*.9}" r="${h*.055}" fill="#0c0a10"/>`;
+    return s;
+  },
   blank(x, y, w, h) { return `<rect x="${x+w*.2}" y="${y+h*.4}" width="${w*.6}" height="${h*.4}" fill="#9fb4c8" opacity=".4"/>`; }
 };
 
@@ -233,7 +251,9 @@ function categoryPage(cat, items) {
       grid.innerHTML = show.map(g => {
         const part = list.filter(s => s.cat === g);
         if (!part.length && filtering) return "";
+        const gl = cat.groupLinks && cat.groupLinks[g];
         return `<section class="group" id="gruppe-${esc(g.toLowerCase())}"><h2 class="group-h">${esc(g)} <span class="n">${part.length}</span></h2>
+          ${gl ? `<p class="group-link"><a href="${esc(gl.url)}" target="_blank" rel="noopener">${esc(gl.text)} →</a></p>` : ""}
           ${part.length ? `<div class="grid">${part.map(card).join("")}</div>` : `<p class="empty">Ingen ${esc(cat.item)}er her ennå.</p>`}</section>`;
       }).join("");
       const other = list.filter(s => !groups.includes(s.cat));

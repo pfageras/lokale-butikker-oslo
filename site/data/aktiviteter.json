@@ -1,0 +1,140 @@
+[
+  {
+    "id": "highbury",
+    "name": "The Highbury Pub",
+    "sign": "Highbury",
+    "kind": "Sportspub",
+    "cat": "Fotball",
+    "area": "Majorstuen",
+    "awning": [
+      "#b5121b",
+      "#ffffff",
+      "#b5121b"
+    ],
+    "wall": "#f3e6e4",
+    "motif": "pub",
+    "desc": "Sportspub i tradisjonell engelsk stil med god stemning og plasser både ute og inne. Fotballkamper på storskjerm, med litt lett mat og drikke. Quiz hver torsdag kl. 19 med 50 spørsmål, lag på inntil fem og ingen påmelding.",
+    "labels": [
+      "Storskjerm",
+      "Quiz",
+      "Åpent søndag"
+    ],
+    "tags": [
+      "Fotball",
+      "Pubquiz torsdag",
+      "Ute og inne"
+    ],
+    "address": "Bogstadveien 50, 0366 Oslo",
+    "hours": "Man–ons 15–00, tor 15–01, fre–lør 13–01, søn 14–00",
+    "phone": "22 46 17 71",
+    "email": "highbury@highbury.no",
+    "web": "https://www.highbury.no/",
+    "webLabel": "highbury.no",
+    "extra": "Aldersgrense 20 år hele dagen. Ring for å høre hvilke kamper som vises."
+  },
+  {
+    "id": "lille-andys",
+    "name": "Lille Andy's Pub",
+    "sign": "Lille Andy's",
+    "kind": "Sportspub",
+    "cat": "Fotball",
+    "area": "Frogner",
+    "awning": [
+      "#c8102e",
+      "#ffffff",
+      "#00a398"
+    ],
+    "wall": "#f1e5e2",
+    "motif": "pub",
+    "desc": "Liten sportspub på Frogner med fokus på Liverpool FC, med plass til rundt 40 gjester.",
+    "labels": [
+      "Storskjerm"
+    ],
+    "tags": [
+      "Fotball",
+      "Liverpool FC"
+    ],
+    "address": "Frognerveien 12B, 0263 Oslo",
+    "web": "https://vmkart.no/sted/305-lille-andys-pub/",
+    "webLabel": "vmkart.no",
+    "note": "Fant ingen egen nettside med åpningstider eller kontaktinfo. Adressen er fra Ballkart, beskrivelsen fra VM Kart."
+  },
+  {
+    "id": "rockefeller",
+    "name": "Rockefeller",
+    "kind": "Konsertscene",
+    "cat": "Konserter",
+    "area": "Sentrum",
+    "awning": [
+      "#14202e",
+      "#f2c14e",
+      "#14202e"
+    ],
+    "wall": "#ece6dc",
+    "motif": "stage",
+    "desc": "Konsertscene i det gamle Torggata Bad, som ble gjort om til konsertlokale i 1986. Plass til 1 300 stående i hovedsalen, galleriene og loungebarene. Samme hus har også den mindre scenen John Dee.",
+    "tags": [
+      "Rock og pop",
+      "1 300 stående",
+      "Torggata Bad"
+    ],
+    "address": "Mariboes gate 5B, Oslo",
+    "phone": "22 20 32 32",
+    "web": "https://rockefeller.no/",
+    "webLabel": "rockefeller.no",
+    "extra": "Program og billetter på rockefeller.no."
+  },
+  {
+    "id": "sentrum-scene",
+    "name": "Sentrum Scene",
+    "kind": "Konsertscene",
+    "cat": "Konserter",
+    "area": "Sentrum",
+    "awning": [
+      "#3a3a3a",
+      "#ffffff",
+      "#3a3a3a"
+    ],
+    "wall": "#e9e7e2",
+    "motif": "stage",
+    "desc": "Innendørs konsertscene i funkisbygget Samfunnshuset på Arbeidersamfunnets plass, med plass til 1 750. Lokalet var kino frem til 1988, og har siden 2006 vært drevet av samme selskap som Rockefeller.",
+    "tags": [
+      "Konserter",
+      "1 750 kapasitet",
+      "Funkisbygg"
+    ],
+    "address": "Arbeidersamfunnets plass 1, 0181 Oslo",
+    "phone": "22 20 32 32",
+    "web": "https://rockefeller.no/en/event-sentrumscene",
+    "webLabel": "rockefeller.no",
+    "extra": "Program og billetter på rockefeller.no."
+  },
+  {
+    "id": "opera-til-folket",
+    "name": "Opera til folket",
+    "sign": "Opera til folket",
+    "kind": "Opera for alle",
+    "cat": "Konserter",
+    "area": "Sentrum",
+    "awning": [
+      "#5b2a86",
+      "#ffffff",
+      "#c8a04a"
+    ],
+    "wall": "#efe8f4",
+    "motif": "stage",
+    "desc": "Stiftet 7. januar 2009 for å gjøre opera tilgjengelig for et bredt publikum. Arrangerer Lørdagsopera, en av Norges lengstlevende faste operaserier med ukentlige konserter vår og høst, i tillegg til operapub i Teaterkjeller'n, Opera for barna og Oslo Operafestival. Holder til på Gamle Raadhus Scene.",
+    "tags": [
+      "Lørdagsopera",
+      "Operapub",
+      "Opera for barna",
+      "Oslo Operafestival"
+    ],
+    "phone": "95 23 24 01",
+    "email": "info@operatilfolket.no",
+    "web": "https://operatilfolket.no/",
+    "webLabel": "operatilfolket.no",
+    "extra": "Lørdagsopera går hver lørdag fra februar til april og fra september til november. Se program på nettsiden.",
+    "note": "Nettsiden oppgir ingen gateadresse."
+  }
+]

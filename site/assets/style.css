@@ -80,6 +80,9 @@ dt{color:var(--mut)}dd{margin:0}
 .group-h{font-size:clamp(32px,4vw,44px);border-bottom:2px solid var(--accent);padding-bottom:8px;margin-bottom:20px;scroll-margin-top:20px}
 .group-h .n,.chip .n{font-family:Figtree,sans-serif;font-size:14px;color:var(--mut);font-weight:500;vertical-align:middle}
 .chip[aria-pressed=true] .n{color:#fff;opacity:.8}
+.group-link{margin:-8px 0 20px}
+.group-link a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:22px;background:var(--card);border:1.5px solid var(--accent);color:var(--accent);font-weight:600;text-decoration:none}
+.group-link a:hover{background:var(--accent);color:#fff}
 .empty-state{background:var(--card);border-radius:18px;padding:32px;max-width:62ch}
 .empty-state h2{margin-bottom:8px}
 

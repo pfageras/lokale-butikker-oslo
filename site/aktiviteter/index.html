@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aktiviteter i Oslo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Figtree:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-page="category" data-category="aktiviteter" data-root="..">
+<div class="top"><div class="wrap"><a class="brand" href="../">Lokalt i Oslo</a><nav id="nav" aria-label="Kategorier"></nav></div></div>
+<header class="band hero"><div class="wrap">
+  <h1 id="title">&nbsp;</h1>
+  <p class="lead" id="lead"></p>
+  <div class="street" id="street" aria-label="Gaterad"></div>
+</div></header>
+<div class="pave" aria-hidden="true"></div>
+<main class="band"><div class="wrap">
+  <div class="tools" role="toolbar" aria-label="Filtrer">
+    <div class="chips" id="chips"></div>
+    <input type="search" id="q" placeholder="Søk etter navn, vare eller bydel" aria-label="Søk">
+    <span class="count" id="count" aria-live="polite"></span>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>Ingen treff på søket.</p>
+</div></main>
+<footer class="band"><div class="wrap"><p>Opplysningene er hentet fra stedenes egne nettsider der ikke annet er oppgitt. Sjekk åpningstider før du drar. Illustrasjonene er tegnet for denne siden og viser ikke stedene slik de faktisk ser ut – følg lenkene for ekte bilder.</p></div></footer>
+<script src="../assets/app.js"></script>
+</body>
+</html>

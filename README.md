@@ -9,12 +9,14 @@ site/
   butikker/index.html     kategoriside (lik mal for alle kategorier)
   vinbarer/index.html       (kategorien heter «Vin»)
   restauranter/index.html
+  aktiviteter/index.html
   assets/style.css        felles utseende
   assets/app.js           felles logikk: meny, gaterad, kort, søk, filter
   data/kategorier.json    liste over kategorier (styrer meny og forside)
   data/butikker.json      stedene i hver kategori
   data/vinbarer.json
   data/restauranter.json
+  data/aktiviteter.json
 ```
 
 ## Legge til et sted
@@ -31,7 +33,7 @@ Legg til et objekt i `site/data/<kategori>.json`:
   "area": "Grünerløkka",
   "awning": ["#7a1f3d", "#ffffff", "#7a1f3d"],
   "wall": "#f3e4e8",
-  "motif": "wine",                 // deli | roses | cheese | fish | wine | barber | clothes | dining | blank
+  "motif": "wine",                 // deli | roses | cheese | fish | wine | barber | clothes | dining | pub | stage | blank
   "desc": "Beskrivelse.",
   "labels": ["Nettbutikk", "Levering"], // merker: klikkbare, brukes til filtrering (alle valgte må passe)
   "tags": ["Stikkord"],            // utvalg: beskrivende stikkord, vises på kortet og er søkbare
@@ -57,6 +59,7 @@ Hold listen kort – bruk bare disse:
 - Butikker: Sjømat, Ost, Spekemat, Italiensk, Nettbutikk, Levering, Catering, Åpent søndag
 - Vin: Mat, Bordbestilling, Arrangementer, Naturvin, Champagne, Åpent søndag
 - Restauranter: Bordbestilling, Private selskaper, Åpent søndag
+- Aktiviteter: Storskjerm, Quiz, Åpent søndag
 
 Beskrivende detaljer (merkevarer, retter osv.) hører hjemme i `tags` (utvalg), som er søkbart.
 
@@ -65,7 +68,8 @@ sortering huskes i nettleseren per kategori.
 
 ## Legge til en kategori
 1. Legg den til i `site/data/kategorier.json` (slug, title, nav, lead, item, accent, accentDeep,
-   og eventuelt `groups` for faste grupper med egne overskrifter, f.eks. `["Mat","Klær","Annet"]`).
+   og eventuelt `groups` for faste grupper med egne overskrifter, f.eks. `["Mat","Klær","Annet"]`,
+   og `groupLinks` for en lenkeknapp under en gruppeoverskrift, f.eks. Ballkart under Fotball).
 2. Lag `site/data/<slug>.json` med `[]`.
 3. Kopier `site/vinbarer/` til `site/<slug>/` og endre `data-category` og `<title>` i `index.html`.
 

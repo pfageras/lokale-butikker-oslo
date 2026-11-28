@@ -30,5 +30,25 @@
     "item": "restaurant",
     "accent": "#2f5d3a",
     "accentDeep": "#1c3a24"
+  },
+  {
+    "slug": "aktiviteter",
+    "title": "Aktiviteter",
+    "nav": "Aktiviteter",
+    "lead": "Fotball, konserter og andre ting å gjøre i Oslo. Trykk på en fasade for å gå rett til stedet.",
+    "item": "sted",
+    "accent": "#b5452a",
+    "accentDeep": "#6e2716",
+    "groups": [
+      "Fotball",
+      "Konserter",
+      "Annet"
+    ],
+    "groupLinks": {
+      "Fotball": {
+        "text": "Finn flere barer og puber som viser kampen på Ballkart",
+        "url": "https://ballkart.no/"
+      }
+    }
   }
 ]
