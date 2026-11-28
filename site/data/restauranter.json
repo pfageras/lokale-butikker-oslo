@@ -130,5 +130,39 @@
     "webLabel": "vadio-oslo.com",
     "booking": "https://www.vadio-oslo.com/book",
     "note": "Nettsiden oppgir ikke åpningstider eller telefon."
+  },
+  {
+    "id": "osteria-de-campo",
+    "name": "Osteria de Campo",
+    "sign": "Osteria Campo",
+    "kind": "Romersk osteria",
+    "cat": "Restaurant",
+    "area": "Frogner",
+    "awning": [
+      "#8c2f1b",
+      "#f6e7c8",
+      "#2e6b3a"
+    ],
+    "wall": "#f3e7d6",
+    "motif": "dining",
+    "desc": "Italiensk nabolagsrestaurant midt på Frogner, der kjøkkentradisjon møter stemningen fra Trastevere i Roma. Åpnet sommeren 2025, og menyen har vekt på romerske, lokale smaker heller enn de typiske italienske rettene. Søsterrestaurant til Campo de' Fiori, med Fabio Pezzoli som restaurantsjef.",
+    "labels": [
+      "Bordbestilling",
+      "Åpent søndag"
+    ],
+    "tags": [
+      "Italiensk",
+      "Romersk",
+      "Pasta",
+      "Pizza",
+      "Vin"
+    ],
+    "address": "Bygdøy allé 53, 0265 Oslo",
+    "hours": "Man 16–21, tir–fre 16–22, lør 12–22, søn 14–21",
+    "phone": "22 44 44 44",
+    "email": "post@camposteria.no",
+    "web": "https://camposteria.no/",
+    "webLabel": "camposteria.no",
+    "extra": "Bestill bord på telefon 22 44 44 44 eller 924 32 222, eller via nettsiden. Reduserer du antall gjester mindre enn 48 timer før, kan det bli gebyr."
   }
 ]
