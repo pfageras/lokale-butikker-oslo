@@ -1306,5 +1306,60 @@
     "booking": "https://fore.no/book",
     "bookingLabel": "Book en boks",
     "extra": "Medlemskap fra 649 kr i måneden (inkluderer én time i måneden). Arrangerer også firmaarrangementer og afterwork."
+  },
+  {
+    "id": "vulkan-arena",
+    "name": "Vulkan Arena",
+    "sign": "Vulkan Arena",
+    "kind": "Konsert- og klubbscene",
+    "cat": "Konserter",
+    "area": "Grünerløkka",
+    "awning": [
+      "#d6452e",
+      "#14202e",
+      "#d6452e"
+    ],
+    "wall": "#efe6e2",
+    "motif": "stage",
+    "desc": "Konsert- og klubbscene på Vulkan ved Akerselva, der det stadig dukker opp både nasjonale og internasjonale artister. Plass til opptil 950. I første etasje ligger sportspuben Pokalen.",
+    "tags": [
+      "Konserter",
+      "Klubb",
+      "Opptil 950"
+    ],
+    "address": "Vulkan 26, 0178 Oslo",
+    "email": "post@vulkanarena.no",
+    "web": "https://vulkanarena.no/",
+    "webLabel": "vulkanarena.no",
+    "events": [
+      {
+        "date": "2026-11-28",
+        "title": "The Hardkiss"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "Kristi Brud"
+      },
+      {
+        "date": "2026-12-05",
+        "title": "Paul Oakenfold"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Kalandra",
+        "url": "https://vulkanarena.no/events/kalandra/0IGe8GKAo1"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Death By Unga Bunga"
+      }
+    ],
+    "eventsMore": {
+      "text": "Hele programmet",
+      "url": "https://vulkanarena.no/program"
+    },
+    "eventsNote": "Vulkan Arenas egen programside viste ikke datoer. Dette er de fem neste av 26 kommende konserter ifølge Songkick.",
+    "eventsUpdated": "2026-11-28",
+    "note": "VisitOslo oppgir adressen Maridalsveien 13 B. Adressen over er fra Vulkan Arenas egen nettside."
   }
 ]
