@@ -64,12 +64,13 @@
     "slug": "ski",
     "title": "Ski",
     "nav": "Ski",
-    "lead": "Alpinanlegg og startsteder for langrenn i Oslo. Trykk på et sted for status, føremelding og veibeskrivelse.",
+    "lead": "Alpinanlegg i Oslo og nabokommunene, og startsteder for langrenn. Trykk på et sted for status, føremelding og veibeskrivelse.",
     "item": "sted",
     "accent": "#2a6f97",
     "accentDeep": "#184a66",
     "groups": [
-      "Alpint",
+      "Alpint i Oslo",
+      "Alpint i nabokommunene",
       "Langrenn"
     ],
     "groupLinks": {

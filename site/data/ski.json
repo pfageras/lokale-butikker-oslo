@@ -4,7 +4,7 @@
     "name": "Skimore Oslo",
     "sign": "Skimore",
     "kind": "Alpinanlegg",
-    "cat": "Alpint",
+    "cat": "Alpint i Oslo",
     "area": "Tryvann",
     "awning": [
       "#2a6f97",
@@ -38,7 +38,7 @@
     "name": "Oslo Skisenter Grefsenkollen",
     "sign": "Oslo Skisenter",
     "kind": "Alpinanlegg",
-    "cat": "Alpint",
+    "cat": "Alpint i Oslo",
     "area": "Grefsen",
     "awning": [
       "#c0392b",
@@ -71,7 +71,7 @@
     "name": "Sloreåsen alpinbakke",
     "sign": "Sloreåsen",
     "kind": "Alpinbakke",
-    "cat": "Alpint",
+    "cat": "Alpint i Oslo",
     "area": "Ljan",
     "awning": [
       "#1f7a4d",
@@ -94,6 +94,211 @@
     "webLabel": "ljanalpin.no",
     "extra": "Gratis heis på fredager (FreeFriday). Oslo kommune har bygget nytt snøproduksjonsanlegg, ferdig i april 2026.",
     "note": "Nettsiden oppgir ikke åpningstider eller priser."
+  },
+  {
+    "id": "kirkerudbakken",
+    "name": "Kirkerudbakken",
+    "area": "Bærum",
+    "awning": [
+      "#1d4f91",
+      "#ffffff",
+      "#1d4f91"
+    ],
+    "wall": "#e8eef6",
+    "desc": "Asker og Bærums største alpinanlegg, ved Vøyenenga nær Sandvika. Tre heiser og fire nedfarter for alle nivåer, stor barnebakke og terrengpark med rails og hopp. Drives av Bærums Skiklub.",
+    "labels": [
+      "Kollektiv",
+      "Parkering",
+      "Skiutleie"
+    ],
+    "tags": [
+      "Terrengpark",
+      "Barnebakke"
+    ],
+    "address": "Borkenveien 4, 1339 Vøyenenga",
+    "phone": "67 13 04 32",
+    "web": "https://www.kirkerudbakken.no/",
+    "webLabel": "kirkerudbakken.no",
+    "booking": "https://kirkerudbakken.skiperformance.com/",
+    "bookingLabel": "Kjøp heiskort",
+    "extra": "Buss 240 fra Sandvika bussterminal stopper rett utenfor. Gratis parkering.",
+    "note": "Opplysningene er hentet fra VisitNorway og VisitOslo. Jeg fikk ikke lest anleggets egen side.",
+    "kind": "Alpinanlegg",
+    "cat": "Alpint i nabokommunene",
+    "motif": "slope"
+  },
+  {
+    "id": "kolsas",
+    "name": "Kolsås Skisenter",
+    "sign": "Kolsås",
+    "area": "Bærum",
+    "awning": [
+      "#2e8b57",
+      "#ffffff",
+      "#2e8b57"
+    ],
+    "wall": "#eaf3ee",
+    "desc": "På østsiden av Kolsåstoppen, 10 minutter fra Bekkestua. Fire heiser og bakker for hele familien, fra Knøtten for de minste til Kolsåsbakken. Eies av Stabæk IF, Fossum IF og Haslum IL.",
+    "labels": [
+      "Kollektiv",
+      "Parkering",
+      "Skiutleie"
+    ],
+    "tags": [
+      "Terrengpark",
+      "Skicross",
+      "Barnebakke"
+    ],
+    "address": "Gamle Ringeriksvei 222, 1353 Bærums Verk",
+    "email": "post@kolsas-skisenter.no",
+    "booking": "https://kolsas.skiperformance.com/",
+    "bookingLabel": "Kjøp heiskort",
+    "extra": "Buss 150 til Steinsskogen. Tre parkeringsplasser, alle gratis. Den øvre fylles fort, så bruk de nedre på travle dager. Rullebåndet i Knøtten er gratis.",
+    "note": "Opplysningene er hentet fra Aktiv i Oslo, VisitNorway og skiresort.info. Jeg fikk ikke bekreftet anleggets egen nettside.",
+    "kind": "Alpinanlegg",
+    "cat": "Alpint i nabokommunene",
+    "motif": "slope"
+  },
+  {
+    "id": "lommedalen",
+    "name": "Lommedalen Skisenter",
+    "sign": "Lommedalen",
+    "area": "Bærum",
+    "awning": [
+      "#d7892a",
+      "#ffffff",
+      "#d7892a"
+    ],
+    "wall": "#f5efe6",
+    "desc": "Familiebakke midt i Lommedalen, også kjent som Krydsbybakken, 15 minutter fra Bekkestua og Sandvika. Hovedbakke med terrengpark, en bakke ved siden av og et barneområde nederst.",
+    "labels": [
+      "Kollektiv"
+    ],
+    "tags": [
+      "Terrengpark",
+      "Barneområde"
+    ],
+    "address": "Slalåmveien 40, 1350 Lommedalen",
+    "phone": "40 00 73 33",
+    "web": "http://lommedalenskisenter.no/",
+    "webLabel": "lommedalenskisenter.no",
+    "booking": "https://lommedalen.skiperformance.com/",
+    "bookingLabel": "Kjøp heiskort",
+    "extra": "Buss 210 til Slalomveien, så omtrent 400 meter å gå. Gratis utlån av ski- og snowboardutstyr til barn og unge.",
+    "note": "Opplysningene er hentet fra VisitNorway og anleggets billettside.",
+    "kind": "Alpinanlegg",
+    "cat": "Alpint i nabokommunene",
+    "motif": "slope"
+  },
+  {
+    "id": "varingskollen",
+    "name": "Varingskollen Alpinsenter",
+    "sign": "Varingskollen",
+    "area": "Nittedal",
+    "awning": [
+      "#c0392b",
+      "#ffffff",
+      "#c0392b"
+    ],
+    "wall": "#f6ecea",
+    "desc": "Alpinsenter i Hakadal, 30 minutter fra Oslo sentrum med tog eller bil. Seks alpinbakker og to terrengbakker, fra korte og enkle traseer til de mest krevende nedfartene i Akershus.",
+    "labels": [
+      "Kollektiv"
+    ],
+    "tags": [
+      "Terrengpark",
+      "Skiverksted"
+    ],
+    "address": "Vargveien 21, 1488 Hakadal",
+    "phone": "67 07 56 49",
+    "email": "info@varingskollen.no",
+    "hours": "Man–fre 16–21, lør–søn 10–17.",
+    "web": "https://www.varingskollen.no/",
+    "webLabel": "varingskollen.no",
+    "booking": "https://varingskollen.skiperformance.com/",
+    "bookingLabel": "Kjøp heiskort",
+    "note": "Åpningstidene står på den engelske siden deres. Jeg vet ikke om de gjelder hele sesongen.",
+    "kind": "Alpinanlegg",
+    "cat": "Alpint i nabokommunene",
+    "motif": "slope"
+  },
+  {
+    "id": "sno",
+    "name": "SNØ",
+    "kind": "Innendørs skianlegg",
+    "area": "Lørenskog",
+    "awning": [
+      "#17b0b0",
+      "#ffffff",
+      "#17b0b0"
+    ],
+    "wall": "#e6f5f5",
+    "desc": "Innendørs skianlegg som er åpent hele året, 17 minutter fra Oslo sentrum. Alpinbakker, terrengpark, 1 km langrennsløype, isklatring og SNØborgen for barn.",
+    "labels": [
+      "Kollektiv",
+      "Skiutleie"
+    ],
+    "tags": [
+      "Innendørs",
+      "Helårsåpent",
+      "Langrenn"
+    ],
+    "address": "Snøfonna 5, 1470 Lørenskog",
+    "phone": "916 31 490",
+    "email": "kontakt@snooslo.no",
+    "web": "https://snooslo.no/",
+    "webLabel": "snooslo.no",
+    "extra": "Omtrent 500 meter å gå fra Lørenskog stasjon. Skipass kjøpes på forhånd på nettsiden. Åpningstider: se snooslo.no.",
+    "cat": "Alpint i nabokommunene",
+    "motif": "slope"
+  },
+  {
+    "id": "ingierkollen",
+    "name": "Ingierkollen Slalåmsenter",
+    "sign": "Ingierkollen",
+    "area": "Nordre Follo",
+    "awning": [
+      "#9b4fd1",
+      "#ffffff",
+      "#9b4fd1"
+    ],
+    "wall": "#f1edf5",
+    "desc": "Slalåmbakke sørvest for Kolbotn, ved nordenden av Gjersjøen. Fire nedfarter (2 × 500 m og 2 × 170 m) og familieområde med egen nybegynnerbakke og barnevennlig heis.",
+    "labels": [
+      "Parkering"
+    ],
+    "tags": [
+      "Familieområde"
+    ],
+    "address": "Ingierveien 19, 1410 Kolbotn",
+    "phone": "412 12 870",
+    "extra": "Med bil: E18 til Mastemyr, av mot Kolbotn, til høyre ved Kolbotn sentrum før tunnelen og videre Kolbotnveien omtrent 1 km.",
+    "note": "Opplysningene er hentet fra VisitOslo og skiresort.info. Jeg fant ikke anleggets egen nettside.",
+    "kind": "Alpinanlegg",
+    "cat": "Alpint i nabokommunene",
+    "motif": "slope"
+  },
+  {
+    "id": "ringkollen",
+    "name": "Ringkollen Alpinsenter",
+    "sign": "Ringkollen",
+    "area": "Ringerike",
+    "awning": [
+      "#3e5c46",
+      "#ffffff",
+      "#3e5c46"
+    ],
+    "wall": "#edf2ee",
+    "desc": "Alpinsenter og snøpark på Krokskogen, omtrent 600 meter over havet og en times kjøring fra Oslo.",
+    "tags": [
+      "Snøpark"
+    ],
+    "address": "Ringkollveien, Ringerike",
+    "phone": "929 94 383",
+    "note": "Opplysningene er hentet fra VisitNorway. Jeg fant ikke anleggets egen nettside, så åpningstider og priser mangler.",
+    "kind": "Alpinanlegg",
+    "cat": "Alpint i nabokommunene",
+    "motif": "slope"
   },
   {
     "id": "holmenkollen",
