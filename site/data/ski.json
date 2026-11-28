@@ -524,6 +524,117 @@
     "extra": "Stor utfartsparkering ved Skullerudstua."
   },
   {
+    "id": "skansebakken",
+    "name": "Skansebakken",
+    "area": "Sørkedalen",
+    "awning": [
+      "#2e8b57",
+      "#ffffff",
+      "#2e8b57"
+    ],
+    "wall": "#eaf3ee",
+    "desc": "Helt innerst i Sørkedalen, der Sørkedalsveien slutter. Her er endeholdeplassen for bussen gjennom dalen. Mange går fra Ringkollen via Løvlia og ned hit.",
+    "labels": [
+      "Kollektiv"
+    ],
+    "tags": [
+      "Nordmarka syd",
+      "Krokskogen"
+    ],
+    "address": "Skansebakken, Sørkedalen, Oslo",
+    "web": "https://lokalhistoriewiki.no/wiki/Skansebakken_under_Venner",
+    "webLabel": "Lokalhistoriewiki",
+    "extra": "Veien videre innover i marka, Ospeskogveien, er bomvei.",
+    "note": "Skiforeningens side om stedet lastet ikke. Opplysningene er hentet fra Lokalhistoriewiki og newsinenglish.no.",
+    "kind": "Startsted",
+    "cat": "Langrenn i Oslo",
+    "motif": "xc",
+    "booking": "https://www.skiforeningen.no/utimarka/hovedforemelding/",
+    "bookingLabel": "Føremelding"
+  },
+  {
+    "id": "lakeberget",
+    "name": "Låkeberget",
+    "area": "Maridalen",
+    "awning": [
+      "#3b7ddd",
+      "#ffffff",
+      "#3b7ddd"
+    ],
+    "wall": "#eaf0f8",
+    "desc": "Den første store parkeringsplassen i Maridalen, 175 meter over havet. Et utmerket utgangspunkt for turer i den sørlige delen av Nordmarka.",
+    "labels": [
+      "Parkering"
+    ],
+    "tags": [
+      "Nordmarka syd"
+    ],
+    "address": "Låkeberget, Maridalen, Oslo",
+    "web": "https://www.skiforeningen.no/utimarka/omrader/nordmarka-syd/steder/lakeberget/",
+    "webLabel": "Skiforeningen",
+    "kind": "Startsted",
+    "cat": "Langrenn i Oslo",
+    "motif": "xc",
+    "booking": "https://www.skiforeningen.no/utimarka/hovedforemelding/",
+    "bookingLabel": "Føremelding"
+  },
+  {
+    "id": "hammeren",
+    "name": "Hammeren",
+    "area": "Maridalen",
+    "awning": [
+      "#6b6f7a",
+      "#ffffff",
+      "#6b6f7a"
+    ],
+    "wall": "#eef0f2",
+    "desc": "Viktig innfallsport til Nordmarka sommer som vinter, 153 meter over havet. Lett å komme til med bil eller buss.",
+    "labels": [
+      "Kollektiv"
+    ],
+    "tags": [
+      "Nordmarka syd"
+    ],
+    "address": "Hammeren, Maridalen, Oslo",
+    "web": "https://www.skiforeningen.no/utimarka/omrader/nordmarka-syd/steder/hammeren/",
+    "webLabel": "Skiforeningen",
+    "extra": "Begrenset parkering.",
+    "kind": "Startsted",
+    "cat": "Langrenn i Oslo",
+    "motif": "xc",
+    "booking": "https://www.skiforeningen.no/utimarka/hovedforemelding/",
+    "bookingLabel": "Føremelding"
+  },
+  {
+    "id": "movatn",
+    "name": "Movatn",
+    "area": "Lillomarka",
+    "awning": [
+      "#c43f98",
+      "#ffffff",
+      "#c43f98"
+    ],
+    "wall": "#f5ebf2",
+    "desc": "Togstasjon på Gjøvikbanen, 273 meter over havet, og et fint utgangspunkt for skiturer. Toget fra Kjelsås til Movatn tar 9 minutter.",
+    "labels": [
+      "Kollektiv"
+    ],
+    "tags": [
+      "Tog",
+      "Lillomarka"
+    ],
+    "address": "Movatn stasjon",
+    "web": "https://www.skiforeningen.no/utimarka/omrader/lillomarka-og-gjellerasen/steder/movatn/",
+    "webLabel": "Skiforeningen",
+    "extra": "Det er ingen parkering for skiturister ved stasjonen. Skiforeningen ber folk parkere ved Kjelsås eller Grefsen stasjon og ta toget.",
+    "note": "Skiforeningen oppgir ikke kommune. Jeg har plassert stedet under Oslo uten å ha bekreftet det.",
+    "kind": "Startsted",
+    "cat": "Langrenn i Oslo",
+    "motif": "xc",
+    "booking": "https://www.skiforeningen.no/utimarka/hovedforemelding/",
+    "bookingLabel": "Føremelding"
+  },
+  {
     "id": "mylla",
     "name": "Mylla",
     "sign": "Mylla",
@@ -688,6 +799,93 @@
     "web": "https://www.skiforeningen.no/utimarka/omrader/ostmarka/steder/losby/",
     "webLabel": "Skiforeningen",
     "note": "Skiforeningens side oppgir ikke kommune eller kollektivtilbud.",
+    "kind": "Utfartssted",
+    "cat": "Langrenn utenfor Oslo",
+    "motif": "xc",
+    "booking": "https://www.skiforeningen.no/utimarka/hovedforemelding/",
+    "bookingLabel": "Føremelding"
+  },
+  {
+    "id": "grua",
+    "name": "Grua",
+    "area": "Nordmarka nord",
+    "awning": [
+      "#8a5a36",
+      "#ffffff",
+      "#8a5a36"
+    ],
+    "wall": "#f3efe8",
+    "desc": "Sentralt startsted sommer og vinter for turer innover i Nordmarka eller inn i Romeriksåsene, 371 meter over havet.",
+    "labels": [
+      "Kollektiv",
+      "Parkering"
+    ],
+    "tags": [
+      "Nordmarka nord",
+      "Romeriksåsene",
+      "Tog"
+    ],
+    "address": "Grua, Lunner",
+    "web": "https://www.skiforeningen.no/utimarka/omrader/nordmarka-nord/steder/grua/",
+    "webLabel": "Skiforeningen",
+    "extra": "Lett å komme til med tog på Gjøvikbanen.",
+    "note": "Skiforeningen oppgir ikke kommune. Lunner er hentet fra Visit Østnorge.",
+    "kind": "Utfartssted",
+    "cat": "Langrenn utenfor Oslo",
+    "motif": "xc",
+    "booking": "https://www.skiforeningen.no/utimarka/hovedforemelding/",
+    "bookingLabel": "Føremelding"
+  },
+  {
+    "id": "franskleiv",
+    "name": "Franskleiv",
+    "area": "Vestmarka",
+    "awning": [
+      "#1f7a4d",
+      "#ffffff",
+      "#1f7a4d"
+    ],
+    "wall": "#eef4ef",
+    "desc": "Ved Vestmarksetra, omtrent 1 km ovenfor Kattås, 223 meter over havet. Et av de mest brukte utgangspunktene i Vestmarka, med preparerte skiløyper i flere retninger.",
+    "labels": [
+      "Parkering"
+    ],
+    "tags": [
+      "Vestmarka"
+    ],
+    "address": "Franskleiv, Vestmarksetra",
+    "web": "https://www.skiforeningen.no/utimarka/omrader/vestmarka/steder/franskleiv/",
+    "webLabel": "Skiforeningen",
+    "extra": "Stor parkeringsplass.",
+    "kind": "Utfartssted",
+    "cat": "Langrenn utenfor Oslo",
+    "motif": "xc",
+    "booking": "https://www.skiforeningen.no/utimarka/hovedforemelding/",
+    "bookingLabel": "Føremelding"
+  },
+  {
+    "id": "fossum",
+    "name": "Fossum",
+    "area": "Bærumsmarka",
+    "awning": [
+      "#d7892a",
+      "#14202e",
+      "#d7892a"
+    ],
+    "wall": "#f5efe6",
+    "desc": "Godt utgangspunkt for turer i Bærumsmarka hele året, 170 meter over havet. 5 km lysløype og skiløyper fra klubbhuset, i tillegg til hoppbakker og skiskytterarena.",
+    "labels": [
+      "Lysløype",
+      "Parkering"
+    ],
+    "tags": [
+      "Bærumsmarka",
+      "Kiosk i helgene"
+    ],
+    "address": "Fossum, Bærum",
+    "web": "https://www.skiforeningen.no/utimarka/omrader/barumsmarka/steder/fossum/",
+    "webLabel": "Skiforeningen",
+    "extra": "Parkering ved klubbhuset. Fossum IF driver kiosken i helgene.",
     "kind": "Utfartssted",
     "cat": "Langrenn utenfor Oslo",
     "motif": "xc",
