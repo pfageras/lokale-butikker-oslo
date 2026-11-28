@@ -115,6 +115,16 @@ const motifs = {
     for (let i = 0; i < 9; i++) s += `<circle cx="${x+w*(.08+i*.105)}" cy="${y+h*.9}" r="${h*.055}" fill="#0c0a10"/>`;
     return s;
   },
+  sauna(x, y, w, h) {
+    let s = `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#bcd6e6"/><rect x="${x}" y="${y+h*.72}" width="${w}" height="${h*.28}" fill="#2f6f95"/>`;
+    s += `<path d="M${x+w*.2} ${y+h*.72} v${-h*.32} l${w*.22} ${-h*.16} l${w*.22} ${h*.16} v${h*.32} Z" fill="#8a5a36"/>`;
+    for (let i = 1; i < 6; i++) s += `<line x1="${x+w*.2}" y1="${y+h*(.4+i*.055)}" x2="${x+w*.64}" y2="${y+h*(.4+i*.055)}" stroke="#6b4429" stroke-width="1"/>`;
+    s += `<rect x="${x+w*.37}" y="${y+h*.52}" width="${w*.1}" height="${h*.2}" fill="#3b2617"/><rect x="${x+w*.52}" y="${y+h*.2}" width="${w*.04}" height="${h*.12}" fill="#555"/>`;
+    [[.54, .14], [.58, .06], [.62, -.01]].forEach(([a, b]) => { s += `<circle cx="${x+w*a}" cy="${y+h*Math.max(b, .02)}" r="${h*.04}" fill="#fff" opacity=".7"/>`; });
+    s += `<path d="M${x+w*.66} ${y+h*.72} h${w*.3}" stroke="#d9c7a6" stroke-width="4"/>`;
+    [.2, .45, .7].forEach(a => { s += `<path d="M${x+w*(a-.06)} ${y+h*.86} q${w*.03} ${-h*.03} ${w*.06} 0 t${w*.06} 0" fill="none" stroke="#fff" stroke-width="1.5" opacity=".6"/>`; });
+    return s;
+  },
   blank(x, y, w, h) { return `<rect x="${x+w*.2}" y="${y+h*.4}" width="${w*.6}" height="${h*.4}" fill="#9fb4c8" opacity=".4"/>`; }
 };
 

@@ -34,7 +34,7 @@ Legg til et objekt i `site/data/<kategori>.json`:
   "area": "Grünerløkka",
   "awning": ["#7a1f3d", "#ffffff", "#7a1f3d"],
   "wall": "#f3e4e8",
-  "motif": "wine",                 // deli | roses | cheese | fish | wine | barber | clothes | dining | pub | stage | blank
+  "motif": "wine",                 // deli | roses | cheese | fish | wine | barber | clothes | dining | pub | stage | sauna | blank
   "desc": "Beskrivelse.",
   "labels": ["Nettbutikk", "Levering"], // merker: klikkbare, brukes til filtrering (alle valgte må passe)
   "tags": ["Stikkord"],            // utvalg: beskrivende stikkord, vises på kortet og er søkbare

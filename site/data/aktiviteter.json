@@ -1361,5 +1361,40 @@
     "eventsNote": "Vulkan Arenas egen programside viste ikke datoer. Dette er de fem neste av 26 kommende konserter ifølge Songkick.",
     "eventsUpdated": "2026-11-28",
     "note": "VisitOslo oppgir adressen Maridalsveien 13 B. Adressen over er fra Vulkan Arenas egen nettside."
+  },
+  {
+    "id": "oslo-badstuforening",
+    "name": "Oslo Badstuforening",
+    "sign": "Badstuforeningen",
+    "kind": "Badstuer ved sjøen og i byen",
+    "cat": "Annet",
+    "area": "Bjørvika",
+    "awning": [
+      "#8a4b2a",
+      "#f4e3c1",
+      "#8a4b2a"
+    ],
+    "wall": "#e3eef3",
+    "motif": "sauna",
+    "desc": "Frivillig medlemsforening med slagordet «Badstue til folket!», som vil gi hele Oslo tilgang til gode, varme badstuer. Alle kan bruke badstuene, men det lønner seg å være medlem. Badstuene ligger blant annet på Sukkerbiten og Langkaia i Bjørvika, Kroloftet, Hvervenbukta, i Storgata, på Grefsenkollen og på Sagene folkebad.",
+    "labels": [
+      "Åpent søndag"
+    ],
+    "tags": [
+      "Fellesbadstue",
+      "Privat badstue",
+      "Ritualer",
+      "Medlemskap"
+    ],
+    "address": "Nylandsveien 28, 0150 Oslo",
+    "hours": "Alle dager 7–23",
+    "phone": "22 29 07 00",
+    "email": "post@oslobadstuforening.no",
+    "web": "https://oslobadstuforening.no/",
+    "webLabel": "oslobadstuforening.no",
+    "booking": "https://oslobadstuforening.no/fellesbadstue/",
+    "bookingLabel": "Book fellesbadstue",
+    "extra": "Adressen over er Sukkerbiten. Andre steder: Langkaia 1, Arnljot Gellines vei 41 (Kroloftet), Ljansbrukveien 6 (Hvervenbukta), Storgata 36J og Grefsenkollveien 100. Medlemskap 400 kr for nye medlemmer i 2026. Telefonen er betjent tirsdag og torsdag 10–14.",
+    "note": "Nettsiden oppgir ikke pris for enkeltbillett på forsiden."
   }
 ]
