@@ -30,5 +30,32 @@
     "booking": "https://www.enoteca.no/reservation",
     "extra": "Bestill bord til kvelden i god tid på telefon.",
     "note": "Nettsiden beskriver Enoteca som restaurant og vinsted. Adressen står både som Bygdøy allé 59 og 59c."
+  },
+  {
+    "id": "rebel-society",
+    "name": "Rebel Society",
+    "kind": "Pop-up vinbar",
+    "cat": "Pop-up",
+    "area": "Oslo",
+    "awning": [
+      "#1b1b1b",
+      "#f2c14e",
+      "#1b1b1b"
+    ],
+    "wall": "#efe9dd",
+    "motif": "wine",
+    "desc": "Liten pop-up vinbar «for de unike smakene», drevet av Rebel Group. Temakvelder med besøkende vinmakere og regioner som Burgund, Champagne, Piemonte og Riesling, i tillegg til vinkurs og vinmesser.",
+    "tags": [
+      "Temakvelder",
+      "Besøkende vinmakere",
+      "Vinkurs",
+      "Vinmesser"
+    ],
+    "hours": "Torsdager 17–23 fra 3. september til 3. desember 2026",
+    "email": "post@rebelgroup.no",
+    "web": "https://www.rebelsociety.no/",
+    "webLabel": "rebelsociety.no",
+    "extra": "Påmelding til vinkurs skjer via lenker på nettsiden. Ingen bordbestilling.",
+    "note": "Nettsiden oppgir ikke fast adresse for torsdagsbaren, og ingenting om hva som skjer etter 3. desember. Arrangementene holdes på ulike steder. Sjekk nettsiden for hvert arrangement."
   }
 ]
