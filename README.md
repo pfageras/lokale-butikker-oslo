@@ -29,9 +29,10 @@ Legg til et objekt i `site/data/<kategori>.json`:
   "area": "Grünerløkka",
   "awning": ["#7a1f3d", "#ffffff", "#7a1f3d"],
   "wall": "#f3e4e8",
-  "motif": "wine",                 // deli | roses | cheese | fish | wine | barber | blank
+  "motif": "wine",                 // deli | roses | cheese | fish | wine | barber | clothes | blank
   "desc": "Beskrivelse.",
-  "tags": ["Stikkord"],
+  "labels": ["Nettbutikk", "Levering"], // merker: klikkbare, brukes til filtrering (alle valgte må passe)
+  "tags": ["Stikkord"],            // utvalg: beskrivende stikkord, vises på kortet og er søkbare
   "address": "Gate 1, 0000 Oslo",
   "hours": "Tir–lør 16–01",
   "phone": "00 00 00 00",
@@ -45,6 +46,15 @@ Legg til et objekt i `site/data/<kategori>.json`:
 }
 ```
 Felt som mangler blir bare utelatt på kortet.
+
+### Merker
+`labels` er stedets merker. Alle merker i en kategori vises som filterknapper over listen med antall treff,
+og knappene på kortene kan også klikkes. Velger du flere merker, vises bare steder som har alle.
+Bruk samme stavemåte overalt, så samles de. Eksempler i bruk: Nettbutikk, Levering, Catering, Brukt,
+Innlevering, Merkeklær, Over 100 år, Bordbestilling, Timebestilling.
+
+Siden kan også sorteres etter gruppe, navn, område eller antall merker. Valg av gruppe, merker, søk og
+sortering huskes i nettleseren per kategori.
 
 ## Legge til en kategori
 1. Legg den til i `site/data/kategorier.json` (slug, title, nav, lead, item, accent, accentDeep,

@@ -64,6 +64,16 @@ const motifs = {
     for (let i = 0; i < 5; i++) s += `<path d="M${x+w*.06} ${y+h*(.14+i*.12)} l${w*.07} ${-h*.05} v${h*.05} l${-w*.07} ${h*.05} Z" fill="${i%2?"#1d4f91":"#d6453d"}"/>`;
     return s;
   },
+  clothes(x, y, w, h) {
+    let s = `<line x1="${x+w*.06}" y1="${y+h*.16}" x2="${x+w*.94}" y2="${y+h*.16}" stroke="#6b4a2b" stroke-width="3"/>`;
+    [["#c9a27e", .17], ["#5b7c99", .39], ["#d98c8c", .61], ["#3e5c46", .83]].forEach(([col, a], i) => { const cx = x+w*a, top = y+h*.22, bw = w*.17;
+      s += `<path d="M${cx} ${y+h*.16} v${h*.04} l${-bw*.45} ${h*.04} h${bw*.9} Z" fill="none" stroke="#6b4a2b" stroke-width="1.5"/>`;
+      s += i % 2
+        ? `<path d="M${cx-bw*.5} ${top+h*.02} l${bw*.25} ${-h*.02} h${bw*.5} l${bw*.25} ${h*.02} l${-bw*.1} ${h*.5} h${-bw*.8} Z" fill="${col}"/>`
+        : `<path d="M${cx-bw*.35} ${top} h${bw*.7} l${bw*.15} ${h*.18} l${-bw*.12} ${h*.02} l${bw*.12} ${h*.36} h${-bw*1.0} l${bw*.12} ${-h*.36} l${-bw*.12} ${-h*.02} Z" fill="${col}"/>`; });
+    s += `<rect x="${x+w*.06}" y="${y+h*.86}" width="${w*.88}" height="${h*.05}" fill="#8a6a45"/>`;
+    return s;
+  },
   blank(x, y, w, h) { return `<rect x="${x+w*.2}" y="${y+h*.4}" width="${w*.6}" height="${h*.4}" fill="#9fb4c8" opacity=".4"/>`; }
 };
 
@@ -122,23 +132,64 @@ function categoryPage(cat, items) {
   /* Faste grupper (f.eks. Mat, Klær, Annet) styres fra kategorier.json; ellers brukes verdiene i "cat". */
   const groups = Array.isArray(cat.groups) && cat.groups.length ? cat.groups : null;
   const cats = ["Alle", ...(groups || new Set(items.map(s => s.cat).filter(Boolean)))];
-  const inGroup = g => items.filter(s => s.cat === g);
   const areas = new Set(items.map(s => s.area).filter(Boolean));
-  let filter = "Alle";
-  const KEY = "lb-filter-" + cat.slug;
-  try { const v = localStorage.getItem(KEY); if (v && cats.includes(v)) filter = v; } catch (e) {}
+  const labelsOf = s => Array.isArray(s.labels) ? s.labels : [];
+  const allLabels = [...new Set(items.flatMap(labelsOf))];
+  const sorts = [...(groups ? [["gruppe", "Gruppe"]] : []), ["navn", "Navn A–Å"], ["omrade", "Område"], ["merker", "Flest merker"]];
+
+  /* Verktøylinje: sortering og merkelinje legges inn her så alle kategorisider får dem */
+  const tools = document.querySelector(".tools");
+  tools.insertAdjacentHTML("beforeend",
+    `<label class="sort">Sorter <select id="sort">${sorts.map(([v, t]) => `<option value="${v}">${esc(t)}</option>`).join("")}</select></label>`);
+  tools.insertAdjacentHTML("afterend",
+    `<div class="tagbar" id="tagbar" role="group" aria-label="Filtrer på merker"></div><div class="active" id="active" hidden></div>`);
+  const sortSel = document.getElementById("sort"), tagbar = document.getElementById("tagbar"), active = document.getElementById("active");
+
+  /* Tilstand, husket per kategori i nettleseren */
+  const KEY = "lb-state-" + cat.slug;
+  const st = {group: "Alle", tags: [], sort: sorts[0][0], q: ""};
+  try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
+  if (!cats.includes(st.group)) st.group = "Alle";
+  st.tags = (st.tags || []).filter(t => allLabels.includes(t));
+  if (!sorts.some(([v]) => v === st.sort)) st.sort = sorts[0][0];
+  q.value = st.q || ""; sortSel.value = st.sort;
+  const save = () => { st.q = q.value; try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+
+  const text = s => [s.name, s.kind, s.area, s.desc, s.address, ...(s.tags || []), ...labelsOf(s)].join(" ").toLowerCase();
+  const match = (s, skip) => {
+    const t = q.value.trim().toLowerCase();
+    if (skip !== "group" && st.group !== "Alle" && s.cat !== st.group) return false;
+    if (t && !text(s).includes(t)) return false;
+    if (skip !== "tags" && !st.tags.every(tag => labelsOf(s).includes(tag))) return false;
+    return true;
+  };
 
   const drawChips = () => {
-    const n = c => c === "Alle" ? items.length : inGroup(c).length;
-    chips.innerHTML = (groups || cats.length > 2) ? cats.map(c => `<button class="chip" type="button" aria-pressed="${c===filter}" data-c="${esc(c)}">${esc(c)}${groups ? ` <span class="n">${n(c)}</span>` : ""}</button>`).join("") : "";
+    const n = c => items.filter(s => match(s, "group") && (c === "Alle" || s.cat === c)).length;
+    chips.innerHTML = (groups || cats.length > 2) ? cats.map(c => `<button class="chip" type="button" aria-pressed="${c===st.group}" data-c="${esc(c)}">${esc(c)} <span class="n">${n(c)}</span></button>`).join("") : "";
   };
+  const drawTags = () => {
+    if (!allLabels.length) { tagbar.hidden = true; return; }
+    const base = items.filter(s => match(s, "tags"));
+    const n = tag => base.filter(s => st.tags.every(t => labelsOf(s).includes(t)) && labelsOf(s).includes(tag)).length;
+    const ordered = [...allLabels].sort((a, b) => (st.tags.includes(b) - st.tags.includes(a)) || (n(b) - n(a)) || a.localeCompare(b, "no"));
+    tagbar.innerHTML = `<span class="tb-label">Merker</span>` + ordered.map(tag => {
+      const on = st.tags.includes(tag), c = n(tag);
+      return `<button class="tag" type="button" aria-pressed="${on}" data-t="${esc(tag)}"${!on && !c ? " disabled" : ""}>${esc(tag)} <span class="n">${on ? "✕" : c}</span></button>`;
+    }).join("");
+    const any = st.tags.length || st.group !== "Alle" || q.value.trim();
+    active.hidden = !any;
+    active.innerHTML = any ? `Viser ${st.group !== "Alle" ? `<b>${esc(st.group)}</b>` : "alle"}${st.tags.length ? ` med ${st.tags.map(t => `<b>${esc(t)}</b>`).join(" + ")}` : ""}${q.value.trim() ? ` som matcher «${esc(q.value.trim())}»` : ""}. <button type="button" class="linkbtn" id="clear">Nullstill</button>` : "";
+  };
+
   const card = s => `<article class="card" id="${esc(s.id)}">
     <svg class="pic" viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${facade(s, 480, 270)}</svg>
     <div class="body">
       <p class="kind">${esc(s.kind)}${s.area ? " · " + esc(s.area) : ""}</p>
       <h2>${esc(s.name)}</h2>
+      ${labelsOf(s).length ? `<div class="labels">${labelsOf(s).map(l => `<button type="button" class="tag sm" data-t="${esc(l)}" aria-pressed="${st.tags.includes(l)}" title="Vis alle med «${esc(l)}»">${esc(l)}</button>`).join("")}</div>` : ""}
       <p>${esc(s.desc)}</p>
-      ${s.tags && s.tags.length ? `<ul class="tags">${s.tags.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
+      ${s.tags && s.tags.length ? `<ul class="tags" aria-label="Utvalg">${s.tags.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
       <dl>
         ${s.address ? `<dt>Adresse</dt><dd>${esc(s.address)}</dd>` : ""}
         ${s.hours ? `<dt>Åpent</dt><dd>${esc(s.hours)}</dd>` : ""}
@@ -155,40 +206,57 @@ function categoryPage(cat, items) {
       </div>
     </div></article>`;
 
+  const sorter = {
+    navn: (a, b) => a.name.localeCompare(b.name, "no"),
+    omrade: (a, b) => (a.area || "~").localeCompare(b.area || "~", "no") || a.name.localeCompare(b.name, "no"),
+    merker: (a, b) => labelsOf(b).length - labelsOf(a).length || a.name.localeCompare(b.name, "no"),
+    gruppe: null
+  };
+
   const drawCards = () => {
-    const t = q.value.trim().toLowerCase();
-    const list = items.filter(s => (filter === "Alle" || s.cat === filter) &&
-      (!t || [s.name, s.kind, s.area, s.desc, s.address, ...(s.tags || [])].join(" ").toLowerCase().includes(t)));
-    if (groups) {
+    const list = items.filter(s => match(s));
+    if (sorter[st.sort]) list.sort(sorter[st.sort]);
+    const filtering = q.value.trim() || st.tags.length;
+    if (groups && st.sort === "gruppe") {
       grid.className = "groups";
-      const show = filter === "Alle" ? groups : [filter];
+      const show = st.group === "Alle" ? groups : [st.group];
       grid.innerHTML = show.map(g => {
         const part = list.filter(s => s.cat === g);
-        if (!part.length && t) return "";
+        if (!part.length && filtering) return "";
         return `<section class="group" id="gruppe-${esc(g.toLowerCase())}"><h2 class="group-h">${esc(g)} <span class="n">${part.length}</span></h2>
           ${part.length ? `<div class="grid">${part.map(card).join("")}</div>` : `<p class="empty">Ingen ${esc(cat.item)}er her ennå.</p>`}</section>`;
       }).join("");
       const other = list.filter(s => !groups.includes(s.cat));
-      if (other.length && filter === "Alle") grid.innerHTML += `<section class="group"><h2 class="group-h">Uten gruppe</h2><div class="grid">${other.map(card).join("")}</div></section>`;
+      if (other.length && st.group === "Alle") grid.innerHTML += `<section class="group"><h2 class="group-h">Uten gruppe</h2><div class="grid">${other.map(card).join("")}</div></section>`;
+    } else if (st.sort === "omrade") {
+      grid.className = "groups";
+      const byArea = [...new Set(list.map(s => s.area || "Uten område"))];
+      grid.innerHTML = byArea.map(a => { const part = list.filter(s => (s.area || "Uten område") === a);
+        return `<section class="group"><h2 class="group-h">${esc(a)} <span class="n">${part.length}</span></h2><div class="grid">${part.map(card).join("")}</div></section>`; }).join("");
     } else {
       grid.className = "grid";
       grid.innerHTML = list.map(card).join("");
     }
-    empty.hidden = list.length > 0 || (groups && !t);
-    count.textContent = `${list.length} av ${items.length} ${list.length === 1 ? cat.item : cat.item + "er"} · ${areas.size} ${areas.size === 1 ? "område" : "områder"}`;
+    empty.hidden = list.length > 0 || (groups && st.sort === "gruppe" && !filtering);
+    count.textContent = `${list.length} av ${items.length} ${items.length === 1 ? cat.item : cat.item + "er"} · ${areas.size} ${areas.size === 1 ? "område" : "områder"}`;
   };
-  const reset = () => { if (filter !== "Alle" || q.value) { filter = "Alle"; q.value = ""; drawChips(); drawCards(); } };
+  const drawAll = () => { drawChips(); drawTags(); drawCards(); save(); };
+  const toggleTag = t => { st.tags = st.tags.includes(t) ? st.tags.filter(x => x !== t) : [...st.tags, t]; drawAll(); };
+  const reset = () => { st.group = "Alle"; st.tags = []; q.value = ""; drawAll(); };
   const go = id => { const el = document.getElementById(id); if (!el) return;
     el.scrollIntoView({behavior: "smooth", block: "start"}); el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash"); };
 
-  street.addEventListener("click", e => { const h = e.target.closest(".house"); if (h) { reset(); go(h.dataset.id); } });
-  street.addEventListener("keydown", e => { const h = e.target.closest(".house"); if (h && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); reset(); go(h.dataset.id); } });
-  chips.addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return; filter = b.dataset.c;
-    try { localStorage.setItem(KEY, filter); } catch (e) {} drawChips(); drawCards(); });
-  q.addEventListener("input", drawCards);
+  street.addEventListener("click", e => { const h = e.target.closest(".house"); if (h) { if (!items.filter(s => match(s)).some(s => s.id === h.dataset.id)) reset(); go(h.dataset.id); } });
+  street.addEventListener("keydown", e => { const h = e.target.closest(".house"); if (h && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); h.dispatchEvent(new MouseEvent("click", {bubbles: true})); } });
+  chips.addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return; st.group = b.dataset.c; drawAll(); });
+  tagbar.addEventListener("click", e => { const b = e.target.closest(".tag"); if (b) toggleTag(b.dataset.t); });
+  grid.addEventListener("click", e => { const b = e.target.closest(".tag"); if (!b) return; toggleTag(b.dataset.t); tools.scrollIntoView({behavior: "smooth", block: "start"}); });
+  active.addEventListener("click", e => { if (e.target.id === "clear") reset(); });
+  sortSel.addEventListener("change", () => { st.sort = sortSel.value; drawAll(); });
+  q.addEventListener("input", drawAll);
 
-  drawChips(); drawCards();
-  if (location.hash) setTimeout(() => go(location.hash.slice(1)), 50);
+  drawAll();
+  if (location.hash) setTimeout(() => { const id = location.hash.slice(1); if (!document.getElementById(id)) reset(); go(id); }, 50);
 }
 
 /* ---------- Forside ---------- */

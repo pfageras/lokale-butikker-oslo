@@ -28,7 +28,15 @@
     "email": "post@italiamat.no",
     "web": "https://italiamat.no/",
     "webLabel": "italiamat.no",
-    "extra": "Nettbutikk med henting i butikken eller sending med Posten."
+    "extra": "Nettbutikk med henting i butikken eller sending med Posten.",
+    "labels": [
+      "Italiensk",
+      "Spekemat",
+      "Ost",
+      "Nettbutikk",
+      "Levering",
+      "Åpent søndag"
+    ]
   },
   {
     "id": "bonita-blomster",
@@ -58,7 +66,13 @@
     "web": "https://bonitablomster.no/",
     "webLabel": "bonitablomster.no",
     "extra": "Samme-dags levering i Oslo ved bestilling innen kl. 14 på hverdager og kl. 13 på lørdager.",
-    "note": "Spotted by Locals (feb. 2025) nevner også en kafé med colombiansk kaffe i Briskebyveien. Den står ikke på butikkens nettside."
+    "note": "Spotted by Locals (feb. 2025) nevner også en kafé med colombiansk kaffe i Briskebyveien. Den står ikke på butikkens nettside.",
+    "labels": [
+      "Blomster",
+      "Gaver",
+      "Nettbutikk",
+      "Levering"
+    ]
   },
   {
     "id": "fjelberg",
@@ -91,7 +105,15 @@
     "web": "https://www.fjelberg.no/",
     "webLabel": "fjelberg.no",
     "extra": "Catering til selskap: sashimifat, skalldyrfat og nykokt hummer. Nettbutikk og levering hjem eller på jobb (sjekk postnummer på nettsiden).",
-    "note": "Foodle oppgir åpningstider tirsdag–fredag 9–18 og lørdag 9–15, men de står ikke på butikkens egen nettside."
+    "note": "Foodle oppgir åpningstider tirsdag–fredag 9–18 og lørdag 9–15, men de står ikke på butikkens egen nettside.",
+    "labels": [
+      "Sjømat",
+      "Vilt",
+      "Catering",
+      "Nettbutikk",
+      "Levering",
+      "Over 100 år"
+    ]
   },
   {
     "id": "fromagerie",
@@ -123,7 +145,14 @@
     "email": "kontakt@fromagerie.no",
     "web": "https://fromagerie.no/",
     "webLabel": "fromagerie.no",
-    "extra": "Nettbutikk med henting i butikken eller hjemlevering fra 149 kr. Gratis frakt med Bring over 1 500 kr."
+    "extra": "Nettbutikk med henting i butikken eller hjemlevering fra 149 kr. Gratis frakt med Bring over 1 500 kr.",
+    "labels": [
+      "Ost",
+      "Spekemat",
+      "Gaver",
+      "Nettbutikk",
+      "Levering"
+    ]
   },
   {
     "id": "georg-a-nilsen",
@@ -153,7 +182,13 @@
     "email": "post@georganilsen.no",
     "web": "https://www.georganilsen.no/",
     "webLabel": "georganilsen.no",
-    "extra": "Inngang fra Schultz gate. Parkering i parkeringshuset på andre siden av Bogstadveien. Bestilling på telefon."
+    "extra": "Inngang fra Schultz gate. Parkering i parkeringshuset på andre siden av Bogstadveien. Bestilling på telefon.",
+    "labels": [
+      "Sjømat",
+      "Vilt",
+      "Catering",
+      "Over 100 år"
+    ]
   },
   {
     "id": "iom",
@@ -161,7 +196,7 @@
     "sign": "IOm",
     "kind": "Pølsemakeri og spekemat",
     "cat": "Mat",
-    "area": "Stabekk og hentesteder i Oslo",
+    "area": "Stabekk",
     "awning": [
       "#8c1c13",
       "#ffffff",
@@ -185,7 +220,12 @@
     "web": "https://iomat.no/",
     "webLabel": "iomat.no",
     "extra": "Ingen vanlig butikk i Oslo. Du forhåndsbestiller i nettbutikken (oppdateres hver uke, betaling med Vipps) og henter for eksempel hos Ille brød på Sinsen, Kafeteria August i sentrum, Lillebetong i Bjørvika, Bakeriet ved Credo på Solli plass, Cappelens forslag eller Havens kolonial på Fagerborg. Se hentetider på nettsiden.",
-    "note": "Fabrikkutsalget ligger i Apotekergården på Stabekk i Bærum, like utenfor Oslo."
+    "note": "Fabrikkutsalget ligger i Apotekergården på Stabekk i Bærum, like utenfor Oslo.",
+    "labels": [
+      "Spekemat",
+      "Nettbutikk",
+      "Forhåndsbestilling"
+    ]
   },
   {
     "id": "studio47",
@@ -214,6 +254,82 @@
     "web": "https://studio47.no/",
     "webLabel": "studio47.no",
     "booking": "https://bestill.timma.no/studio47",
-    "bookingLabel": "Bestill time"
+    "bookingLabel": "Bestill time",
+    "labels": [
+      "Timebestilling"
+    ]
+  },
+  {
+    "id": "cirkulaer",
+    "name": "Cirkulær",
+    "kind": "Kuratert brukt dameklær",
+    "cat": "Klær",
+    "area": "Sentrum",
+    "awning": [
+      "#e7b8c4",
+      "#ffffff",
+      "#e7b8c4"
+    ],
+    "wall": "#fbeff2",
+    "motif": "clothes",
+    "desc": "Kuratert secondhand-mote for kvinner, som kaller seg Norges raskest voksende kjede for kuratert second hand. Kjoler, topper, strikk, blazere, jakker, bukser, sko og vesker, blant annet fra Ganni, Gucci, Celine og By Malene Birger.",
+    "labels": [
+      "Brukt",
+      "Dameklær",
+      "Merkeklær",
+      "Innlevering",
+      "Nettbutikk"
+    ],
+    "tags": [
+      "Kjoler",
+      "Jakker og blazere",
+      "Sko og vesker",
+      "Ganni",
+      "Celine",
+      "By Malene Birger"
+    ],
+    "address": "Universitetsgata 24, 0162 Oslo",
+    "hours": "Man–fre 11–19, lør 11–18",
+    "email": "post@cirkulaer.love",
+    "web": "https://www.cirkulaer.love/",
+    "webLabel": "cirkulaer.love",
+    "extra": "Også butikk i Hegdehaugsveien 34 (man–lør 10–18) og på Fornebu S, Snarøyveien 55 (man–fre 10–20, lør 9–18). Du kan levere inn plagg for salg og få 40 % av salgssummen, eller 60 % for plagg som selges for 5 995 kr eller mer."
+  },
+  {
+    "id": "lille-cocodille",
+    "name": "Lille Cocodille",
+    "kind": "Nytt og brukt barnetøy",
+    "cat": "Klær",
+    "area": "Stabekk",
+    "awning": [
+      "#3e8e5e",
+      "#ffffff",
+      "#f2c14e"
+    ],
+    "wall": "#eaf4ec",
+    "motif": "clothes",
+    "desc": "Butikk på 94 kvm med nytt og brukt barnetøy. Brukt-delen har kvalitetsplagg til barn fra 0 til 16 år til rimelige priser, med merker som Bonpoint, Burberry, Polo Ralph Lauren, Gant, MiniAture og Noa Noa. I tillegg ull og varme klær, strømpebukser og hårpynt.",
+    "labels": [
+      "Brukt",
+      "Barneklær",
+      "Merkeklær",
+      "Innlevering"
+    ],
+    "tags": [
+      "0–16 år",
+      "Ulltøy fra JoHa",
+      "Strømpebukser fra MP",
+      "Hårpynt fra Ameera",
+      "Bonpoint",
+      "Polo Ralph Lauren"
+    ],
+    "address": "Gamle Drammensvei 57, Stabekk",
+    "hours": "Man 11–17, tir–tor 12–18, fre 12–17, lør 11–16",
+    "phone": "919 97 390",
+    "email": "lille@lillecocodille.no",
+    "web": "https://lillecocodille.no/",
+    "webLabel": "lillecocodille.no",
+    "extra": "Tar imot pent brukt tøy og sko til kommisjonssalg i åpningstiden, helst nyvasket merketøy. Akkurat nå tas det bare imot sesongklær og -sko.",
+    "note": "Nettsiden sier at butikken er stengt til og med 4. januar. Ligger på Stabekk i Bærum, like utenfor Oslo."
   }
 ]

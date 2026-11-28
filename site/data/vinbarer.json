@@ -29,7 +29,13 @@
     "webLabel": "enoteca.no",
     "booking": "https://www.enoteca.no/reservation",
     "extra": "Bestill bord til kvelden i god tid på telefon.",
-    "note": "Nettsiden beskriver Enoteca som restaurant og vinsted. Adressen står både som Bygdøy allé 59 og 59c."
+    "note": "Nettsiden beskriver Enoteca som restaurant og vinsted. Adressen står både som Bygdøy allé 59 og 59c.",
+    "labels": [
+      "Italiensk",
+      "Servering",
+      "Bordbestilling",
+      "Takeaway"
+    ]
   },
   {
     "id": "rebel-society",
@@ -56,6 +62,11 @@
     "web": "https://www.rebelsociety.no/",
     "webLabel": "rebelsociety.no",
     "extra": "Påmelding til vinkurs skjer via lenker på nettsiden. Ingen bordbestilling.",
-    "note": "Nettsiden oppgir ikke fast adresse for torsdagsbaren, og ingenting om hva som skjer etter 3. desember. Arrangementene holdes på ulike steder. Sjekk nettsiden for hvert arrangement."
+    "note": "Nettsiden oppgir ikke fast adresse for torsdagsbaren, og ingenting om hva som skjer etter 3. desember. Arrangementene holdes på ulike steder. Sjekk nettsiden for hvert arrangement.",
+    "labels": [
+      "Pop-up",
+      "Vinkurs",
+      "Temakvelder"
+    ]
   }
 ]
