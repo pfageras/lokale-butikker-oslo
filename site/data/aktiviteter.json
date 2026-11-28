@@ -392,5 +392,121 @@
     "eventsNote": "Fra Parkteatrets egen programside. Klokkeslett er når dørene åpner.",
     "eventsUpdated": "2026-11-28",
     "note": "Nettsiden oppgir ikke telefon eller e-post på forsiden. Se kontaktsiden: parkteatret.no/kontakt-oss."
+  },
+  {
+    "id": "herr-nilsen",
+    "name": "Herr Nilsen",
+    "kind": "Jazzklubb og musikkpub",
+    "cat": "Konserter",
+    "area": "Sentrum",
+    "awning": [
+      "#1d2a44",
+      "#c8a04a",
+      "#1d2a44"
+    ],
+    "wall": "#e8e4dc",
+    "motif": "stage",
+    "desc": "Jazzklubb ved Tinghuset, rett nord for Hotel Bristol, og et av byens beste steder for jazz og blues. Startet som ren jazzklubb, men har nå konserter i de fleste sjangre. Oslo Jazzforum har holdt konserter her siden 1996. Klubben drives av Espen Nilsen, som fikk Oslo Jazzfestivals hederspris Ella i 2015.",
+    "tags": [
+      "Jazz",
+      "Blues",
+      "Søndagsjam"
+    ],
+    "address": "C.J. Hambros plass 5, 0164 Oslo",
+    "web": "https://www.herrnilsen.no/",
+    "webLabel": "herrnilsen.no",
+    "events": [
+      {
+        "date": "2026-11-28",
+        "time": "16:00",
+        "title": "Hanna Paulsberg & Oscar Grönberg spiller standardlåter",
+        "url": "https://herrnilsen.ticketco.events/no/en/e/hanna_paulsberg__oscar_grnberg_spiller_standardlaater"
+      },
+      {
+        "date": "2026-11-28",
+        "time": "21:00",
+        "title": "Gentle Groove – A tribute to Led Zeppelin",
+        "url": "https://herrnilsen.ticketco.events/no/en/e/gentle_groove__a_tribute_to_led_zeppelin_26"
+      },
+      {
+        "date": "2026-11-29",
+        "time": "19:00",
+        "title": "Julegospel med Reflex Gospel Choir",
+        "url": "https://herrnilsen.ticketco.events/no/en/e/julegospel_med_reflex_gospel_choir"
+      },
+      {
+        "date": "2026-11-30",
+        "time": "20:00",
+        "title": "Julekonsert: Bajazz Bigband med Christine Meyer",
+        "url": "https://herrnilsen.ticketco.events/no/en/e/julekonsert_bajazz_bigband_med_christine_meye"
+      },
+      {
+        "date": "2026-12-01",
+        "time": "20:00",
+        "title": "Jul for Swingende",
+        "url": "https://herrnilsen.ticketco.events/no/en/e/jul_for_swingende_26"
+      },
+      {
+        "date": "2026-12-02",
+        "time": "20:00",
+        "title": "Raindogs Celebrating Tom Waits",
+        "url": "https://herrnilsen.ticketco.events/no/en/e/raindogs_celebrating_tom_waits"
+      },
+      {
+        "date": "2026-12-03",
+        "time": "21:00",
+        "title": "The Session",
+        "url": "https://herrnilsen.ticketco.events/no/en/e/the_session_26"
+      },
+      {
+        "date": "2026-12-05",
+        "time": "16:00",
+        "title": "Five By Five – Eskild Okkenhaug",
+        "url": "https://herrnilsen.ticketco.events/no/en/e/five_by_five__eskild_okkenhaug"
+      },
+      {
+        "date": "2026-12-05",
+        "time": "21:00",
+        "title": "Thomas & The Angry Hearts",
+        "url": "https://herrnilsen.ticketco.events/no/en/e/thomas__the_angry_hearts_26"
+      },
+      {
+        "date": "2026-12-06",
+        "time": "19:00",
+        "title": "Klassisk på klubb! – Mikkel Berg-Eriksen",
+        "url": "https://herrnilsen.ticketco.events/no/en/e/klassisk_paa_klubb__mikkel_bergeriksen"
+      },
+      {
+        "date": "2026-12-07",
+        "time": "20:00",
+        "title": "Kathrine Aspaas & Skedsmo Storband – Feiltastisk jul",
+        "url": "https://herrnilsen.ticketco.events/no/en/e/kathrine_aspaas__skedsmo_storband__feiltastisk_jul__tre_peanoetter_til_askepott"
+      },
+      {
+        "date": "2026-12-08",
+        "time": "20:00",
+        "title": "Bluegrassaften: Strengeplukk på julebukk + julejam",
+        "url": "https://herrnilsen.ticketco.events/no/en/e/bluegrassaften_strengeplukk_paa_julebukk__julejam_26"
+      },
+      {
+        "date": "2026-12-10",
+        "time": "21:00",
+        "title": "Jingle Bills – julekonsert med The Bills og gjester",
+        "url": "https://herrnilsen.ticketco.events/no/en/e/jingle_bills_julekonsert_med_bill_booth_og_bill_troiani_the_bills_og_gjester"
+      },
+      {
+        "date": "2026-12-11",
+        "time": "21:00",
+        "title": "Spirit in the Dark – Superbells Live",
+        "url": "https://herrnilsen.ticketco.events/no/en/e/spirit_in_the_dark__superbells_live-26"
+      }
+    ],
+    "eventsMore": {
+      "text": "Hele programmet",
+      "url": "https://herrnilsen.ticketco.events/no/en"
+    },
+    "eventsNote": "Fra Herr Nilsens billettside hos TicketCo.",
+    "eventsUpdated": "2026-11-28",
+    "note": "Klubbens egen nettside kunne ikke leses. Beskrivelsen er fra VisitOslo og Wikipedia. Åpningstider og telefon er ikke bekreftet, og står derfor ikke på kortet."
   }
 ]
