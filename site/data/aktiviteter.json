@@ -994,5 +994,167 @@
     },
     "eventsNote": "Fra Latters egen nettside. Forestillinger med lang spilleperiode står med første dato. Forestillinger som allerede går (som Lykkelig deprimert og Dr. Bergland) er ikke med.",
     "eventsUpdated": "2026-11-28"
+  },
+  {
+    "id": "kulturkirken-jakob",
+    "name": "Kulturkirken Jakob",
+    "sign": "Jakob",
+    "kind": "Kultursted i kirke",
+    "cat": "Konserter",
+    "area": "Hausmanns gate",
+    "awning": [
+      "#4b3a6b",
+      "#ffffff",
+      "#4b3a6b"
+    ],
+    "wall": "#ece7f2",
+    "motif": "stage",
+    "desc": "Kultursted i Jakob kirke, drevet av Kirkelig kulturverksted. Huset har konserter, scenekunst, utstillinger og Jakobmesser, og leier ut lokaler.",
+    "tags": [
+      "Konserter",
+      "Scenekunst",
+      "Utstillinger"
+    ],
+    "address": "Hausmanns gate 14, 0506 Oslo",
+    "phone": "22 99 34 50",
+    "email": "jakob@kkv.no",
+    "web": "https://www.jakob.no/",
+    "webLabel": "jakob.no",
+    "events": [
+      {
+        "date": "2026-11-28",
+        "time": "20:00",
+        "title": "Gjermund Larsen Trio: Christmas Sessions",
+        "url": "https://www.jakob.no/program/gjermund-larsen-trio-christmas-sessions-1",
+        "genres": [
+          "Folk",
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "time": "13:00",
+        "title": "Familiejulekonsert med Sarah Camille",
+        "url": "https://www.jakob.no/program/familiejulekonsert-med-sarah-camille",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "time": "20:00",
+        "title": "Julesalmemesse",
+        "url": "https://www.jakob.no/program/julesalmemesse-7",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-11-30",
+        "time": "20:00",
+        "title": "A New Voices XMAS 2026",
+        "url": "https://www.jakob.no/program/new-voices-xmas-2026",
+        "genres": [
+          "Gospel",
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-01",
+        "time": "19:00",
+        "title": "Chris Medina & Eirik Næss – Jul hos oss",
+        "url": "https://www.jakob.no/program/chris-medina-eirik-naess-jul-hos-oss",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-02",
+        "time": "21:00",
+        "title": "Mot lys – en middels jul med Inge Bremnes",
+        "url": "https://www.jakob.no/program/mot-lys-en-middels-jul-med-inge-bremnes-2",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-05",
+        "time": "19:00",
+        "title": "Julesalmekveld",
+        "url": "https://www.jakob.no/program/julesalmekveld-4",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-06",
+        "time": "18:30",
+        "title": "ROM i herberget",
+        "url": "https://www.jakob.no/program/rom-i-herberget-7",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "time": "20:00",
+        "title": "Mørketidskonsert med Akerselva Kvinnekor",
+        "url": "https://www.jakob.no/program/moerketidskonsert-med-akerselva-kvinnekor-3",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "time": "19:30",
+        "title": "Knut Anders Sørum – Jul",
+        "url": "https://www.jakob.no/program/knut-anders-soerum-jul-2",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "time": "18:00",
+        "title": "Zimmermann – julekonsert (utsolgt)",
+        "url": "https://www.jakob.no/program/zimmermann-julekonsert-1",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "time": "21:00",
+        "title": "Zimmermann – julekonsert (utsolgt)",
+        "url": "https://www.jakob.no/program/zimmermann-julekonsert",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-12",
+        "time": "19:30",
+        "title": "Julebobler med Cava",
+        "url": "https://www.jakob.no/program/julebobler-med-cava-en-julekonsert-med-popkoret-cava-og-gjester",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-13",
+        "time": "19:30",
+        "title": "Natt i desember – Knut Reiersrud og Iver Kleive",
+        "url": "https://www.jakob.no/program/natt-i-desember-knut-reiersrud-og-iver-kleive-2",
+        "genres": [
+          "Jul"
+        ]
+      }
+    ],
+    "eventsMore": {
+      "text": "Hele programmet",
+      "url": "https://www.jakob.no/program"
+    },
+    "eventsNote": "Fra Kulturkirken Jakobs egen programside. Sjanger er satt ut fra arrangementenes beskrivelser.",
+    "eventsUpdated": "2026-11-28"
   }
 ]
