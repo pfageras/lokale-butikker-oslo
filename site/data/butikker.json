@@ -623,5 +623,42 @@
     "booking": "https://booking.gastroplanner.no/fiskeriet-youngstorget-/t",
     "extra": "Også i Bjørvika: Operagata 69b, 0194 Oslo, tlf. 990 93 370 (fiskedisk man–fre 11–18, lør 11–17, bordbestilling på booking.gastroplanner.no/FiskerietBjorvika/t). Bestill på nett og hent i butikk, eller få levert i Oslo. Catering, selskapsmat og julebord.",
     "note": "Nettsiden oppgir ikke åpningstider for restaurantene."
+  },
+  {
+    "id": "vinderen-sjomat",
+    "name": "Vinderen Sjømat & Delikatesse",
+    "sign": "Vinderen Sjømat",
+    "kind": "Fiskebutikk og delikatesse",
+    "cat": "Mat",
+    "area": "Vinderen",
+    "awning": [
+      "#264653",
+      "#ffffff",
+      "#2a9d8f"
+    ],
+    "wall": "#e3efee",
+    "motif": "fish",
+    "desc": "Fiskedisk og delikatesse på VinderenTorvet med vekt på villfanget sjømat, og over 25 års erfaring i bransjen. Butikken samarbeider med ledende norske leverandører av fisk og skalldyr. Kjøkkenet lager dagens retter som du kan spise der eller ta med hjem, som kremet fiskesuppe, fish and chips og moules frites.",
+    "labels": [
+      "Sjømat",
+      "Servering",
+      "Takeaway",
+      "Forhåndsbestilling"
+    ],
+    "tags": [
+      "Villfanget sjømat",
+      "Hummer",
+      "Kongekrabbe (okt–mar)",
+      "Torsk og kveite",
+      "Fiskesuppe",
+      "Fish and chips",
+      "Moules frites"
+    ],
+    "address": "Slemdalsveien 72, 0373 Oslo",
+    "hours": "Man–fre 9–18, lør 9–16",
+    "phone": "940 82 359",
+    "web": "https://www.vinderensjomat.no/",
+    "webLabel": "vinderensjomat.no",
+    "extra": "Ligger på VinderenTorvet. Til høytider og større anledninger kan du forhåndsbestille på telefon og hente ferdig pakket i disken."
   }
 ]
