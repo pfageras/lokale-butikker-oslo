@@ -75,6 +75,14 @@ dt{color:var(--mut)}dd{margin:0}
 .links a,.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;background:var(--accent);color:#fff;text-decoration:none;font-weight:500;font-size:15px}
 .links a.alt{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
 .note{font-size:13px;color:var(--mut)}
+.events{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0}
+.events h3{font:600 14px Figtree,sans-serif;margin:0 0 8px;color:var(--accent)}
+.events ul{list-style:none;margin:0 0 8px;padding:0;display:flex;flex-direction:column;gap:2px}
+.events li{display:grid;grid-template-columns:7.5em 1fr;gap:10px;align-items:baseline;font-size:15px;padding:5px 0}
+.ev-d{color:var(--mut);font-size:13px;white-space:nowrap}.ev-d b{color:var(--ink);font-weight:600;font-size:14px}
+.events li a{color:var(--ink);text-decoration:none}.events li a:hover .ev-t{text-decoration:underline;color:var(--accent)}
+.ev-p{display:block;font-size:13px;color:var(--mut)}
+.events .note a{color:var(--accent);font-weight:600}
 .empty{color:var(--mut);padding:24px 0}
 .groups{display:flex;flex-direction:column;gap:clamp(32px,5vw,56px)}
 .group-h{font-size:clamp(32px,4vw,44px);border-bottom:2px solid var(--accent);padding-bottom:8px;margin-bottom:20px;scroll-margin-top:20px}

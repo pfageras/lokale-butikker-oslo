@@ -183,7 +183,7 @@ function categoryPage(cat, items) {
   q.value = st.q || ""; sortSel.value = st.sort;
   const save = () => { st.q = q.value; try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
 
-  const text = s => [s.name, s.kind, s.area, s.desc, s.address, ...(s.tags || []), ...labelsOf(s)].join(" ").toLowerCase();
+  const text = s => [s.name, s.kind, s.area, s.desc, s.address, ...(s.tags || []), ...labelsOf(s), ...(s.events || []).map(e => e.title)].join(" ").toLowerCase();
   const match = (s, skip) => {
     const t = q.value.trim().toLowerCase();
     if (skip !== "group" && st.group !== "Alle" && s.cat !== st.group) return false;
@@ -210,6 +210,18 @@ function categoryPage(cat, items) {
     active.innerHTML = any ? `Viser ${st.group !== "Alle" ? `<b>${esc(st.group)}</b>` : "alle"}${st.tags.length ? ` med ${st.tags.map(t => `<b>${esc(t)}</b>`).join(" + ")}` : ""}${q.value.trim() ? ` som matcher «${esc(q.value.trim())}»` : ""}. <button type="button" class="linkbtn" id="clear">Nullstill</button>` : "";
   };
 
+  const MONTHS = ["jan", "feb", "mar", "apr", "mai", "jun", "jul", "aug", "sep", "okt", "nov", "des"];
+  const DAYS = ["søn", "man", "tir", "ons", "tor", "fre", "lør"];
+  const todayISO = (() => { const t = new Date(); return new Date(t.getTime() - t.getTimezoneOffset() * 6e4).toISOString().slice(0, 10); })();
+  const eventsBlock = s => {
+    if (!Array.isArray(s.events)) return "";
+    const next = s.events.filter(e => /^\d{4}-\d{2}-\d{2}$/.test(e.date) && e.date >= todayISO).sort((a, b) => (a.date + (a.time || "")).localeCompare(b.date + (b.time || ""))).slice(0, 6);
+    const row = e => { const [y, m, dd] = e.date.split("-").map(Number), wd = DAYS[new Date(y, m - 1, dd).getDay()];
+      const t = `<span class="ev-t">${esc(e.title)}</span>${e.place ? `<span class="ev-p">${esc(e.place)}</span>` : ""}`;
+      return `<li><span class="ev-d"><b>${dd}. ${MONTHS[m - 1]}</b> ${wd}${e.time ? " " + esc(e.time) : ""}</span>${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${t}</a>` : `<span>${t}</span>`}</li>`; };
+    return `<div class="events"><h3>Neste</h3>${next.length ? `<ul>${next.map(row).join("")}</ul>` : `<p class="note">Ingen kommende arrangementer i listen.</p>`}
+      <p class="note">${s.eventsNote ? esc(s.eventsNote) + " " : ""}${s.eventsUpdated ? `Sist hentet ${esc(s.eventsUpdated.split("-").reverse().join("."))}.` : ""}${s.eventsMore ? ` <a href="${esc(s.eventsMore.url)}" target="_blank" rel="noopener">${esc(s.eventsMore.text)} →</a>` : ""}</p></div>`;
+  };
   const card = s => `<article class="card" id="${esc(s.id)}">
     <svg class="pic" viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${facade(s, 480, 270)}</svg>
     <div class="body">
@@ -224,6 +236,7 @@ function categoryPage(cat, items) {
         ${s.phone ? `<dt>Telefon</dt><dd>${esc(s.phone)}</dd>` : ""}
         ${s.email ? `<dt>E-post</dt><dd>${esc(s.email)}</dd>` : ""}
       </dl>
+      ${eventsBlock(s)}
       ${s.extra ? `<p class="note">${esc(s.extra)}</p>` : ""}
       ${s.note ? `<p class="note">${esc(s.note)}</p>` : ""}
       <div class="links">

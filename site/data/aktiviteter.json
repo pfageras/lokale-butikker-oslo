@@ -82,7 +82,48 @@
     "phone": "22 20 32 32",
     "web": "https://rockefeller.no/",
     "webLabel": "rockefeller.no",
-    "extra": "Program og billetter på rockefeller.no."
+    "events": [
+      {
+        "date": "2026-11-30",
+        "title": "Artemas"
+      },
+      {
+        "date": "2026-12-05",
+        "title": "Valentourettes"
+      },
+      {
+        "date": "2026-12-13",
+        "title": "Paris Paloma"
+      },
+      {
+        "date": "2026-12-19",
+        "title": "Oslo Ess (ekstrakonsert)",
+        "url": "https://www.rockefeller.no/events/oslo-ess/0ACfbPd6l8"
+      },
+      {
+        "date": "2026-12-20",
+        "title": "Oslo Ess (utsolgt)",
+        "url": "https://www.rockefeller.no/events/oslo-ess/u5QTEsBiAn"
+      },
+      {
+        "date": "2026-12-27",
+        "title": "Dirty Deeds"
+      },
+      {
+        "date": "2027-01-09",
+        "title": "Staxrud Allstars"
+      },
+      {
+        "date": "2027-01-15",
+        "title": "Hannah Storm"
+      }
+    ],
+    "eventsMore": {
+      "text": "Hele programmet",
+      "url": "https://www.ticketmaster.no/artist/rockefeller-john-dee-sentrum-scene-billetter/872707"
+    },
+    "eventsNote": "Utvalg hentet fra Rockefeller, Jambase, Songkick og Concert Archives. Listen er ikke nødvendigvis komplett.",
+    "eventsUpdated": "2026-11-28"
   },
   {
     "id": "sentrum-scene",
@@ -107,7 +148,34 @@
     "phone": "22 20 32 32",
     "web": "https://rockefeller.no/en/event-sentrumscene",
     "webLabel": "rockefeller.no",
-    "extra": "Program og billetter på rockefeller.no."
+    "events": [
+      {
+        "date": "2026-12-02",
+        "title": "Susanne Sundfør"
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Hellbillies"
+      },
+      {
+        "date": "2026-12-05",
+        "title": "Thomas Dybdahl"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Makosir"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Di Derre"
+      }
+    ],
+    "eventsMore": {
+      "text": "Hele programmet",
+      "url": "https://www.songkick.com/venues/33495-sentrum-scene"
+    },
+    "eventsNote": "De neste fem av 68 kommende konserter ifølge Songkick.",
+    "eventsUpdated": "2026-11-28"
   },
   {
     "id": "opera-til-folket",
@@ -135,6 +203,90 @@
     "web": "https://operatilfolket.no/",
     "webLabel": "operatilfolket.no",
     "extra": "Lørdagsopera går hver lørdag fra februar til april og fra september til november. Se program på nettsiden.",
-    "note": "Nettsiden oppgir ingen gateadresse."
+    "note": "Nettsiden oppgir ingen gateadresse.",
+    "events": [
+      {
+        "date": "2026-11-28",
+        "time": "15:00",
+        "title": "Lørdagsopera: Fra Strauss til Puccini",
+        "place": "Gamle Raadhus Scene",
+        "url": "https://operatilfolket.no/konserter/lordagsopera-fra-strauss-til-puccini/"
+      },
+      {
+        "date": "2026-11-29",
+        "time": "13:00",
+        "title": "Opera for barna: Operamysteriet",
+        "place": "Sofienberg kirke",
+        "url": "https://operatilfolket.no/konserter/opera-for-barna-operamysteriet-2/"
+      },
+      {
+        "date": "2026-11-29",
+        "time": "18:00",
+        "title": "Julekonsert med Arkadiakoret",
+        "place": "Gamle Raadhus Scene",
+        "url": "https://operatilfolket.no/konserter/julekonsert-med-arkadiakoret/"
+      },
+      {
+        "date": "2026-11-30",
+        "time": "18:00",
+        "title": "Encore: Dialoger",
+        "place": "Gamle Raadhus Scene",
+        "url": "https://operatilfolket.no/konserter/konsert-encore-dialoger/"
+      },
+      {
+        "date": "2026-12-02",
+        "time": "17:00",
+        "title": "Vinkurs & Opera",
+        "place": "Gamle Raadhus Scene",
+        "url": "https://operatilfolket.no/konserter/vinkurs-opera/"
+      },
+      {
+        "date": "2026-12-03",
+        "time": "19:30",
+        "title": "Who Said Burlesque? – Masks on!",
+        "place": "Gamle Raadhus Scene",
+        "url": "https://operatilfolket.no/konserter/who-said-burlesque-masks-on/"
+      },
+      {
+        "date": "2026-12-04",
+        "time": "18:00",
+        "title": "Julekonsert med Haugerud Kammerorkester",
+        "place": "Gamle Raadhus Scene",
+        "url": "https://operatilfolket.no/konserter/julekonsert-med-haugerud-kammerorkester/"
+      },
+      {
+        "date": "2026-12-05",
+        "title": "Jul på Veitvet senter og Opera for barna",
+        "place": "Veitvet senter",
+        "url": "https://operatilfolket.no/konserter/jul-pa-veitvet-senter-og-opera-for-barna/"
+      },
+      {
+        "date": "2026-12-07",
+        "time": "18:30",
+        "title": "Julekonsert med Absolutt Cello",
+        "place": "Gamle Raadhus Scene",
+        "url": "https://operatilfolket.no/konserter/julekonsert-med-absolutt-cello-2/"
+      },
+      {
+        "date": "2026-12-11",
+        "time": "12:00",
+        "title": "Lunsj med kultur: Førjulskonsert",
+        "place": "Gamle Raadhus Scene",
+        "url": "https://operatilfolket.no/konserter/lunsj-med-kultur-forjulskonsert/"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "19:00",
+        "title": "Operapub på Grønland Boulebar",
+        "place": "Grønland Boule Bar",
+        "url": "https://operatilfolket.no/konserter/operapub-pa-gronland-boulebar-99/"
+      }
+    ],
+    "eventsMore": {
+      "text": "Hele programmet",
+      "url": "https://operatilfolket.no/konserter/"
+    },
+    "eventsNote": "Fra Opera til folkets egen programside.",
+    "eventsUpdated": "2026-11-28"
   }
 ]

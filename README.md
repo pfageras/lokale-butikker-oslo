@@ -46,7 +46,13 @@ Legg til et objekt i `site/data/<kategori>.json`:
   "booking": "https://…",          // valgfritt, gir bestillingsknapp
   "bookingLabel": "Bestill time",  // valgfritt, standard er «Bestill bord»
   "extra": "Praktisk info.",       // valgfritt
-  "note": "Forbehold om kilder."   // valgfritt
+  "note": "Forbehold om kilder.",  // valgfritt
+  "events": [                      // valgfritt: kommende arrangementer, de 6 neste vises
+    {"date": "2026-12-05", "time": "20:00", "title": "Artist", "place": "Scene", "url": "https://…"}
+  ],
+  "eventsMore": {"text": "Hele programmet", "url": "https://…"},
+  "eventsNote": "Kilde for listen.",
+  "eventsUpdated": "2026-11-28"
 }
 ```
 Felt som mangler blir bare utelatt på kortet.
