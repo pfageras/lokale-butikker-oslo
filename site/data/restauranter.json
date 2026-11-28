@@ -15,10 +15,7 @@
     "desc": "Liten restaurant åpnet 9. juni 1987, da Sergio tok over en 100 år gammel slakterbutikk på Skillebekk. Han lager maten selv på åpent kjøkken, med en liten sesongmeny. Filosofien er gourmetopplevelse uten fordyrende elementer, og stedet er kjent for maten, interiøret og maleriene, med en hjemlig stemning.",
     "labels": [
       "Bordbestilling",
-      "Sesongmeny",
-      "Åpent kjøkken",
-      "Private selskaper",
-      "Familiedrevet"
+      "Private selskaper"
     ],
     "tags": [
       "Sesongbasert meny",
@@ -50,9 +47,7 @@
     "motif": "dining",
     "desc": "Uformell restaurant og beach club i marinaen ved Frognerstranda, med utsikt over fjorden og palmer. Stemningen går fra rolig kafé til full beach club. Kjøkkenet serverer blant annet burgere, salater og pizza. På samme sted er det også båtplasser, badstue, utleie av vannsportutstyr og arrangementer.",
     "labels": [
-      "Ved sjøen",
       "Bordbestilling",
-      "Badstue",
       "Private selskaper",
       "Åpent søndag"
     ],

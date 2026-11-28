@@ -50,10 +50,15 @@ Legg til et objekt i `site/data/<kategori>.json`:
 Felt som mangler blir bare utelatt på kortet.
 
 ### Merker
-`labels` er stedets merker. Alle merker i en kategori vises som filterknapper over listen med antall treff,
-og knappene på kortene kan også klikkes. Velger du flere merker, vises bare steder som har alle.
-Bruk samme stavemåte overalt, så samles de. Eksempler i bruk: Nettbutikk, Levering, Catering, Brukt,
-Innlevering, Merkeklær, Over 100 år, Bordbestilling, Timebestilling.
+`labels` er stedets merker. De vises som filterknapper over listen med antall treff, og kan også
+klikkes på kortene. Velger du flere merker, vises bare steder som har alle.
+Hold listen kort – bruk bare disse:
+
+- Butikker: Sjømat, Ost, Spekemat, Italiensk, Nettbutikk, Levering, Catering, Åpent søndag
+- Vin: Mat, Bordbestilling, Arrangementer, Naturvin, Champagne, Åpent søndag
+- Restauranter: Bordbestilling, Private selskaper, Åpent søndag
+
+Beskrivende detaljer (merkevarer, retter osv.) hører hjemme i `tags` (utvalg), som er søkbart.
 
 Siden kan også sorteres etter gruppe, navn, område eller antall merker. Valg av gruppe, merker, søk og
 sortering huskes i nettleseren per kategori.

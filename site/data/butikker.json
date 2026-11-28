@@ -30,9 +30,9 @@
     "webLabel": "italiamat.no",
     "extra": "Nettbutikk med henting i butikken eller sending med Posten.",
     "labels": [
-      "Italiensk",
-      "Spekemat",
       "Ost",
+      "Spekemat",
+      "Italiensk",
       "Nettbutikk",
       "Levering",
       "Åpent søndag"
@@ -68,8 +68,6 @@
     "extra": "Samme-dags levering i Oslo ved bestilling innen kl. 14 på hverdager og kl. 13 på lørdager.",
     "note": "Spotted by Locals (feb. 2025) nevner også en kafé med colombiansk kaffe i Briskebyveien. Den står ikke på butikkens nettside.",
     "labels": [
-      "Blomster",
-      "Gaver",
       "Nettbutikk",
       "Levering"
     ]
@@ -108,11 +106,9 @@
     "note": "Foodle oppgir åpningstider tirsdag–fredag 9–18 og lørdag 9–15, men de står ikke på butikkens egen nettside.",
     "labels": [
       "Sjømat",
-      "Vilt",
-      "Catering",
       "Nettbutikk",
       "Levering",
-      "Over 100 år"
+      "Catering"
     ]
   },
   {
@@ -149,7 +145,6 @@
     "labels": [
       "Ost",
       "Spekemat",
-      "Gaver",
       "Nettbutikk",
       "Levering"
     ]
@@ -185,9 +180,7 @@
     "extra": "Inngang fra Schultz gate. Parkering i parkeringshuset på andre siden av Bogstadveien. Bestilling på telefon.",
     "labels": [
       "Sjømat",
-      "Vilt",
-      "Catering",
-      "Over 100 år"
+      "Catering"
     ]
   },
   {
@@ -223,8 +216,7 @@
     "note": "Fabrikkutsalget ligger i Apotekergården på Stabekk i Bærum, like utenfor Oslo.",
     "labels": [
       "Spekemat",
-      "Nettbutikk",
-      "Forhåndsbestilling"
+      "Nettbutikk"
     ]
   },
   {
@@ -254,10 +246,7 @@
     "web": "https://studio47.no/",
     "webLabel": "studio47.no",
     "booking": "https://bestill.timma.no/studio47",
-    "bookingLabel": "Bestill time",
-    "labels": [
-      "Timebestilling"
-    ]
+    "bookingLabel": "Bestill time"
   },
   {
     "id": "cirkulaer",
@@ -274,10 +263,6 @@
     "motif": "clothes",
     "desc": "Kuratert secondhand-mote for kvinner, som kaller seg Norges raskest voksende kjede for kuratert second hand. Kjoler, topper, strikk, blazere, jakker, bukser, sko og vesker, blant annet fra Ganni, Gucci, Celine og By Malene Birger.",
     "labels": [
-      "Brukt",
-      "Dameklær",
-      "Merkeklær",
-      "Innlevering",
       "Nettbutikk"
     ],
     "tags": [
@@ -309,12 +294,6 @@
     "wall": "#eaf4ec",
     "motif": "clothes",
     "desc": "Butikk på 94 kvm med nytt og brukt barnetøy. Brukt-delen har kvalitetsplagg til barn fra 0 til 16 år til rimelige priser, med merker som Bonpoint, Burberry, Polo Ralph Lauren, Gant, MiniAture og Noa Noa. I tillegg ull og varme klær, strømpebukser og hårpynt.",
-    "labels": [
-      "Brukt",
-      "Barneklær",
-      "Merkeklær",
-      "Innlevering"
-    ],
     "tags": [
       "0–16 år",
       "Ulltøy fra JoHa",
@@ -350,8 +329,6 @@
       "Ost",
       "Spekemat",
       "Catering",
-      "Kurs",
-      "Gaver",
       "Åpent søndag"
     ],
     "tags": [
@@ -385,8 +362,6 @@
     "desc": "Delikatesse og bistro i Thorvald Meyers gate på Grünerløkka. Har åpent om kvelden, med kjøkken til 21.30.",
     "labels": [
       "Ost",
-      "Servering",
-      "Bordbestilling",
       "Åpent søndag"
     ],
     "tags": [
@@ -418,10 +393,8 @@
     "motif": "deli",
     "desc": "Italiensk delikatesse ved Sofienbergparken med egenproduserte og kortreiste produkter fra ulike regioner i Italia. Målet er at du skal få alt du trenger til ekte pastaretter hjemme. Fersk fylt pasta lages bak disken hver dag.",
     "labels": [
-      "Italiensk",
       "Spekemat",
-      "Fersk pasta",
-      "Takeaway",
+      "Italiensk",
       "Catering",
       "Åpent søndag"
     ],
@@ -459,8 +432,7 @@
     "labels": [
       "Sjømat",
       "Nettbutikk",
-      "Levering",
-      "Forhåndsbestilling"
+      "Levering"
     ],
     "tags": [
       "Skalldyrkasse",
@@ -494,9 +466,7 @@
     "motif": "deli",
     "desc": "Hjemmekoselig, uavhengig butikk i Oslo Fiskehall på Vippetangen som selger tradisjonelt tørket kjøtt, spekemat og norske suvenirer.",
     "labels": [
-      "Spekemat",
-      "Norsk tradisjonsmat",
-      "Suvenirer"
+      "Spekemat"
     ],
     "tags": [
       "Tørket kjøtt",
@@ -529,8 +499,8 @@
       "Sjømat",
       "Ost",
       "Spekemat",
-      "Catering",
-      "Levering"
+      "Levering",
+      "Catering"
     ],
     "tags": [
       "Fersk fisk og skalldyr",
@@ -565,8 +535,7 @@
     "motif": "fish",
     "desc": "Kaller seg Oslos eldste og mest tradisjonsrike fiskebutikk, etablert i 1923. Fersk fisk, skalldyr og delikatesser fra Norskehavet, Nordsjøen og Barentshavet, i tillegg til utvalgte råvarer fra Middelhavet.",
     "labels": [
-      "Sjømat",
-      "Over 100 år"
+      "Sjømat"
     ],
     "tags": [
       "Fersk fisk",
@@ -597,12 +566,9 @@
     "desc": "Fiskedisk og restaurant med villfanget fisk og skalldyr, på Youngstorget og i Bjørvika. Fisken skjæres etter ønske: kveite, piggvar, torsk, laks, sjøkreps, hummer og kamskjell, i tillegg til røkt og gravet fisk og østers. Ferdigretter som fiskesuppe, fiskegrateng, fiskekaker og bacalao lages på kjøkkenet i Bjørvika. Det har blitt handlet fisk på Youngstorget i generasjoner.",
     "labels": [
       "Sjømat",
-      "Servering",
-      "Bordbestilling",
-      "Catering",
       "Nettbutikk",
       "Levering",
-      "Gaver"
+      "Catering"
     ],
     "tags": [
       "Fersk fisk",
@@ -640,10 +606,7 @@
     "motif": "fish",
     "desc": "Fiskedisk og delikatesse på VinderenTorvet med vekt på villfanget sjømat, og over 25 års erfaring i bransjen. Butikken samarbeider med ledende norske leverandører av fisk og skalldyr. Kjøkkenet lager dagens retter som du kan spise der eller ta med hjem, som kremet fiskesuppe, fish and chips og moules frites.",
     "labels": [
-      "Sjømat",
-      "Servering",
-      "Takeaway",
-      "Forhåndsbestilling"
+      "Sjømat"
     ],
     "tags": [
       "Villfanget sjømat",

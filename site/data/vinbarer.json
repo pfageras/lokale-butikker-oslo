@@ -31,10 +31,8 @@
     "extra": "Bestill bord til kvelden i god tid på telefon.",
     "note": "Nettsiden beskriver Enoteca som restaurant og vinsted. Adressen står både som Bygdøy allé 59 og 59c.",
     "labels": [
-      "Italiensk",
-      "Servering",
-      "Bordbestilling",
-      "Takeaway"
+      "Mat",
+      "Bordbestilling"
     ]
   },
   {
@@ -64,9 +62,7 @@
     "extra": "Påmelding til vinkurs skjer via lenker på nettsiden. Ingen bordbestilling.",
     "note": "Nettsiden oppgir ikke fast adresse for torsdagsbaren, og ingenting om hva som skjer etter 3. desember. Arrangementene holdes på ulike steder. Sjekk nettsiden for hvert arrangement.",
     "labels": [
-      "Pop-up",
-      "Vinkurs",
-      "Temakvelder"
+      "Arrangementer"
     ]
   },
   {
@@ -85,9 +81,8 @@
     "motif": "wine",
     "desc": "Nabolagsvinbar der du kan stikke innom for noe godt i glasset. Kjøkkenet serverer snacks, småretter og et par klassikere, og personalet hjelper deg å finne vin som passer til retten.",
     "labels": [
-      "Servering",
-      "Bordbestilling",
-      "Leie av lokale"
+      "Mat",
+      "Bordbestilling"
     ],
     "tags": [
       "Vin",
@@ -118,11 +113,6 @@
     "wall": "#e7eef0",
     "motif": "wine",
     "desc": "Familiedrevet og folkelig nabolagsbar på Frogner, med hjemmekoselig interiør, rolig musikk og gjester i alle aldre. Paal og Siv fikk ideen i 2018 og oppkalte baren etter sønnen sin. Slagordet er «We are all family at Victor's».",
-    "labels": [
-      "Drop-in",
-      "Uteservering",
-      "Familiedrevet"
-    ],
     "tags": [
       "Vin",
       "Nabolagsbar"
@@ -151,10 +141,10 @@
     "motif": "wine",
     "desc": "Rolig vinbar gjemt bort i Prinsessealléen, der vinen står i sentrum. Flaskene er valgt for terroir, håndverk og langsom produksjon, med naturvin og nøye utvalgte glass. Kjøkkenet serverer småretter som følger sesongen, og personalet guider deg gjennom vinkartet.",
     "labels": [
-      "Naturvin",
-      "Servering",
+      "Mat",
       "Bordbestilling",
-      "Vinsmaking",
+      "Arrangementer",
+      "Naturvin",
       "Åpent søndag"
     ],
     "tags": [
@@ -188,12 +178,9 @@
     "motif": "wine",
     "desc": "Koselig og litt annerledes vinbar i sentrum som serverer vin på tapp, beskrevet som bærekraftig og uformelt. Utvalget skifter jevnlig. Stedet arrangerer vinsmaking, quizkvelder, produsentbesøk og andre arrangementer.",
     "labels": [
-      "Vin på tapp",
-      "Servering",
+      "Mat",
       "Bordbestilling",
-      "Vinsmaking",
-      "Temakvelder",
-      "Gaver",
+      "Arrangementer",
       "Åpent søndag"
     ],
     "tags": [
@@ -226,12 +213,9 @@
     "motif": "wine",
     "desc": "Frodig, vakker og eksentrisk vin- og champagnebar med interiør inspirert av 1700-tallets Frankrike, en gustaviansk hyllest til Louis XVI og Madame de Pompadour. Kjøkkenet er klassisk fransk bistro. Gjestene oppfordres til å legge fra seg telefonen.",
     "labels": [
-      "Champagne",
-      "Fransk",
-      "Servering",
+      "Mat",
       "Bordbestilling",
-      "Gaver",
-      "Private selskaper",
+      "Champagne",
       "Åpent søndag"
     ],
     "tags": [
