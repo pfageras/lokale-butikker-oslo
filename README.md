@@ -68,6 +68,7 @@ Hold listen kort – bruk bare disse:
 - Vin: Mat, Bordbestilling, Arrangementer, Naturvin, Champagne, Åpent søndag
 - Restauranter: Bordbestilling, Private selskaper, Åpent søndag
 - Aktiviteter: Storskjerm, Quiz, Åpent søndag
+- Ski: Lysløype, Kollektiv, Parkering, Skiutleie, Kunstsnø (motiv `slope` for alpint, `xc` for langrenn; `booking` brukes til status/føremelding)
 
 Farger: merker og sjangre får farge fra `GENRE_COLORS` øverst i `assets/app.js`. Nye verdier uten egen farge får en fast farge fra paletten.
 

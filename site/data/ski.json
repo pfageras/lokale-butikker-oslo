@@ -1,0 +1,275 @@
+[
+  {
+    "id": "skimore-oslo",
+    "name": "Skimore Oslo",
+    "sign": "Skimore",
+    "kind": "Alpinanlegg",
+    "cat": "Alpint",
+    "area": "Tryvann",
+    "awning": [
+      "#2a6f97",
+      "#ffffff",
+      "#2a6f97"
+    ],
+    "wall": "#e6f0f7",
+    "motif": "slope",
+    "desc": "Oslos største alpinanlegg, i Tryvannshøgda over Holmenkollen. 18 nedfarter, 11 heiser, halfpipe og en av de største terrengparkene i Norge, omtrent 30 minutter med T-bane fra sentrum.",
+    "labels": [
+      "Kollektiv",
+      "Skiutleie"
+    ],
+    "tags": [
+      "Terrengpark",
+      "Halfpipe",
+      "Familieområde"
+    ],
+    "address": "Tryvannsveien 64, Oslo",
+    "phone": "22 14 36 10",
+    "email": "support@skimore.no",
+    "web": "https://www.skimore.no/oslo",
+    "webLabel": "skimore.no/oslo",
+    "booking": "https://www.skimore.no/oslo/status",
+    "bookingLabel": "Status og løyper",
+    "extra": "Sesongen åpner mandag 30.11.26 kl. 16 på Tryvannssiden, med Tårnbakken, Hyttlibakken, Murstadbakken og deler av familieområdet. Åpningstider: skimore.no/oslo/apningstider. Priser: skimore.no/oslo/priser.",
+    "note": "Antall nedfarter og heiser er hentet fra VisitOslo."
+  },
+  {
+    "id": "oslo-skisenter",
+    "name": "Oslo Skisenter Grefsenkollen",
+    "sign": "Oslo Skisenter",
+    "kind": "Alpinanlegg",
+    "cat": "Alpint",
+    "area": "Grefsen",
+    "awning": [
+      "#c0392b",
+      "#ffffff",
+      "#c0392b"
+    ],
+    "wall": "#eef3f7",
+    "motif": "slope",
+    "desc": "Familieanlegg ved Grefsenkollen med to sider, Grefsenkleiva og Trollvann. Fem nedfarter, fire skitrekk og to rullebånd, omtrent 15 minutter fra sentrum. Ifølge VisitOslo også skiskole, utleie, akebakke og langrennsløyper.",
+    "labels": [
+      "Parkering",
+      "Skiutleie"
+    ],
+    "tags": [
+      "Familie",
+      "Akebakke"
+    ],
+    "address": "Trollvannsveien 2, Oslo",
+    "phone": "22 09 91 98",
+    "email": "kontor@oslo-skisenter.no",
+    "web": "https://www.osloskisenter.no/",
+    "webLabel": "osloskisenter.no",
+    "booking": "https://www.osloskisenter.no/nyheter",
+    "bookingLabel": "Nyheter og status",
+    "extra": "Ikke åpnet ennå: snøproduksjon er i gang og de åpner så snart som mulig. Heiskort i Trollvann koster 250 kr. Parkering på begge sider. Åpningstider: osloskisenter.no/opening-hours.",
+    "note": "Adressen er hentet fra VisitNorway, ikke anleggets egen side."
+  },
+  {
+    "id": "sloreasen",
+    "name": "Sloreåsen alpinbakke",
+    "sign": "Sloreåsen",
+    "kind": "Alpinbakke",
+    "cat": "Alpint",
+    "area": "Ljan",
+    "awning": [
+      "#1f7a4d",
+      "#ffffff",
+      "#1f7a4d"
+    ],
+    "wall": "#eef4ef",
+    "motif": "slope",
+    "desc": "Nærbakke på Ljan, på grensen mellom Nordstrand og Søndre Nordstrand. 300 meter lang med 70 meters fall, drevet av Ljan Alpinklubb. Åpen for alle i sesongen.",
+    "labels": [
+      "Kunstsnø"
+    ],
+    "tags": [
+      "Nærbakke",
+      "Gratis heis fredag"
+    ],
+    "address": "Sloreåsen Alpinbakke, 1257 Oslo",
+    "email": "post@ljanalpin.no",
+    "web": "https://www.ljanalpin.no/",
+    "webLabel": "ljanalpin.no",
+    "extra": "Gratis heis på fredager (FreeFriday). Oslo kommune har bygget nytt snøproduksjonsanlegg, ferdig i april 2026.",
+    "note": "Nettsiden oppgir ikke åpningstider eller priser."
+  },
+  {
+    "id": "holmenkollen",
+    "name": "Holmenkollen nasjonalanlegg",
+    "sign": "Holmenkollen",
+    "kind": "Langrennsanlegg",
+    "cat": "Langrenn",
+    "area": "Holmenkollen",
+    "awning": [
+      "#2a6f97",
+      "#ffffff",
+      "#2a6f97"
+    ],
+    "wall": "#e9f1f6",
+    "motif": "xc",
+    "desc": "Langrennsløyper sertifisert for World Cup, med distanser fra 1 til 10 km, og 5 km av dem er lysløype. Løypene er krevende, men stadion egner seg for nybegynnere. Gratis for hverdagsidrett, og det prepareres hver dag når vær og føre tillater det.",
+    "labels": [
+      "Lysløype",
+      "Kollektiv"
+    ],
+    "tags": [
+      "Stadion",
+      "Rulleski"
+    ],
+    "address": "Kongeveien 5, 0787 Oslo",
+    "phone": "23 48 20 30",
+    "hours": "Skiløypene er normalt åpne hver dag 07–23.",
+    "web": "https://www.oslo.kommune.no/natur-kultur-og-fritid/tur-og-friluftsliv/ski-og-akeanlegg/holmenkollen-nasjonalanlegg/",
+    "webLabel": "Oslo kommune",
+    "booking": "https://www.skiforeningen.no/utimarka/hovedforemelding/",
+    "bookingLabel": "Føremelding",
+    "extra": "Under arrangementer kan hele eller deler av anlegget være stengt. Skiforeningen regner det som et populært startsted for Nordmarka syd.",
+    "note": "At det er gangavstand fra Holmenkollen stasjon er hentet fra Wikipedia."
+  },
+  {
+    "id": "frognerseteren",
+    "name": "Frognerseteren",
+    "kind": "Startsted",
+    "cat": "Langrenn",
+    "area": "Nordmarka",
+    "awning": [
+      "#8a5a36",
+      "#f2c14e",
+      "#8a5a36"
+    ],
+    "wall": "#eef1ec",
+    "motif": "xc",
+    "desc": "Et av hovedutgangspunktene for turer i Nordmarka syd, 425 meter over havet. Lysløypa Holmenkollen–Frognerseteren–Ullevålseter–Sognsvann prepareres av Oslo kommune.",
+    "labels": [
+      "Lysløype",
+      "Kollektiv",
+      "Parkering"
+    ],
+    "tags": [
+      "Nordmarka syd"
+    ],
+    "address": "Frognerseteren, Oslo",
+    "web": "https://www.skiforeningen.no/utimarka/omrader/nordmarka-syd/steder/frognerseteren/",
+    "webLabel": "Skiforeningen",
+    "booking": "https://www.skiforeningen.no/utimarka/hovedforemelding/",
+    "bookingLabel": "Føremelding",
+    "extra": "Parkering ved Skistua, Frognerseteren restaurant, Øvresetertjern og Tryvann stadion. Skiforeningen anbefaler Holmenkollbanen, fordi det ofte er bilkø på gode skisøndager."
+  },
+  {
+    "id": "sognsvann",
+    "name": "Sognsvann",
+    "kind": "Startsted",
+    "cat": "Langrenn",
+    "area": "Nordmarka",
+    "awning": [
+      "#1f7fb8",
+      "#ffffff",
+      "#1f7fb8"
+    ],
+    "wall": "#eaf2f8",
+    "motif": "xc",
+    "desc": "Sentralt utgangspunkt for sørlige Nordmarka, 183 meter over havet. Lysløypa mot Ullevålseter og Frognerseteren prepareres av Oslo kommune.",
+    "labels": [
+      "Lysløype",
+      "Kollektiv",
+      "Parkering"
+    ],
+    "tags": [
+      "Nordmarka syd",
+      "Ullevålseter"
+    ],
+    "address": "Sognsvann, Oslo",
+    "web": "https://www.skiforeningen.no/utimarka/omrader/nordmarka-syd/steder/sognsvann/",
+    "webLabel": "Skiforeningen",
+    "booking": "https://www.skiforeningen.no/utimarka/hovedforemelding/",
+    "bookingLabel": "Føremelding",
+    "extra": "Ligger lavere enn Frognerseteren og har ofte dårligere snøforhold. Meget gode parkeringsmuligheter, og Sognsvannsbanen går helt fram."
+  },
+  {
+    "id": "skar",
+    "name": "Skar",
+    "kind": "Startsted",
+    "cat": "Langrenn",
+    "area": "Maridalen",
+    "awning": [
+      "#3e5c46",
+      "#ffffff",
+      "#3e5c46"
+    ],
+    "wall": "#edf2ee",
+    "motif": "xc",
+    "desc": "Innerst i Maridalen, 180 meter over havet. Godt utgangspunkt for de østlige delene av Nordmarka syd, med Øyungen som nærmeste store vann.",
+    "labels": [
+      "Kollektiv",
+      "Parkering"
+    ],
+    "tags": [
+      "Nordmarka syd",
+      "Øyungen"
+    ],
+    "address": "Skar, Maridalen, Oslo",
+    "web": "https://www.skiforeningen.no/utimarka/omrader/nordmarka-syd/steder/skar/",
+    "webLabel": "Skiforeningen",
+    "booking": "https://www.skiforeningen.no/utimarka/hovedforemelding/",
+    "bookingLabel": "Føremelding",
+    "extra": "Stor parkeringsplass og bussforbindelse."
+  },
+  {
+    "id": "grorud",
+    "name": "Grorud",
+    "kind": "Startsted",
+    "cat": "Langrenn",
+    "area": "Lillomarka",
+    "awning": [
+      "#9b4fd1",
+      "#ffffff",
+      "#9b4fd1"
+    ],
+    "wall": "#f1edf5",
+    "motif": "xc",
+    "desc": "Innfallsport til Lillomarka nordvest i Groruddalen, 236 meter over havet. Lett å komme til med kollektivtransport.",
+    "labels": [
+      "Kollektiv",
+      "Parkering"
+    ],
+    "tags": [
+      "Lillomarka"
+    ],
+    "address": "Grorud, Oslo",
+    "web": "https://www.skiforeningen.no/utimarka/omrader/lillomarka-og-gjellerasen/steder/grorud/",
+    "webLabel": "Skiforeningen",
+    "booking": "https://www.skiforeningen.no/utimarka/hovedforemelding/",
+    "bookingLabel": "Føremelding",
+    "extra": "Stor parkeringsplass litt forbi bebyggelsen, ved Badedammen. Derfra går skogsbilvei og sti forbi Badedammen og Steinbruvann innover i Lillomarka."
+  },
+  {
+    "id": "skullerud",
+    "name": "Skullerud",
+    "kind": "Startsted",
+    "cat": "Langrenn",
+    "area": "Østmarka",
+    "awning": [
+      "#d7892a",
+      "#ffffff",
+      "#d7892a"
+    ],
+    "wall": "#f5efe6",
+    "motif": "xc",
+    "desc": "Boligområde i Østensjø bydel som grenser til Østmarka, 130 meter over havet. Østmarka har et stort nett av skogsbilveier, stier og skiløyper.",
+    "labels": [
+      "Parkering"
+    ],
+    "tags": [
+      "Østmarka",
+      "Skullerudstua"
+    ],
+    "address": "Skullerudstua, Oslo",
+    "web": "https://www.skiforeningen.no/utimarka/omrader/ostmarka/steder/skullerud/",
+    "webLabel": "Skiforeningen",
+    "booking": "https://www.skiforeningen.no/utimarka/hovedforemelding/",
+    "bookingLabel": "Føremelding",
+    "extra": "Stor utfartsparkering ved Skullerudstua."
+  }
+]

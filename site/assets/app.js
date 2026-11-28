@@ -19,7 +19,8 @@ const GENRE_COLORS = {
   "Sjømat": "#1f7fb8", "Ost": "#d9a81e", "Spekemat": "#c0392b", "Italiensk": "#2e8b57", "Nettbutikk": "#4a5bd0",
   "Levering": "#139a9a", "Catering": "#d7892a", "Åpent søndag": "#9b4fd1", "Mat": "#d7892a", "Bordbestilling": "#3b7ddd",
   "Arrangementer": "#c43f98", "Naturvin": "#3fae73", "Champagne": "#c9a227", "Private selskaper": "#8a6d3b",
-  "Storskjerm": "#2e8b57", "Quiz": "#e4579d"
+  "Storskjerm": "#2e8b57", "Quiz": "#e4579d",
+  "Lysløype": "#d9a81e", "Kollektiv": "#3b7ddd", "Parkering": "#6b6f7a", "Skiutleie": "#d7892a", "Kunstsnø": "#17b0b0"
 };
 const TAG_PALETTE = ["#3b7ddd", "#e0483e", "#3fae73", "#d7892a", "#9b4fd1", "#17b0b0", "#e4579d", "#b08a3e", "#4a5bd0", "#c43f98"];
 const tagColor = t => GENRE_COLORS[t] || TAG_PALETTE[[...String(t)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % TAG_PALETTE.length];
@@ -123,6 +124,27 @@ const motifs = {
     [[.54, .14], [.58, .06], [.62, -.01]].forEach(([a, b]) => { s += `<circle cx="${x+w*a}" cy="${y+h*Math.max(b, .02)}" r="${h*.04}" fill="#fff" opacity=".7"/>`; });
     s += `<path d="M${x+w*.66} ${y+h*.72} h${w*.3}" stroke="#d9c7a6" stroke-width="4"/>`;
     [.2, .45, .7].forEach(a => { s += `<path d="M${x+w*(a-.06)} ${y+h*.86} q${w*.03} ${-h*.03} ${w*.06} 0 t${w*.06} 0" fill="none" stroke="#fff" stroke-width="1.5" opacity=".6"/>`; });
+    return s;
+  },
+  slope(x, y, w, h) {
+    let s = `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#bcd9ec"/>`;
+    s += `<path d="M${x} ${y+h*.5} L${x+w*.55} ${y+h*.08} L${x+w} ${y+h*.42} V${y+h} H${x} Z" fill="#ffffff"/>`;
+    s += `<path d="M${x+w*.5} ${y+h*.12} Q${x+w*.38} ${y+h*.5} ${x+w*.18} ${y+h} H${x+w*.34} Q${x+w*.48} ${y+h*.55} ${x+w*.56} ${y+h*.13} Z" fill="#e3edf5"/>`;
+    s += `<line x1="${x+w*.62}" y1="${y+h*.14}" x2="${x+w*.92}" y2="${y+h*.9}" stroke="#5a6470" stroke-width="1.5"/>`;
+    [.3, .55, .8].forEach(a => { const cx = x+w*(.62+.3*a), cy = y+h*(.14+.76*a);
+      s += `<line x1="${cx}" y1="${cy}" x2="${cx}" y2="${cy+h*.06}" stroke="#5a6470" stroke-width="1.5"/><rect x="${cx-w*.03}" y="${cy+h*.06}" width="${w*.06}" height="${h*.03}" fill="#c0392b"/>`; });
+    [[.12,.62],[.06,.72],[.86,.62]].forEach(([a,b]) => { const cx = x+w*a, cy = y+h*b;
+      s += `<path d="M${cx} ${cy} l${w*.05} ${h*.16} h${-w*.1} Z" fill="#2f5d3a"/>`; });
+    s += `<circle cx="${x+w*.42}" cy="${y+h*.5}" r="${h*.03}" fill="#14202e"/><path d="M${x+w*.42} ${y+h*.53} l${-w*.03} ${h*.08}" stroke="#d7892a" stroke-width="3"/><line x1="${x+w*.34}" y1="${y+h*.63}" x2="${x+w*.44}" y2="${y+h*.6}" stroke="#14202e" stroke-width="2"/>`;
+    return s;
+  },
+  xc(x, y, w, h) {
+    let s = `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#c9dfee"/><rect x="${x}" y="${y+h*.55}" width="${w}" height="${h*.45}" fill="#ffffff"/>`;
+    [[.1,.55,.2],[.24,.55,.26],[.72,.55,.24],[.88,.55,.18]].forEach(([a,b,t]) => { const cx = x+w*a, base = y+h*b;
+      s += `<path d="M${cx} ${base-h*t-h*.12} l${w*.07} ${h*t*.55} h${-w*.03} l${w*.05} ${h*t*.45} h${-w*.18} l${w*.05} ${-h*t*.45} h${-w*.03} Z" fill="#2f5d3a"/><rect x="${cx-w*.01}" y="${base-h*.12}" width="${w*.02}" height="${h*.12}" fill="#6b4a2b"/>`; });
+    s += `<path d="M${x+w*.36} ${y+h} Q${x+w*.46} ${y+h*.7} ${x+w*.5} ${y+h*.56}" fill="none" stroke="#b9cbd8" stroke-width="2"/><path d="M${x+w*.48} ${y+h} Q${x+w*.54} ${y+h*.7} ${x+w*.54} ${y+h*.56}" fill="none" stroke="#b9cbd8" stroke-width="2"/>`;
+    s += `<line x1="${x+w*.62}" y1="${y+h*.2}" x2="${x+w*.62}" y2="${y+h*.7}" stroke="#5a6470" stroke-width="2"/><rect x="${x+w*.58}" y="${y+h*.17}" width="${w*.08}" height="${h*.04}" fill="#5a6470"/><path d="M${x+w*.58} ${y+h*.21} L${x+w*.52} ${y+h*.42} H${x+w*.72} L${x+w*.66} ${y+h*.21} Z" fill="#f2c14e" opacity=".35"/>`;
+    s += `<circle cx="${x+w*.47}" cy="${y+h*.66}" r="${h*.03}" fill="#14202e"/><path d="M${x+w*.47} ${y+h*.69} l${w*.02} ${h*.09}" stroke="#c0392b" stroke-width="3"/><line x1="${x+w*.42}" y1="${y+h*.79}" x2="${x+w*.56}" y2="${y+h*.79}" stroke="#14202e" stroke-width="2"/>`;
     return s;
   },
   blank(x, y, w, h) { return `<rect x="${x+w*.2}" y="${y+h*.4}" width="${w*.6}" height="${h*.4}" fill="#9fb4c8" opacity=".4"/>`; }

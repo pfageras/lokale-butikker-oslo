@@ -59,5 +59,24 @@
         "url": "https://www.oslostandup.no/"
       }
     }
+  },
+  {
+    "slug": "ski",
+    "title": "Ski",
+    "nav": "Ski",
+    "lead": "Alpinanlegg og startsteder for langrenn i Oslo. Trykk på et sted for status, føremelding og veibeskrivelse.",
+    "item": "sted",
+    "accent": "#2a6f97",
+    "accentDeep": "#184a66",
+    "groups": [
+      "Alpint",
+      "Langrenn"
+    ],
+    "groupLinks": {
+      "Langrenn": {
+        "text": "Føremelding for Oslomarka hos Skiforeningen (prepareringsstatus i Sporet krever medlemskap eller abonnement)",
+        "url": "https://www.skiforeningen.no/utimarka/hovedforemelding/"
+      }
+    }
   }
 ]
