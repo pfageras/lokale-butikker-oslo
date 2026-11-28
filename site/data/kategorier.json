@@ -64,19 +64,24 @@
     "slug": "ski",
     "title": "Ski",
     "nav": "Ski",
-    "lead": "Alpinanlegg i og rundt Oslo, og startsteder for langrenn. Trykk på et sted for status, føremelding og veibeskrivelse.",
+    "lead": "Alpinanlegg og utfartssteder for langrenn i og rundt Oslo. Trykk på et sted for status, føremelding og veibeskrivelse.",
     "item": "sted",
     "accent": "#2a6f97",
     "accentDeep": "#184a66",
     "groups": [
       "Alpint i Oslo",
       "Alpint rundt Oslo",
-      "Langrenn"
+      "Langrenn i Oslo",
+      "Langrenn utenfor Oslo"
     ],
     "groupLinks": {
-      "Langrenn": {
+      "Langrenn i Oslo": {
         "text": "Føremelding for Oslomarka hos Skiforeningen (prepareringsstatus i Sporet krever medlemskap eller abonnement)",
         "url": "https://www.skiforeningen.no/utimarka/hovedforemelding/"
+      },
+      "Langrenn utenfor Oslo": {
+        "text": "Skiforeningens skibuss går til flere av disse stedene i helgene. Billett må bestilles innen kl. 14 dagen før.",
+        "url": "https://www.skiforeningen.no/"
       }
     }
   }

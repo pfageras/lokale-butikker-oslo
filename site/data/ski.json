@@ -351,7 +351,7 @@
     "name": "Holmenkollen nasjonalanlegg",
     "sign": "Holmenkollen",
     "kind": "Langrennsanlegg",
-    "cat": "Langrenn",
+    "cat": "Langrenn i Oslo",
     "area": "Holmenkollen",
     "awning": [
       "#2a6f97",
@@ -383,7 +383,7 @@
     "id": "frognerseteren",
     "name": "Frognerseteren",
     "kind": "Startsted",
-    "cat": "Langrenn",
+    "cat": "Langrenn i Oslo",
     "area": "Nordmarka",
     "awning": [
       "#8a5a36",
@@ -412,7 +412,7 @@
     "id": "sognsvann",
     "name": "Sognsvann",
     "kind": "Startsted",
-    "cat": "Langrenn",
+    "cat": "Langrenn i Oslo",
     "area": "Nordmarka",
     "awning": [
       "#1f7fb8",
@@ -442,7 +442,7 @@
     "id": "skar",
     "name": "Skar",
     "kind": "Startsted",
-    "cat": "Langrenn",
+    "cat": "Langrenn i Oslo",
     "area": "Maridalen",
     "awning": [
       "#3e5c46",
@@ -471,7 +471,7 @@
     "id": "grorud",
     "name": "Grorud",
     "kind": "Startsted",
-    "cat": "Langrenn",
+    "cat": "Langrenn i Oslo",
     "area": "Lillomarka",
     "awning": [
       "#9b4fd1",
@@ -499,7 +499,7 @@
     "id": "skullerud",
     "name": "Skullerud",
     "kind": "Startsted",
-    "cat": "Langrenn",
+    "cat": "Langrenn i Oslo",
     "area": "Østmarka",
     "awning": [
       "#d7892a",
@@ -522,5 +522,176 @@
     "booking": "https://www.skiforeningen.no/utimarka/hovedforemelding/",
     "bookingLabel": "Føremelding",
     "extra": "Stor utfartsparkering ved Skullerudstua."
+  },
+  {
+    "id": "mylla",
+    "name": "Mylla",
+    "sign": "Mylla",
+    "area": "Nordmarka nord",
+    "awning": [
+      "#1f7fb8",
+      "#ffffff",
+      "#1f7fb8"
+    ],
+    "wall": "#eaf2f8",
+    "desc": "Et av de største vannene i Marka, 496 meter over havet, og den naturlige nordgrensen for det man vanligvis regner som Nordmarka. Skiforeningen regner Mylla som et populært startsted for Nordmarka nord.",
+    "labels": [
+      "Parkering",
+      "Kollektiv"
+    ],
+    "tags": [
+      "Nordmarka nord",
+      "Skibuss",
+      "Snøsikkert"
+    ],
+    "address": "Myllsdammen, Lunner",
+    "web": "https://www.skiforeningen.no/utimarka/omrader/nordmarka-nord/steder/mylla/",
+    "webLabel": "Skiforeningen",
+    "extra": "To store parkeringsplasser med avgift ved Myllsdammen, i østenden av vannet. Myllsdammen er stoppested for skibussen.",
+    "note": "Kommunen står ikke på Skiforeningens side. At Mylla ligger i Lunner er hentet fra Visit Østnorge.",
+    "kind": "Utfartssted",
+    "cat": "Langrenn utenfor Oslo",
+    "motif": "xc",
+    "booking": "https://www.skiforeningen.no/utimarka/hovedforemelding/",
+    "bookingLabel": "Føremelding"
+  },
+  {
+    "id": "svartbekken",
+    "name": "Svartbekken",
+    "area": "Nordmarka nord",
+    "awning": [
+      "#3e5c46",
+      "#ffffff",
+      "#3e5c46"
+    ],
+    "wall": "#edf2ee",
+    "desc": "Langs bilveien mellom Harestua og Mylla sag, 380 meter over havet. Godt utgangspunkt for tidlige skiturer nordøstover i Nordmarka, og et av Skiforeningens populære startsteder.",
+    "labels": [
+      "Parkering"
+    ],
+    "tags": [
+      "Nordmarka nord",
+      "Tidlig snø"
+    ],
+    "address": "Svartbekken, Harestua",
+    "web": "https://www.skiforeningen.no/utimarka/omrader/nordmarka-nord/steder/svartbekken/",
+    "webLabel": "Skiforeningen",
+    "extra": "Stor parkeringsplass. Med bil: ta av fra riksvei 4 ved Harestua og følg skilt mot Vestbygda, så er det 4 km til Svartbekken.",
+    "kind": "Utfartssted",
+    "cat": "Langrenn utenfor Oslo",
+    "motif": "xc",
+    "booking": "https://www.skiforeningen.no/utimarka/hovedforemelding/",
+    "bookingLabel": "Føremelding"
+  },
+  {
+    "id": "ringkollen-ski",
+    "name": "Ringkollen",
+    "area": "Krokskogen",
+    "awning": [
+      "#8a5a36",
+      "#f2c14e",
+      "#8a5a36"
+    ],
+    "wall": "#f3efe8",
+    "desc": "En av de viktigste innfallsportene nordvest i Marka, 596 meter over havet. Høyden gjør at snøen kommer tidlig og ligger lenge. Løypene går sørover, østover og nordøstover, blant annet mot Løvlia og Nordmarka.",
+    "labels": [
+      "Parkering",
+      "Kollektiv"
+    ],
+    "tags": [
+      "Krokskogen",
+      "Skibuss",
+      "Snøsikkert"
+    ],
+    "address": "Ringkollen, Ringerike",
+    "web": "https://www.skiforeningen.no/utimarka/omrader/krokskogen-hole/steder/ringkollen/",
+    "webLabel": "Skiforeningen",
+    "extra": "Bomvei opp fra Klekken, der det er stor parkeringsplass. I skisesongen går skibussen hit lørdager og søndager.",
+    "kind": "Utfartssted",
+    "cat": "Langrenn utenfor Oslo",
+    "motif": "xc",
+    "booking": "https://www.skiforeningen.no/utimarka/hovedforemelding/",
+    "bookingLabel": "Føremelding"
+  },
+  {
+    "id": "sollihogda",
+    "name": "Sollihøgda",
+    "area": "Krokskogen / Vestmarka",
+    "awning": [
+      "#d7892a",
+      "#ffffff",
+      "#d7892a"
+    ],
+    "wall": "#f5efe6",
+    "desc": "Lite sted i Hole ved E16, 28 km fra Oslo. Populært utgangspunkt for skiturer på Krokskogen nord for veien og i Vestmarka sør for den.",
+    "tags": [
+      "Krokskogen",
+      "Vestmarka"
+    ],
+    "address": "Sollihøgda, Hole",
+    "web": "https://ut.no/utforsker/omrade/12166/krokskogen",
+    "webLabel": "UT.no",
+    "extra": "UT.no nevner turen Sollihøgda–Kleivstua–Sundvollen som en av de mest populære på Krokskogen.",
+    "note": "Skiforeningens side om stedet lastet ikke. Opplysningene er hentet fra Wikipedia og UT.no.",
+    "kind": "Utfartssted",
+    "cat": "Langrenn utenfor Oslo",
+    "motif": "xc",
+    "booking": "https://www.skiforeningen.no/utimarka/hovedforemelding/",
+    "bookingLabel": "Føremelding"
+  },
+  {
+    "id": "bruvoll",
+    "name": "Bruvoll",
+    "area": "Romeriksåsene",
+    "awning": [
+      "#9b4fd1",
+      "#ffffff",
+      "#9b4fd1"
+    ],
+    "wall": "#f1edf5",
+    "desc": "Parkeringsplass 410 meter over havet. Skiforeningen regner Bruvoll som et populært startsted for Romeriksåsene.",
+    "labels": [
+      "Parkering"
+    ],
+    "tags": [
+      "Romeriksåsene"
+    ],
+    "address": "Bruvoll parkering, Lunner",
+    "web": "https://www.skiforeningen.no/utimarka/omrader/romeriksasene-nannestad/",
+    "webLabel": "Skiforeningen",
+    "note": "Skiforeningens side om stedet lastet ikke. Høyden og kommunen er hentet fra Peakbook.",
+    "kind": "Utfartssted",
+    "cat": "Langrenn utenfor Oslo",
+    "motif": "xc",
+    "booking": "https://www.skiforeningen.no/utimarka/hovedforemelding/",
+    "bookingLabel": "Føremelding"
+  },
+  {
+    "id": "losby",
+    "name": "Losby",
+    "area": "Østmarka",
+    "awning": [
+      "#c0392b",
+      "#ffffff",
+      "#c0392b"
+    ],
+    "wall": "#f6ecea",
+    "desc": "Innfallsport til Østmarka, 190 meter over havet, på det gamle Losby gods. Om vinteren går det skiløyper på golfbanen. Losby besøksgård har egen gårdskafé.",
+    "labels": [
+      "Parkering"
+    ],
+    "tags": [
+      "Østmarka",
+      "Gårdskafé"
+    ],
+    "address": "Losby, Østmarka",
+    "web": "https://www.skiforeningen.no/utimarka/omrader/ostmarka/steder/losby/",
+    "webLabel": "Skiforeningen",
+    "note": "Skiforeningens side oppgir ikke kommune eller kollektivtilbud.",
+    "kind": "Utfartssted",
+    "cat": "Langrenn utenfor Oslo",
+    "motif": "xc",
+    "booking": "https://www.skiforeningen.no/utimarka/hovedforemelding/",
+    "bookingLabel": "Føremelding"
   }
 ]
