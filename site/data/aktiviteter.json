@@ -288,5 +288,109 @@
     },
     "eventsNote": "Fra Opera til folkets egen programside.",
     "eventsUpdated": "2026-11-28"
+  },
+  {
+    "id": "parkteatret",
+    "name": "Parkteatret",
+    "kind": "Konsertscene og bar",
+    "cat": "Konserter",
+    "area": "Grünerløkka",
+    "awning": [
+      "#1f3d2b",
+      "#f2c14e",
+      "#1f3d2b"
+    ],
+    "wall": "#ece9df",
+    "motif": "stage",
+    "desc": "Bar og konsertscene ved Olaf Ryes plass på Grünerløkka, med kjøkken som er åpent til kl. 22.",
+    "tags": [
+      "Konserter",
+      "Bar",
+      "Kjøkken"
+    ],
+    "address": "Olaf Ryes plass 11, 0552 Oslo",
+    "web": "https://www.parkteatret.no/",
+    "webLabel": "parkteatret.no",
+    "events": [
+      {
+        "date": "2026-11-28",
+        "time": "20:00",
+        "title": "Pearl & The Oysters",
+        "url": "https://www.parkteatret.no/arrangement/pearl-the-oysters"
+      },
+      {
+        "date": "2026-11-29",
+        "time": "12:00",
+        "title": "Badebygjengen",
+        "url": "https://www.parkteatret.no/arrangement/badebygjengen"
+      },
+      {
+        "date": "2026-12-01",
+        "time": "19:00",
+        "title": "Arlo Parks",
+        "url": "https://www.parkteatret.no/arrangement/arlo-parks"
+      },
+      {
+        "date": "2026-12-02",
+        "time": "19:00",
+        "title": "Kåre & the Cavemen (ekstrakonsert)",
+        "url": "https://www.parkteatret.no/arrangement/kare-and-the-cavemen-2"
+      },
+      {
+        "date": "2026-12-03",
+        "time": "19:00",
+        "title": "Kåre & the Cavemen",
+        "url": "https://www.parkteatret.no/arrangement/kare-and-the-cavemen"
+      },
+      {
+        "date": "2026-12-04",
+        "time": "20:00",
+        "title": "Joshua Idehen",
+        "url": "https://www.parkteatret.no/arrangement/joshua-idehen"
+      },
+      {
+        "date": "2026-12-05",
+        "time": "18:00",
+        "title": "Hayeminol",
+        "url": "https://www.parkteatret.no/arrangement/hayeminol"
+      },
+      {
+        "date": "2026-12-05",
+        "time": "21:00",
+        "title": "Hayeminol",
+        "url": "https://www.parkteatret.no/arrangement/hayeminol-2"
+      },
+      {
+        "date": "2026-12-06",
+        "time": "19:00",
+        "title": "Sina Bathaie",
+        "url": "https://www.parkteatret.no/arrangement/sina-bathaie"
+      },
+      {
+        "date": "2026-12-08",
+        "time": "18:00",
+        "title": "AKKS x Yngling: Julekonsert",
+        "url": "https://www.parkteatret.no/arrangement/akks-x-yngling-julekonsert"
+      },
+      {
+        "date": "2027-02-28",
+        "time": "19:00",
+        "title": "Marky Ramone",
+        "url": "https://www.parkteatret.no/arrangement/marky-ramone"
+      },
+      {
+        "date": "2027-03-14",
+        "time": "19:00",
+        "title": "Isak Danielson",
+        "url": "https://www.parkteatret.no/arrangement/isak-danielson"
+      }
+    ],
+    "eventsMore": {
+      "text": "Hele programmet",
+      "url": "https://www.parkteatret.no/program"
+    },
+    "eventsNote": "Fra Parkteatrets egen programside. Klokkeslett er når dørene åpner.",
+    "eventsUpdated": "2026-11-28",
+    "note": "Nettsiden oppgir ikke telefon eller e-post på forsiden. Se kontaktsiden: parkteatret.no/kontakt-oss."
   }
 ]
