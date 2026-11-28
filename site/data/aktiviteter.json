@@ -587,5 +587,84 @@
     "eventsNote": "Fra Herr Nilsens billettside hos TicketCo.",
     "eventsUpdated": "2026-11-28",
     "note": "Klubbens egen nettside kunne ikke leses. Beskrivelsen er fra VisitOslo og Wikipedia. Åpningstider og telefon er ikke bekreftet, og står derfor ikke på kortet."
+  },
+  {
+    "id": "bla",
+    "name": "Blå",
+    "kind": "Konsertscene, bar og klubb",
+    "cat": "Konserter",
+    "area": "Grünerløkka",
+    "awning": [
+      "#1d4f91",
+      "#ffffff",
+      "#1d4f91"
+    ],
+    "wall": "#e4ebf5",
+    "motif": "stage",
+    "desc": "Intim og alternativ konsertscene, bar og klubb ved Akerselva, åpnet 28. februar 1998 i et lokale som en gang var lager for gull og diamanter. Startet som jazzklubb for nye artister, men har aldri vært begrenset til jazz. Mantraet er å «synliggjøre det usynlige», og programmet har internasjonal indie, rock og jazz, i tillegg til DJ-sett.",
+    "tags": [
+      "Indie",
+      "Rock",
+      "Jazz",
+      "DJ og klubb"
+    ],
+    "address": "Brenneriveien 9c, 0182 Oslo",
+    "web": "https://www.blaaoslo.no/",
+    "webLabel": "blaaoslo.no",
+    "events": [
+      {
+        "date": "2026-12-04",
+        "time": "20:00",
+        "title": "Flammer Dance Band",
+        "genres": [
+          "Funk"
+        ]
+      },
+      {
+        "date": "2026-12-05",
+        "time": "19:00",
+        "title": "Vepsestikk"
+      },
+      {
+        "date": "2026-12-05",
+        "time": "23:00",
+        "title": "Prins Thomas"
+      },
+      {
+        "date": "2026-12-10",
+        "time": "19:00",
+        "title": "Tonic Walter"
+      },
+      {
+        "date": "2026-12-11",
+        "time": "19:00",
+        "title": "Fredfades"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Elias Akselsen"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "23:00",
+        "title": "Prof. Stranger & Posner"
+      },
+      {
+        "date": "2026-12-26",
+        "time": "23:00",
+        "title": "Gundelach"
+      },
+      {
+        "date": "2027-02-04",
+        "title": "Scientist"
+      }
+    ],
+    "eventsMore": {
+      "text": "Hele programmet",
+      "url": "https://www.blaaoslo.no/"
+    },
+    "eventsNote": "Blås egen side viste ikke programmet. Listen er satt sammen fra Ticketmaster, Songkick, Jambase og Bandsintown, og er ikke nødvendigvis komplett.",
+    "eventsUpdated": "2026-11-28",
+    "note": "Nettsiden oppgir ikke telefon eller e-post på forsiden. Se kontaktsiden: blaaoslo.no/kontakt-oss."
   }
 ]
