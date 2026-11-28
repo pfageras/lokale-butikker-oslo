@@ -33,5 +33,42 @@
     "booking": "http://booking.hosthea.no/bestilling",
     "extra": "Fikk i første driftsår Dagens Næringslivs «gryte» for beste restaurant, American Express' servicepris og Publikums beste. Avbestilling må skje på telefon.",
     "note": "Nettsiden oppgir ikke åpningstider. En Primeur Club oppgir man–lør 17–23, stengt søndag."
+  },
+  {
+    "id": "kongen-marina",
+    "name": "Kongen Marina",
+    "sign": "Kongen Marina",
+    "kind": "Restaurant og beach club",
+    "cat": "Restaurant",
+    "area": "Frogner",
+    "awning": [
+      "#1d5f8a",
+      "#ffffff",
+      "#1d5f8a"
+    ],
+    "wall": "#e4f0f6",
+    "motif": "dining",
+    "desc": "Uformell restaurant og beach club i marinaen ved Frognerstranda, med utsikt over fjorden og palmer. Stemningen går fra rolig kafé til full beach club. Kjøkkenet serverer blant annet burgere, salater og pizza. På samme sted er det også båtplasser, badstue, utleie av vannsportutstyr og arrangementer.",
+    "labels": [
+      "Ved sjøen",
+      "Bordbestilling",
+      "Badstue",
+      "Private selskaper",
+      "Åpent søndag"
+    ],
+    "tags": [
+      "Burgere",
+      "Pizza",
+      "Salater",
+      "Fjordutsikt",
+      "Beach club"
+    ],
+    "address": "Frognerstranda 4, 0250 Oslo",
+    "hours": "Søn–tor 10–22, fre–lør 10–23. Kjøkkenet stenger 21.30 (fre–lør 22.30). Åpent hele året.",
+    "web": "https://www.kongenmarina.no/",
+    "webLabel": "kongenmarina.no",
+    "booking": "https://booking.gastroplanner.no/KongenMarina/t",
+    "extra": "Julebord og selskaper: booking@kongenmarina.no. Båtikken (båtutstyr) har åpent man–fre 10–15 og lør 11–14.",
+    "note": "Nettsiden oppgir ikke telefonnummer."
   }
 ]
