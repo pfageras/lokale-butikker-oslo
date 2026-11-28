@@ -10,10 +10,10 @@
   },
   {
     "slug": "vinbarer",
-    "title": "Vinbarer",
-    "nav": "Vinbarer",
-    "lead": "Gode steder for et glass vin i Oslo. Trykk på en fasade for å gå rett til vinbaren.",
-    "item": "vinbar",
+    "title": "Vin",
+    "nav": "Vin",
+    "lead": "Gode steder for et glass vin i Oslo. Trykk på en fasade for å gå rett til stedet.",
+    "item": "sted",
     "accent": "#7a1f3d",
     "accentDeep": "#4a1226"
   }
