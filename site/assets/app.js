@@ -13,7 +13,7 @@ const osm = a => "https://www.openstreetmap.org/search?query=" + encodeURICompon
 const getJSON = p => fetch(ROOT + "/data/" + p, {cache: "no-cache"}).then(r => { if (!r.ok) throw new Error(p); return r.json(); });
 const GENRE_COLORS = {
   "Rock": "#e0483e", "Pop": "#e4579d", "Jazz": "#3b7ddd", "Blues": "#4a5bd0", "Klassisk": "#b08a3e",
-  "Opera": "#9b4fd1", "Country": "#d7892a", "Gospel": "#d9a81e", "Metal": "#6b6f7a", "Elektronisk": "#17b0b0",
+  "Opera": "#9b4fd1", "Ballett": "#d96aa7", "Country": "#d7892a", "Gospel": "#d9a81e", "Metal": "#6b6f7a", "Elektronisk": "#17b0b0",
   "Hiphop": "#ef7d2d", "Humor": "#f2a516", "Indie": "#3fae73", "Folk": "#8a9a2e", "Funk": "#c43f98", "Jul": "#2e8b57", "Ikke oppgitt": "#8a93a3",
   /* merker */
   "Sjømat": "#1f7fb8", "Ost": "#d9a81e", "Spekemat": "#c0392b", "Italiensk": "#2e8b57", "Nettbutikk": "#4a5bd0",

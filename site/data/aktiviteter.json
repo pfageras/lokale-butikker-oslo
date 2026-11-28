@@ -1396,5 +1396,136 @@
     "bookingLabel": "Book fellesbadstue",
     "extra": "Adressen over er Sukkerbiten. Andre steder: Langkaia 1, Arnljot Gellines vei 41 (Kroloftet), Ljansbrukveien 6 (Hvervenbukta), Storgata 36J og Grefsenkollveien 100. Medlemskap 400 kr for nye medlemmer i 2026. Telefonen er betjent tirsdag og torsdag 10–14.",
     "note": "Nettsiden oppgir ikke pris for enkeltbillett på forsiden."
+  },
+  {
+    "id": "operaen",
+    "name": "Operaen",
+    "sign": "Operaen",
+    "kind": "Den Norske Opera & Ballett",
+    "cat": "Konserter",
+    "area": "Bjørvika",
+    "awning": [
+      "#e8eef2",
+      "#5a6b78",
+      "#e8eef2"
+    ],
+    "wall": "#eef2f5",
+    "motif": "stage",
+    "desc": "Norges eneste profesjonelle opera- og ballettkompani, som har holdt til i Operahuset i Bjørvika siden 2008. Programmet har opera og ballett på Hovedscenen og Annen scene, i tillegg til konserter. I desember går blant annet Nøtteknekkeren og Orfeus i underverdenen, og La bohème spilles til midten av januar.",
+    "tags": [
+      "Opera",
+      "Ballett",
+      "Konserter",
+      "Hovedscenen",
+      "Annen scene"
+    ],
+    "address": "Kirsten Flagstads plass 1, 0150 Oslo",
+    "web": "https://www.operaen.no/",
+    "webLabel": "operaen.no",
+    "events": [
+      {
+        "date": "2026-11-28",
+        "time": "18:00",
+        "title": "Nøtteknekkeren",
+        "url": "https://www.operaen.no/en/Productions/the-nutcracker-ballet/",
+        "genres": [
+          "Ballett",
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "time": "18:30",
+        "title": "Sámi juovllat – Kajsa Balto og Frode Fjellheim (utsolgt)",
+        "url": "https://www.operaen.no/en/Productions/samisk-jul-med-kajsa-balto-og-frode-fjellheim/",
+        "genres": [
+          "Jul"
+        ],
+        "place": "Annen scene"
+      },
+      {
+        "date": "2026-11-29",
+        "time": "19:00",
+        "title": "Geneva Camerata: Dance of the Sun",
+        "url": "https://www.operaen.no/en/Productions/geneva-camerata-dance-of-the-sun-concert/",
+        "genres": [
+          "Klassisk"
+        ]
+      },
+      {
+        "date": "2026-11-30",
+        "time": "19:00",
+        "title": "Orfeus i underverdenen",
+        "url": "https://www.operaen.no/en/Productions/orpheus-in-the-underworld-opera/",
+        "genres": [
+          "Opera"
+        ]
+      },
+      {
+        "date": "2026-12-01",
+        "time": "18:00",
+        "title": "Nøtteknekkeren (utsolgt)",
+        "url": "https://www.operaen.no/en/Productions/the-nutcracker-ballet/",
+        "genres": [
+          "Ballett",
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "time": "19:00",
+        "title": "Orfeus i underverdenen",
+        "url": "https://www.operaen.no/en/Productions/orpheus-in-the-underworld-opera/",
+        "genres": [
+          "Opera"
+        ]
+      },
+      {
+        "date": "2026-12-04",
+        "time": "18:30",
+        "title": "På tå hev",
+        "url": "https://www.operaen.no/en/Productions/pa-ta-hev-ballet/",
+        "genres": [
+          "Ballett"
+        ],
+        "place": "Annen scene"
+      },
+      {
+        "date": "2026-12-05",
+        "time": "14:00",
+        "title": "På tå hev",
+        "url": "https://www.operaen.no/en/Productions/pa-ta-hev-ballet/",
+        "genres": [
+          "Ballett"
+        ],
+        "place": "Annen scene"
+      },
+      {
+        "date": "2026-12-07",
+        "time": "20:00",
+        "title": "Unge operasangere feirer jul",
+        "url": "https://www.operaen.no/en/Productions/Young-Opera-Singers-Celebrate-Christmas-concert/",
+        "genres": [
+          "Opera",
+          "Jul"
+        ],
+        "place": "Trefoldighetskirken"
+      },
+      {
+        "date": "2026-12-09",
+        "time": "19:00",
+        "title": "Orfeus i underverdenen",
+        "url": "https://www.operaen.no/en/Productions/orpheus-in-the-underworld-opera/",
+        "genres": [
+          "Opera"
+        ]
+      }
+    ],
+    "eventsMore": {
+      "text": "Hele programmet",
+      "url": "https://www.operaen.no/en/program/"
+    },
+    "eventsNote": "Fra Operaens egen programside. Utsolgte forestillinger av Nøtteknekkeren er bare tatt med én gang. Lenkene går til forestillingen, ikke den enkelte datoen.",
+    "eventsUpdated": "2026-11-28"
   }
 ]
