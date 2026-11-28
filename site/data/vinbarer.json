@@ -210,5 +210,44 @@
     "booking": "https://book.easytable.com/book/?id=14426&lang=auto",
     "extra": "Aldersgrense 20 år. Mat- og drikkemeny ligger som PDF på nettsiden.",
     "note": "Nettsiden oppgir ikke telefon eller e-post."
+  },
+  {
+    "id": "chat-dor",
+    "name": "Chat D'Or",
+    "kind": "Vin- og champagnebar",
+    "cat": "Vinbar",
+    "area": "Frogner",
+    "awning": [
+      "#b8902f",
+      "#fff6e0",
+      "#b8902f"
+    ],
+    "wall": "#f6ecef",
+    "motif": "wine",
+    "desc": "Frodig, vakker og eksentrisk vin- og champagnebar med interiør inspirert av 1700-tallets Frankrike, en gustaviansk hyllest til Louis XVI og Madame de Pompadour. Kjøkkenet er klassisk fransk bistro. Gjestene oppfordres til å legge fra seg telefonen.",
+    "labels": [
+      "Champagne",
+      "Fransk",
+      "Servering",
+      "Bordbestilling",
+      "Gaver",
+      "Private selskaper",
+      "Åpent søndag"
+    ],
+    "tags": [
+      "Champagne",
+      "Vin",
+      "Fransk bistro",
+      "Sesongmeny",
+      "Alkoholfritt"
+    ],
+    "address": "Thomas Heftyes gate 47B, 0267 Oslo",
+    "hours": "Man–lør 12–23, søn 12–17",
+    "phone": "936 99 032",
+    "email": "meow@chatdor.com",
+    "web": "https://www.chatdor.com/",
+    "webLabel": "chatdor.com",
+    "booking": "https://chatdor.superbexperience.com",
+    "extra": "Gavekort selges på nettsiden. Private arrangementer utenom vanlige åpningsdager etter avtale."
   }
 ]
