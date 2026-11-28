@@ -65,5 +65,41 @@
     "booking": "https://booking.gastroplanner.no/KongenMarina/t",
     "extra": "Julebord og selskaper: booking@kongenmarina.no. Båtikken (båtutstyr) har åpent man–fre 10–15 og lør 11–14.",
     "note": "Nettsiden oppgir ikke telefonnummer."
+  },
+  {
+    "id": "brasserie-blanche",
+    "name": "Brasserie Blanche",
+    "sign": "Blanche",
+    "kind": "Fransk brasserie",
+    "cat": "Restaurant",
+    "area": "Josefines gate",
+    "awning": [
+      "#1f2f5a",
+      "#ffffff",
+      "#c8102e"
+    ],
+    "wall": "#f4efe6",
+    "motif": "dining",
+    "desc": "Fransk brasserie siden 2005, i en gammel stall fra 1800-tallet. Franske følelser, gode råvarer og klassiske oppskrifter i hjemmekoselig atmosfære, med mat inspirert av det gamle franske kjøkkenet, som løksuppe, sjøtunge meunière og tarte tatin. 125 plasser fordelt på to etasjer.",
+    "labels": [
+      "Bordbestilling",
+      "Private selskaper",
+      "Åpent søndag"
+    ],
+    "tags": [
+      "Fransk",
+      "Løksuppe",
+      "Sjøtunge meunière",
+      "Tarte tatin",
+      "Vinkart"
+    ],
+    "address": "Josefines gate 23, 0351 Oslo",
+    "hours": "Tir–lør 17–22, søn 16–21. Stengt mandag.",
+    "phone": "23 20 13 10",
+    "email": "bestilling@blanche.no",
+    "web": "https://blanche.no/",
+    "webLabel": "blanche.no",
+    "booking": "https://booking.resdiary.com/widget/Standard/BrasserieBlanche/48185",
+    "extra": "Chambre séparée for 20–70 gjester."
   }
 ]
