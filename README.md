@@ -1,6 +1,59 @@
-# Lokale butikker i Oslo
+# Lokalt i Oslo
 
-Statisk side med gode lokale butikker i Oslo. Hele siden ligger i `site/index.html`; butikkene ligger i `shops`-lista i skriptet nederst.
+Statisk side med gode lokale steder i Oslo, sortert i kategorier (butikker, vinbarer, …).
+Ingen byggesteg – alt innhold ligger i JSON-filer.
+
+```
+site/
+  index.html              forside med alle kategorier
+  butikker/index.html     kategoriside (lik mal for alle kategorier)
+  vinbarer/index.html
+  assets/style.css        felles utseende
+  assets/app.js           felles logikk: meny, gaterad, kort, søk, filter
+  data/kategorier.json    liste over kategorier (styrer meny og forside)
+  data/butikker.json      stedene i hver kategori
+  data/vinbarer.json
+```
+
+## Legge til et sted
+Legg til et objekt i `site/data/<kategori>.json`:
+
+```json
+{
+  "id": "unik-id",                 // brukes som anker: /vinbarer/#unik-id
+  "name": "Navn",
+  "sign": "Kort navn",             // valgfritt, tekst på skiltet hvis navnet er langt
+  "kind": "Vinbar",
+  "cat": "Naturvin",               // valgfritt, gir filterknapper når det finnes 2+ verdier
+  "area": "Grünerløkka",
+  "awning": ["#7a1f3d", "#ffffff", "#7a1f3d"],
+  "wall": "#f3e4e8",
+  "motif": "wine",                 // deli | roses | cheese | fish | wine | blank
+  "desc": "Beskrivelse.",
+  "tags": ["Stikkord"],
+  "address": "Gate 1, 0000 Oslo",
+  "hours": "Tir–lør 16–01",
+  "phone": "00 00 00 00",
+  "email": "post@eksempel.no",
+  "web": "https://eksempel.no/",
+  "webLabel": "eksempel.no",
+  "booking": "https://…",          // valgfritt, gir «Bestill bord»-knapp
+  "extra": "Praktisk info.",       // valgfritt
+  "note": "Forbehold om kilder."   // valgfritt
+}
+```
+Felt som mangler blir bare utelatt på kortet.
+
+## Legge til en kategori
+1. Legg den til i `site/data/kategorier.json` (slug, title, nav, lead, item, accent, accentDeep).
+2. Lag `site/data/<slug>.json` med `[]`.
+3. Kopier `site/vinbarer/` til `site/<slug>/` og endre `data-category` og `<title>` i `index.html`.
+
+## Teste lokalt
+Sidene henter JSON med `fetch`, så de må serveres over HTTP:
+```bash
+cd site && python3 -m http.server 8000
+```
 
 ## Publisering (Cloudflare Pages)
 - Byggekommando: *(tom)*

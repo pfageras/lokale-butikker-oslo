@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "butikker",
+    "title": "Lokale butikker",
+    "nav": "Butikker",
+    "lead": "Små, eierdrevne butikker som er verdt en omvei. Trykk på en fasade for å gå rett til butikken.",
+    "item": "butikk",
+    "accent": "#1d4f91",
+    "accentDeep": "#163d70"
+  },
+  {
+    "slug": "vinbarer",
+    "title": "Vinbarer",
+    "nav": "Vinbarer",
+    "lead": "Gode steder for et glass vin i Oslo. Trykk på en fasade for å gå rett til vinbaren.",
+    "item": "vinbar",
+    "accent": "#7a1f3d",
+    "accentDeep": "#4a1226"
+  }
+]

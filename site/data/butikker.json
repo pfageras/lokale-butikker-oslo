@@ -1,0 +1,190 @@
+[
+  {
+    "id": "italia-mat",
+    "name": "Italia Mat",
+    "kind": "Italiensk delikatesse",
+    "cat": "Mat",
+    "area": "Grünerløkka",
+    "awning": [
+      "#2e8b57",
+      "#ffffff",
+      "#d6453d"
+    ],
+    "wall": "#f3e3c3",
+    "motif": "deli",
+    "desc": "Italiensk delikatessebutikk like bak Paulus kirke. Eieren har over 30 års erfaring fra Italia og importerer direkte fra små, familieeide produsenter i ulike regioner – varer du ikke finner hos de store kjedene. Det startet i 2020 med olivenolje og parmesan kjørt fra Italia i en Alfa Romeo-stasjonsvogn; første butikk kom på Ryen i 2023, nå holder den til i Markveien.",
+    "tags": [
+      "Spekemat",
+      "Mortadella og pancetta",
+      "Pecorino og Parmigiano",
+      "Mozzarella og burrata",
+      "Pasta",
+      "Olivenolje og balsamico",
+      "Italiensk kaffe"
+    ],
+    "address": "Markveien 6A, 0554 Oslo",
+    "hours": "Alle dager 11–20",
+    "phone": "411 66 994",
+    "email": "post@italiamat.no",
+    "web": "https://italiamat.no/",
+    "webLabel": "italiamat.no",
+    "extra": "Nettbutikk med henting i butikken eller sending med Posten."
+  },
+  {
+    "id": "bonita-blomster",
+    "name": "Bonita Blomster",
+    "kind": "Blomsterbutikk",
+    "cat": "Blomster",
+    "area": "Frogner",
+    "awning": [
+      "#c2185b",
+      "#ffffff",
+      "#c2185b"
+    ],
+    "wall": "#fde7ee",
+    "motif": "roses",
+    "desc": "Familieeid blomsterbutikk på Frogner med over 20 års erfaring. Spesialister på colombianske premium-roser, kjent for størrelsen og lang holdbarhet. Lager håndbundne buketter, gaver og blomster til bryllup og andre anledninger.",
+    "tags": [
+      "Colombianske roser",
+      "Håndbundne buketter",
+      "Bryllup",
+      "Gaver",
+      "Levering samme dag"
+    ],
+    "address": "Odins gate 17, 0266 Oslo",
+    "hours": "Ikke oppgitt på nettsiden",
+    "phone": "934 76 998",
+    "email": "orders@bonitablomster.no",
+    "web": "https://bonitablomster.no/",
+    "webLabel": "bonitablomster.no",
+    "extra": "Samme-dags levering i Oslo ved bestilling innen kl. 14 på hverdager og kl. 13 på lørdager.",
+    "note": "Spotted by Locals (feb. 2025) nevner også en kafé med colombiansk kaffe i Briskebyveien. Den står ikke på butikkens nettside."
+  },
+  {
+    "id": "fjelberg",
+    "name": "Fjelberg Fisk & Vilt",
+    "sign": "Fjelberg",
+    "kind": "Fisk, vilt og delikatesser",
+    "cat": "Mat",
+    "area": "Frogner",
+    "awning": [
+      "#1d4f91",
+      "#ffffff",
+      "#1d4f91"
+    ],
+    "wall": "#e3edf7",
+    "motif": "fish",
+    "desc": "Fiskebutikk på Bygdøy allé, kjent for god mat siden 1917. Her får du fersk fisk, sjømat og vilt, i tillegg til kaviar og rogn, røkt og gravet laks, fjærkre og delikatesser. Butikken lager også ferdigretter hver dag, som fiskekaker, supper, sauser og dressinger.",
+    "tags": [
+      "Fersk fisk og skalldyr",
+      "Vilt",
+      "Kaviar og rogn",
+      "Røkt og gravet laks",
+      "Fiskekaker",
+      "Ferdigretter",
+      "Catering"
+    ],
+    "address": "Bygdøy allé 56, 0265 Oslo",
+    "hours": "Ikke oppgitt på nettsiden",
+    "phone": "22 44 60 41",
+    "email": "post@fjelberg.no",
+    "web": "https://www.fjelberg.no/",
+    "webLabel": "fjelberg.no",
+    "extra": "Catering til selskap: sashimifat, skalldyrfat og nykokt hummer. Nettbutikk og levering hjem eller på jobb (sjekk postnummer på nettsiden).",
+    "note": "Foodle oppgir åpningstider tirsdag–fredag 9–18 og lørdag 9–15, men de står ikke på butikkens egen nettside."
+  },
+  {
+    "id": "fromagerie",
+    "name": "Fromagerie",
+    "kind": "Ostebutikk og delikatesse",
+    "cat": "Mat",
+    "area": "Majorstuen",
+    "awning": [
+      "#e0a526",
+      "#ffffff",
+      "#e0a526"
+    ],
+    "wall": "#fbf1d6",
+    "motif": "cheese",
+    "desc": "Delikatessebutikk der kvalitet og håndverk står i sentrum. Ost er hovedfokuset, med et utvalg av kjøtt, spekemat og tilbehør ved siden av. Lager også gavekurver, ostefat og spekematfat til anledninger.",
+    "tags": [
+      "Ost",
+      "Spekemat og kjøtt",
+      "Brød",
+      "Ferdigmat og tapas",
+      "Sjømat",
+      "Sjokolade",
+      "Gavekurver",
+      "Ostefat"
+    ],
+    "address": "Valkyriegaten 9, 0366 Oslo",
+    "hours": "Man–fre 10–18, lør 10–17",
+    "phone": "22 60 19 95",
+    "email": "kontakt@fromagerie.no",
+    "web": "https://fromagerie.no/",
+    "webLabel": "fromagerie.no",
+    "extra": "Nettbutikk med henting i butikken eller hjemlevering fra 149 kr. Gratis frakt med Bring over 1 500 kr."
+  },
+  {
+    "id": "georg-a-nilsen",
+    "name": "Georg A. Nilsen",
+    "kind": "Sjømat, vilt og delikatesse",
+    "cat": "Mat",
+    "area": "Majorstuen",
+    "awning": [
+      "#0f6b6b",
+      "#ffffff",
+      "#0f6b6b"
+    ],
+    "wall": "#dcefee",
+    "motif": "fish",
+    "desc": "Fiskebutikk som har holdt på i over 120 år og kaller seg Norges eldste. Butikken drives av eierne selv, med Tom Nilsen i fjerde generasjon. Hver morgen rundt klokka seks velger en av dem fersk sjømat på Fiskehallen i Oslo.",
+    "tags": [
+      "Fersk sjømat",
+      "Vilt",
+      "Delikatesser",
+      "Levende hummer",
+      "Kokt hummer på bestilling",
+      "Catering"
+    ],
+    "address": "Bogstadveien 39, 0366 Oslo",
+    "hours": "Man–fre 9–17, lør 9–16",
+    "phone": "22 46 50 16",
+    "email": "post@georganilsen.no",
+    "web": "https://www.georganilsen.no/",
+    "webLabel": "georganilsen.no",
+    "extra": "Inngang fra Schultz gate. Parkering i parkeringshuset på andre siden av Bogstadveien. Bestilling på telefon."
+  },
+  {
+    "id": "iom",
+    "name": "Indre Oslo matforedling",
+    "sign": "IOm",
+    "kind": "Pølsemakeri og spekemat",
+    "cat": "Mat",
+    "area": "Stabekk og hentesteder i Oslo",
+    "awning": [
+      "#8c1c13",
+      "#ffffff",
+      "#8c1c13"
+    ],
+    "wall": "#f6e1dc",
+    "motif": "deli",
+    "desc": "Lager ferske rå pølser og langtidsmodnet spekemat, pluss et lite utvalg patéer og terriner. Grunnleggerne startet med hjemmeproduksjon som to hobbyprosjekter: en pølseklubb på e-postliste og et spekematprosjekt. Kjøttet kommer fra bønder, mest eldre purker, kyr og søyer.",
+    "tags": [
+      "Salsiccia og merguez",
+      "Bratwurst",
+      "Salami og chorizo",
+      "Paté og rillettes",
+      "Leverpostei",
+      "Julepakker"
+    ],
+    "address": "Gml. Ringeriksvei 14B, 1368 Stabekk",
+    "hours": "Fabrikkutsalg: tor 16–18, fre 14–17, lør 11–14",
+    "phone": "970 09 167",
+    "email": "post@iomat.no",
+    "web": "https://iomat.no/",
+    "webLabel": "iomat.no",
+    "extra": "Ingen vanlig butikk i Oslo. Du forhåndsbestiller i nettbutikken (oppdateres hver uke, betaling med Vipps) og henter for eksempel hos Ille brød på Sinsen, Kafeteria August i sentrum, Lillebetong i Bjørvika, Bakeriet ved Credo på Solli plass, Cappelens forslag eller Havens kolonial på Fagerborg. Se hentetider på nettsiden.",
+    "note": "Fabrikkutsalget ligger i Apotekergården på Stabekk i Bærum, like utenfor Oslo."
+  }
+]
