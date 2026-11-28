@@ -24,7 +24,8 @@ Legg til et objekt i `site/data/<kategori>.json`:
   "name": "Navn",
   "sign": "Kort navn",             // valgfritt, tekst på skiltet hvis navnet er langt
   "kind": "Vinbar",
-  "cat": "Naturvin",               // valgfritt, gir filterknapper når det finnes 2+ verdier
+  "cat": "Mat",                    // gruppe; må være en av kategoriens "groups" hvis den har det
+                                   // (butikker: Mat | Klær | Annet), ellers fritt og gir filterknapper
   "area": "Grünerløkka",
   "awning": ["#7a1f3d", "#ffffff", "#7a1f3d"],
   "wall": "#f3e4e8",
@@ -45,7 +46,8 @@ Legg til et objekt i `site/data/<kategori>.json`:
 Felt som mangler blir bare utelatt på kortet.
 
 ## Legge til en kategori
-1. Legg den til i `site/data/kategorier.json` (slug, title, nav, lead, item, accent, accentDeep).
+1. Legg den til i `site/data/kategorier.json` (slug, title, nav, lead, item, accent, accentDeep,
+   og eventuelt `groups` for faste grupper med egne overskrifter, f.eks. `["Mat","Klær","Annet"]`).
 2. Lag `site/data/<slug>.json` med `[]`.
 3. Kopier `site/vinbarer/` til `site/<slug>/` og endre `data-category` og `<title>` i `index.html`.
 

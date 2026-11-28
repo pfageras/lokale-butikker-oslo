@@ -60,6 +60,10 @@ dt{color:var(--mut)}dd{margin:0}
 .links a.alt{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
 .note{font-size:13px;color:var(--mut)}
 .empty{color:var(--mut);padding:24px 0}
+.groups{display:flex;flex-direction:column;gap:clamp(32px,5vw,56px)}
+.group-h{font-size:clamp(32px,4vw,44px);border-bottom:2px solid var(--accent);padding-bottom:8px;margin-bottom:20px;scroll-margin-top:20px}
+.group-h .n,.chip .n{font-family:Figtree,sans-serif;font-size:14px;color:var(--mut);font-weight:500;vertical-align:middle}
+.chip[aria-pressed=true] .n{color:#fff;opacity:.8}
 .empty-state{background:var(--card);border-radius:18px;padding:32px;max-width:62ch}
 .empty-state h2{margin-bottom:8px}
 

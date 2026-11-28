@@ -111,14 +111,18 @@ function categoryPage(cat, items) {
     return;
   }
 
-  const cats = ["Alle", ...new Set(items.map(s => s.cat).filter(Boolean))];
+  /* Faste grupper (f.eks. Mat, Klær, Annet) styres fra kategorier.json; ellers brukes verdiene i "cat". */
+  const groups = Array.isArray(cat.groups) && cat.groups.length ? cat.groups : null;
+  const cats = ["Alle", ...(groups || new Set(items.map(s => s.cat).filter(Boolean)))];
+  const inGroup = g => items.filter(s => s.cat === g);
   const areas = new Set(items.map(s => s.area).filter(Boolean));
   let filter = "Alle";
   const KEY = "lb-filter-" + cat.slug;
   try { const v = localStorage.getItem(KEY); if (v && cats.includes(v)) filter = v; } catch (e) {}
 
   const drawChips = () => {
-    chips.innerHTML = cats.length > 2 ? cats.map(c => `<button class="chip" type="button" aria-pressed="${c===filter}" data-c="${esc(c)}">${esc(c)}</button>`).join("") : "";
+    const n = c => c === "Alle" ? items.length : inGroup(c).length;
+    chips.innerHTML = (groups || cats.length > 2) ? cats.map(c => `<button class="chip" type="button" aria-pressed="${c===filter}" data-c="${esc(c)}">${esc(c)}${groups ? ` <span class="n">${n(c)}</span>` : ""}</button>`).join("") : "";
   };
   const card = s => `<article class="card" id="${esc(s.id)}">
     <svg class="pic" viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${facade(s, 480, 270)}</svg>
@@ -147,8 +151,22 @@ function categoryPage(cat, items) {
     const t = q.value.trim().toLowerCase();
     const list = items.filter(s => (filter === "Alle" || s.cat === filter) &&
       (!t || [s.name, s.kind, s.area, s.desc, s.address, ...(s.tags || [])].join(" ").toLowerCase().includes(t)));
-    grid.innerHTML = list.map(card).join("");
-    empty.hidden = list.length > 0;
+    if (groups) {
+      grid.className = "groups";
+      const show = filter === "Alle" ? groups : [filter];
+      grid.innerHTML = show.map(g => {
+        const part = list.filter(s => s.cat === g);
+        if (!part.length && t) return "";
+        return `<section class="group" id="gruppe-${esc(g.toLowerCase())}"><h2 class="group-h">${esc(g)} <span class="n">${part.length}</span></h2>
+          ${part.length ? `<div class="grid">${part.map(card).join("")}</div>` : `<p class="empty">Ingen ${esc(cat.item)}er her ennå.</p>`}</section>`;
+      }).join("");
+      const other = list.filter(s => !groups.includes(s.cat));
+      if (other.length && filter === "Alle") grid.innerHTML += `<section class="group"><h2 class="group-h">Uten gruppe</h2><div class="grid">${other.map(card).join("")}</div></section>`;
+    } else {
+      grid.className = "grid";
+      grid.innerHTML = list.map(card).join("");
+    }
+    empty.hidden = list.length > 0 || (groups && !t);
     count.textContent = `${list.length} av ${items.length} ${list.length === 1 ? cat.item : cat.item + "er"} · ${areas.size} ${areas.size === 1 ? "område" : "områder"}`;
   };
   const reset = () => { if (filter !== "Alle" || q.value) { filter = "Alle"; q.value = ""; drawChips(); drawCards(); } };

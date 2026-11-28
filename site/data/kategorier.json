@@ -6,7 +6,12 @@
     "lead": "Små, eierdrevne butikker som er verdt en omvei. Trykk på en fasade for å gå rett til butikken.",
     "item": "butikk",
     "accent": "#1d4f91",
-    "accentDeep": "#163d70"
+    "accentDeep": "#163d70",
+    "groups": [
+      "Mat",
+      "Klær",
+      "Annet"
+    ]
   },
   {
     "slug": "vinbarer",
