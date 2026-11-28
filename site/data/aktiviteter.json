@@ -98,12 +98,18 @@
       {
         "date": "2026-12-19",
         "title": "Oslo Ess (ekstrakonsert)",
-        "url": "https://www.rockefeller.no/events/oslo-ess/0ACfbPd6l8"
+        "url": "https://www.rockefeller.no/events/oslo-ess/0ACfbPd6l8",
+        "genres": [
+          "Rock"
+        ]
       },
       {
         "date": "2026-12-20",
         "title": "Oslo Ess (utsolgt)",
-        "url": "https://www.rockefeller.no/events/oslo-ess/u5QTEsBiAn"
+        "url": "https://www.rockefeller.no/events/oslo-ess/u5QTEsBiAn",
+        "genres": [
+          "Rock"
+        ]
       },
       {
         "date": "2026-12-27",
@@ -151,11 +157,16 @@
     "events": [
       {
         "date": "2026-12-02",
-        "title": "Susanne Sundfør"
+        "title": "Susanne Sundfør",
+        "genres": [
+          "Country"
+        ],
+        "url": "https://www.rockefeller.no/events/susanne-sundfor/ACokjpFVFZ"
       },
       {
         "date": "2026-12-03",
-        "title": "Hellbillies"
+        "title": "Hellbillies",
+        "url": "https://www.rockefeller.no/events/hellbillies/OlkRbZT550"
       },
       {
         "date": "2026-12-05",
@@ -167,6 +178,11 @@
       },
       {
         "date": "2026-12-11",
+        "title": "Di Derre",
+        "url": "https://www.rockefeller.no/events/di-derre/wIl8aKdBOC"
+      },
+      {
+        "date": "2026-12-12",
         "title": "Di Derre"
       }
     ],
@@ -174,7 +190,7 @@
       "text": "Hele programmet",
       "url": "https://www.songkick.com/venues/33495-sentrum-scene"
     },
-    "eventsNote": "De neste fem av 68 kommende konserter ifølge Songkick.",
+    "eventsNote": "Fra Songkick, Jambase og Rockefellers arrangementssider. Listen er ikke nødvendigvis komplett.",
     "eventsUpdated": "2026-11-28"
   },
   {
@@ -210,21 +226,30 @@
         "time": "15:00",
         "title": "Lørdagsopera: Fra Strauss til Puccini",
         "place": "Gamle Raadhus Scene",
-        "url": "https://operatilfolket.no/konserter/lordagsopera-fra-strauss-til-puccini/"
+        "url": "https://operatilfolket.no/konserter/lordagsopera-fra-strauss-til-puccini/",
+        "genres": [
+          "Opera"
+        ]
       },
       {
         "date": "2026-11-29",
         "time": "13:00",
         "title": "Opera for barna: Operamysteriet",
         "place": "Sofienberg kirke",
-        "url": "https://operatilfolket.no/konserter/opera-for-barna-operamysteriet-2/"
+        "url": "https://operatilfolket.no/konserter/opera-for-barna-operamysteriet-2/",
+        "genres": [
+          "Opera"
+        ]
       },
       {
         "date": "2026-11-29",
         "time": "18:00",
         "title": "Julekonsert med Arkadiakoret",
         "place": "Gamle Raadhus Scene",
-        "url": "https://operatilfolket.no/konserter/julekonsert-med-arkadiakoret/"
+        "url": "https://operatilfolket.no/konserter/julekonsert-med-arkadiakoret/",
+        "genres": [
+          "Jul"
+        ]
       },
       {
         "date": "2026-11-30",
@@ -238,7 +263,10 @@
         "time": "17:00",
         "title": "Vinkurs & Opera",
         "place": "Gamle Raadhus Scene",
-        "url": "https://operatilfolket.no/konserter/vinkurs-opera/"
+        "url": "https://operatilfolket.no/konserter/vinkurs-opera/",
+        "genres": [
+          "Opera"
+        ]
       },
       {
         "date": "2026-12-03",
@@ -252,34 +280,51 @@
         "time": "18:00",
         "title": "Julekonsert med Haugerud Kammerorkester",
         "place": "Gamle Raadhus Scene",
-        "url": "https://operatilfolket.no/konserter/julekonsert-med-haugerud-kammerorkester/"
+        "url": "https://operatilfolket.no/konserter/julekonsert-med-haugerud-kammerorkester/",
+        "genres": [
+          "Klassisk",
+          "Jul"
+        ]
       },
       {
         "date": "2026-12-05",
         "title": "Jul på Veitvet senter og Opera for barna",
         "place": "Veitvet senter",
-        "url": "https://operatilfolket.no/konserter/jul-pa-veitvet-senter-og-opera-for-barna/"
+        "url": "https://operatilfolket.no/konserter/jul-pa-veitvet-senter-og-opera-for-barna/",
+        "genres": [
+          "Opera",
+          "Jul"
+        ]
       },
       {
         "date": "2026-12-07",
         "time": "18:30",
         "title": "Julekonsert med Absolutt Cello",
         "place": "Gamle Raadhus Scene",
-        "url": "https://operatilfolket.no/konserter/julekonsert-med-absolutt-cello-2/"
+        "url": "https://operatilfolket.no/konserter/julekonsert-med-absolutt-cello-2/",
+        "genres": [
+          "Jul"
+        ]
       },
       {
         "date": "2026-12-11",
         "time": "12:00",
         "title": "Lunsj med kultur: Førjulskonsert",
         "place": "Gamle Raadhus Scene",
-        "url": "https://operatilfolket.no/konserter/lunsj-med-kultur-forjulskonsert/"
+        "url": "https://operatilfolket.no/konserter/lunsj-med-kultur-forjulskonsert/",
+        "genres": [
+          "Jul"
+        ]
       },
       {
         "date": "2026-12-19",
         "time": "19:00",
         "title": "Operapub på Grønland Boulebar",
         "place": "Grønland Boule Bar",
-        "url": "https://operatilfolket.no/konserter/operapub-pa-gronland-boulebar-99/"
+        "url": "https://operatilfolket.no/konserter/operapub-pa-gronland-boulebar-99/",
+        "genres": [
+          "Opera"
+        ]
       }
     ],
     "eventsMore": {
@@ -370,7 +415,10 @@
         "date": "2026-12-08",
         "time": "18:00",
         "title": "AKKS x Yngling: Julekonsert",
-        "url": "https://www.parkteatret.no/arrangement/akks-x-yngling-julekonsert"
+        "url": "https://www.parkteatret.no/arrangement/akks-x-yngling-julekonsert",
+        "genres": [
+          "Jul"
+        ]
       },
       {
         "date": "2027-02-28",
@@ -420,31 +468,48 @@
         "date": "2026-11-28",
         "time": "16:00",
         "title": "Hanna Paulsberg & Oscar Grönberg spiller standardlåter",
-        "url": "https://herrnilsen.ticketco.events/no/en/e/hanna_paulsberg__oscar_grnberg_spiller_standardlaater"
+        "url": "https://herrnilsen.ticketco.events/no/en/e/hanna_paulsberg__oscar_grnberg_spiller_standardlaater",
+        "genres": [
+          "Jazz"
+        ]
       },
       {
         "date": "2026-11-28",
         "time": "21:00",
         "title": "Gentle Groove – A tribute to Led Zeppelin",
-        "url": "https://herrnilsen.ticketco.events/no/en/e/gentle_groove__a_tribute_to_led_zeppelin_26"
+        "url": "https://herrnilsen.ticketco.events/no/en/e/gentle_groove__a_tribute_to_led_zeppelin_26",
+        "genres": [
+          "Rock"
+        ]
       },
       {
         "date": "2026-11-29",
         "time": "19:00",
         "title": "Julegospel med Reflex Gospel Choir",
-        "url": "https://herrnilsen.ticketco.events/no/en/e/julegospel_med_reflex_gospel_choir"
+        "url": "https://herrnilsen.ticketco.events/no/en/e/julegospel_med_reflex_gospel_choir",
+        "genres": [
+          "Gospel",
+          "Jul"
+        ]
       },
       {
         "date": "2026-11-30",
         "time": "20:00",
         "title": "Julekonsert: Bajazz Bigband med Christine Meyer",
-        "url": "https://herrnilsen.ticketco.events/no/en/e/julekonsert_bajazz_bigband_med_christine_meye"
+        "url": "https://herrnilsen.ticketco.events/no/en/e/julekonsert_bajazz_bigband_med_christine_meye",
+        "genres": [
+          "Jazz",
+          "Jul"
+        ]
       },
       {
         "date": "2026-12-01",
         "time": "20:00",
         "title": "Jul for Swingende",
-        "url": "https://herrnilsen.ticketco.events/no/en/e/jul_for_swingende_26"
+        "url": "https://herrnilsen.ticketco.events/no/en/e/jul_for_swingende_26",
+        "genres": [
+          "Jul"
+        ]
       },
       {
         "date": "2026-12-02",
@@ -474,25 +539,39 @@
         "date": "2026-12-06",
         "time": "19:00",
         "title": "Klassisk på klubb! – Mikkel Berg-Eriksen",
-        "url": "https://herrnilsen.ticketco.events/no/en/e/klassisk_paa_klubb__mikkel_bergeriksen"
+        "url": "https://herrnilsen.ticketco.events/no/en/e/klassisk_paa_klubb__mikkel_bergeriksen",
+        "genres": [
+          "Klassisk"
+        ]
       },
       {
         "date": "2026-12-07",
         "time": "20:00",
         "title": "Kathrine Aspaas & Skedsmo Storband – Feiltastisk jul",
-        "url": "https://herrnilsen.ticketco.events/no/en/e/kathrine_aspaas__skedsmo_storband__feiltastisk_jul__tre_peanoetter_til_askepott"
+        "url": "https://herrnilsen.ticketco.events/no/en/e/kathrine_aspaas__skedsmo_storband__feiltastisk_jul__tre_peanoetter_til_askepott",
+        "genres": [
+          "Jazz",
+          "Jul"
+        ]
       },
       {
         "date": "2026-12-08",
         "time": "20:00",
         "title": "Bluegrassaften: Strengeplukk på julebukk + julejam",
-        "url": "https://herrnilsen.ticketco.events/no/en/e/bluegrassaften_strengeplukk_paa_julebukk__julejam_26"
+        "url": "https://herrnilsen.ticketco.events/no/en/e/bluegrassaften_strengeplukk_paa_julebukk__julejam_26",
+        "genres": [
+          "Country",
+          "Jul"
+        ]
       },
       {
         "date": "2026-12-10",
         "time": "21:00",
         "title": "Jingle Bills – julekonsert med The Bills og gjester",
-        "url": "https://herrnilsen.ticketco.events/no/en/e/jingle_bills_julekonsert_med_bill_booth_og_bill_troiani_the_bills_og_gjester"
+        "url": "https://herrnilsen.ticketco.events/no/en/e/jingle_bills_julekonsert_med_bill_booth_og_bill_troiani_the_bills_og_gjester",
+        "genres": [
+          "Jul"
+        ]
       },
       {
         "date": "2026-12-11",

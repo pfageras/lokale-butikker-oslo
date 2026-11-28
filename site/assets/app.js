@@ -129,7 +129,8 @@ function facade(s, W, H) {
 function drawNav(cats) {
   const nav = document.getElementById("nav");
   if (!nav) return;
-  nav.innerHTML = cats.map(c => `<a href="${ROOT}/${encodeURIComponent(c.slug)}/"${c.slug===CAT?' aria-current="page"':''}>${esc(c.nav)}</a>`).join("");
+  nav.innerHTML = cats.map(c => `<a href="${ROOT}/${encodeURIComponent(c.slug)}/"${c.slug===CAT?' aria-current="page"':''}>${esc(c.nav)}</a>`).join("")
+    + `<a href="${ROOT}/konserter/"${PAGE==="konserter"?' aria-current="page"':''}>Konserter</a>`;
 }
 
 /* ---------- Kategoriside ---------- */
@@ -302,6 +303,70 @@ function categoryPage(cat, items) {
   if (location.hash) setTimeout(() => { const id = location.hash.slice(1); if (!document.getElementById(id)) reset(); go(id); }, 50);
 }
 
+/* ---------- Samleside for konserter ---------- */
+function concertsPage(cat, items) {
+  document.documentElement.style.setProperty("--accent", safeColor(cat.accent));
+  document.documentElement.style.setProperty("--accentDeep", safeColor(cat.accentDeep || cat.accent));
+  const MONTHS = ["januar", "februar", "mars", "april", "mai", "juni", "juli", "august", "september", "oktober", "november", "desember"];
+  const DAYS = ["søndag", "mandag", "tirsdag", "onsdag", "torsdag", "fredag", "lørdag"];
+  const t = new Date(), today = new Date(t.getTime() - t.getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+  const venues = items.filter(v => v.cat === "Konserter" && Array.isArray(v.events));
+  const all = venues.flatMap(v => v.events.filter(e => /^\d{4}-\d{2}-\d{2}$/.test(e.date) && e.date >= today)
+      .map(e => ({...e, genres: Array.isArray(e.genres) && e.genres.length ? e.genres : ["Ikke oppgitt"], venue: v})))
+    .sort((a, b) => (a.date + (a.time || "99")).localeCompare(b.date + (b.time || "99")));
+  const NONE = "Ikke oppgitt";
+  const genreList = [...new Set(all.flatMap(e => e.genres))].sort((a, b) => (a === NONE) - (b === NONE) || a.localeCompare(b, "no"));
+  const q = document.getElementById("q"), gBox = document.getElementById("genres"), vBox = document.getElementById("venues"),
+        cal = document.getElementById("cal"), empty = document.getElementById("empty"), count = document.getElementById("count"),
+        active = document.getElementById("active");
+  const KEY = "lb-konserter";
+  const st = {genres: [], venues: [], q: ""};
+  try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
+  st.genres = (st.genres || []).filter(g => genreList.includes(g)); st.venues = (st.venues || []).filter(id => venues.some(v => v.id === id));
+  q.value = st.q || "";
+  const save = () => { st.q = q.value; try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+  const match = (e, skip) => {
+    const s = q.value.trim().toLowerCase();
+    if (s && !(e.title + " " + e.venue.name + " " + (e.place || "") + " " + e.genres.join(" ")).toLowerCase().includes(s)) return false;
+    if (skip !== "g" && st.genres.length && !e.genres.some(g => st.genres.includes(g))) return false;
+    if (skip !== "v" && st.venues.length && !st.venues.includes(e.venue.id)) return false;
+    return true;
+  };
+  const chip = (attr, val, label, on, n) => `<button class="tag" type="button" ${attr}="${esc(val)}" aria-pressed="${on}"${!on && !n ? " disabled" : ""}>${esc(label)} <span class="n">${on ? "✕" : n}</span></button>`;
+  const draw = () => {
+    gBox.innerHTML = `<span class="tb-label">Sjanger</span>` + genreList.map(g => chip("data-g", g, g, st.genres.includes(g), all.filter(e => match(e, "g") && e.genres.includes(g)).length)).join("");
+    vBox.innerHTML = `<span class="tb-label">Scene</span>` + venues.map(v => chip("data-v", v.id, v.name, st.venues.includes(v.id), all.filter(e => match(e, "v") && e.venue.id === v.id).length)).join("");
+    const list = all.filter(e => match(e));
+    const days = [...new Set(list.map(e => e.date))];
+    cal.innerHTML = days.map(day => {
+      const [y, m, dd] = day.split("-").map(Number), wd = DAYS[new Date(y, m - 1, dd).getDay()];
+      const label = day === today ? "I dag" : `${wd[0].toUpperCase() + wd.slice(1)} ${dd}. ${MONTHS[m - 1]}${y !== new Date().getFullYear() ? " " + y : ""}`;
+      return `<section class="day"><h2 class="day-h">${esc(label)}</h2><ul>${list.filter(e => e.date === day).map(e => `<li class="gig">
+        <span class="gig-time">${e.time ? esc(e.time) : "–"}</span>
+        <span class="gig-main">${e.url ? `<a class="gig-title" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : `<span class="gig-title">${esc(e.title)}</span>`}
+          <span class="gig-venue"><a href="../aktiviteter/#${esc(e.venue.id)}">${esc(e.venue.name)}</a>${e.place && e.place !== e.venue.name ? " · " + esc(e.place) : ""}</span></span>
+        <span class="gig-genres">${e.genres.map(g => `<button type="button" class="tag sm${g === NONE ? " none" : ""}" data-g="${esc(g)}" aria-pressed="${st.genres.includes(g)}">${esc(g)}</button>`).join("")}</span>
+      </li>`).join("")}</ul></section>`;
+    }).join("");
+    empty.hidden = list.length > 0;
+    count.textContent = `${list.length} av ${all.length} konserter · ${venues.length} scener`;
+    const any = st.genres.length || st.venues.length || q.value.trim();
+    active.hidden = !any;
+    active.innerHTML = any ? `Viser ${st.genres.length ? st.genres.map(g => `<b>${esc(g)}</b>`).join(" eller ") : "alle sjangre"}${st.venues.length ? " på " + st.venues.map(id => `<b>${esc(venues.find(v => v.id === id).name)}</b>`).join(" eller ") : ""}${q.value.trim() ? ` som matcher «${esc(q.value.trim())}»` : ""}. <button type="button" class="linkbtn" id="clear">Nullstill</button>` : "";
+    save();
+  };
+  const toggle = (arr, v) => arr.includes(v) ? arr.filter(x => x !== v) : [...arr, v];
+  document.addEventListener("click", e => {
+    const g = e.target.closest("[data-g]"), v = e.target.closest("[data-v]");
+    if (g) { st.genres = toggle(st.genres, g.dataset.g); draw(); }
+    else if (v) { st.venues = toggle(st.venues, v.dataset.v); draw(); }
+    else if (e.target.id === "clear") { st.genres = []; st.venues = []; q.value = ""; draw(); }
+  });
+  q.addEventListener("input", draw);
+  document.getElementById("sources").innerHTML = "Kilder per scene: " + venues.map(v => v.eventsMore ? `<a href="${esc(v.eventsMore.url)}" target="_blank" rel="noopener">${esc(v.name)}</a>${v.eventsUpdated ? ` (hentet ${esc(v.eventsUpdated.split("-").reverse().join("."))})` : ""}` : esc(v.name)).join(", ") + ".";
+  draw();
+}
+
 /* ---------- Forside ---------- */
 async function hubPage(cats) {
   const box = document.getElementById("cats");
@@ -322,6 +387,7 @@ async function hubPage(cats) {
 getJSON("kategorier.json").then(cats => {
   drawNav(cats);
   if (PAGE === "hub") return hubPage(cats);
+  if (PAGE === "konserter") { const a = cats.find(c => c.slug === "aktiviteter"); return getJSON("aktiviteter.json").then(items => concertsPage(a, items)); }
   const cat = cats.find(c => c.slug === CAT);
   if (!cat) throw new Error("Ukjent kategori: " + CAT);
   return getJSON(cat.slug + ".json").then(items => categoryPage(cat, items));

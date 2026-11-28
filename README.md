@@ -10,6 +10,7 @@ site/
   vinbarer/index.html       (kategorien heter «Vin»)
   restauranter/index.html
   aktiviteter/index.html
+  konserter/index.html      samleside: alle konserter fra steder med "cat": "Konserter", filtrerbar på sjanger og scene
   assets/style.css        felles utseende
   assets/app.js           felles logikk: meny, gaterad, kort, søk, filter
   data/kategorier.json    liste over kategorier (styrer meny og forside)
@@ -48,7 +49,8 @@ Legg til et objekt i `site/data/<kategori>.json`:
   "extra": "Praktisk info.",       // valgfritt
   "note": "Forbehold om kilder.",  // valgfritt
   "events": [                      // valgfritt: kommende arrangementer, de 6 neste vises
-    {"date": "2026-12-05", "time": "20:00", "title": "Artist", "place": "Scene", "url": "https://…"}
+    {"date": "2026-12-05", "time": "20:00", "title": "Artist", "place": "Scene", "url": "https://…",
+     "genres": ["Jazz"]}           // valgfritt: bare når kilden eller tittelen sier det tydelig
   ],
   "eventsMore": {"text": "Hele programmet", "url": "https://…"},
   "eventsNote": "Kilde for listen.",

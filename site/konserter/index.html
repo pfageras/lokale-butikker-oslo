@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Konserter i Oslo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Figtree:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-page="konserter" data-root="..">
+<div class="top"><div class="wrap"><a class="brand" href="../">Lokalt i Oslo</a><nav id="nav" aria-label="Kategorier"></nav></div></div>
+<header class="band hero" style="padding-bottom:clamp(28px,4vw,64px)"><div class="wrap">
+  <h1>Konserter i Oslo</h1>
+  <p class="lead">Alle kommende konserter fra scenene på siden, samlet i én kalender. Filtrer på sjanger eller scene.</p>
+</div></header>
+<div class="pave" aria-hidden="true"></div>
+<main class="band"><div class="wrap">
+  <div class="tools" role="toolbar" aria-label="Filtrer">
+    <input type="search" id="q" placeholder="Søk etter artist eller scene" aria-label="Søk">
+    <span class="count" id="count" aria-live="polite"></span>
+  </div>
+  <div class="tagbar" id="genres" role="group" aria-label="Sjanger"></div>
+  <div class="tagbar" id="venues" role="group" aria-label="Scene"></div>
+  <div class="active" id="active" hidden></div>
+  <div id="cal" class="cal"></div>
+  <p class="empty" id="empty" hidden>Ingen konserter passer filteret.</p>
+  <p class="note" id="sources"></p>
+</div></main>
+<footer class="band"><div class="wrap"><p>Programmene hentes fra scenenes egne sider og billettsider, og oppdateres hver mandag. Sjanger er bare satt der kilden eller tittelen sier det tydelig. Sjekk alltid scenens egen side før du kjøper billett.</p></div></footer>
+<script src="../assets/app.js"></script>
+</body>
+</html>

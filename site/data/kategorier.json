@@ -48,6 +48,10 @@
       "Fotball": {
         "text": "Finn flere barer og puber som viser kampen på Ballkart",
         "url": "https://ballkart.no/"
+      },
+      "Konserter": {
+        "text": "Se alle konserter samlet, med sjanger",
+        "url": "../konserter/"
       }
     }
   }
