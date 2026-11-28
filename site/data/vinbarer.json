@@ -102,5 +102,37 @@
     "booking": "https://www.gabelsvinbar.no/reserverbord",
     "extra": "Lokalet kan leies («Rent-a-bar» på nettsiden).",
     "note": "Nettsiden oppgir ikke telefonnummer eller åpningstider for søndag–tirsdag."
+  },
+  {
+    "id": "victors",
+    "name": "Victor's Vinbar",
+    "sign": "Victor's",
+    "kind": "Vinbar",
+    "cat": "Vinbar",
+    "area": "Frogner",
+    "awning": [
+      "#1f4e5f",
+      "#ffffff",
+      "#c8a04a"
+    ],
+    "wall": "#e7eef0",
+    "motif": "wine",
+    "desc": "Familiedrevet og folkelig nabolagsbar på Frogner, med hjemmekoselig interiør, rolig musikk og gjester i alle aldre. Paal og Siv fikk ideen i 2018 og oppkalte baren etter sønnen sin. Slagordet er «We are all family at Victor's».",
+    "labels": [
+      "Drop-in",
+      "Uteservering",
+      "Familiedrevet"
+    ],
+    "tags": [
+      "Vin",
+      "Nabolagsbar"
+    ],
+    "address": "Skovveien 15, 0257 Oslo",
+    "phone": "909 57 977",
+    "email": "victors.vinbar@gmail.com",
+    "web": "https://victors.no/",
+    "webLabel": "victors.no",
+    "extra": "Tar ikke imot bordbestilling. Førstemann til mølla, med 7 bord ute, 8 inne og 2 loungebord.",
+    "note": "Nettsiden oppgir ikke åpningstider."
   }
 ]
