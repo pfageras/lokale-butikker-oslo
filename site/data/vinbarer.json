@@ -171,5 +171,44 @@
     "webLabel": "bobleroslo.com",
     "booking": "https://bobleroslo.com/index-v5.html",
     "extra": "Arrangerer vinsmaking og vinmakermiddager (se arrangementer på nettsiden)."
+  },
+  {
+    "id": "glasset",
+    "name": "Glasset Vinbar",
+    "sign": "Glasset",
+    "kind": "Vinbar",
+    "cat": "Vinbar",
+    "area": "Sentrum",
+    "awning": [
+      "#2f5d50",
+      "#ffffff",
+      "#2f5d50"
+    ],
+    "wall": "#e6efec",
+    "motif": "wine",
+    "desc": "Koselig og litt annerledes vinbar i sentrum som serverer vin på tapp, beskrevet som bærekraftig og uformelt. Utvalget skifter jevnlig. Stedet arrangerer vinsmaking, quizkvelder, produsentbesøk og andre arrangementer.",
+    "labels": [
+      "Vin på tapp",
+      "Servering",
+      "Bordbestilling",
+      "Vinsmaking",
+      "Temakvelder",
+      "Gaver",
+      "Åpent søndag"
+    ],
+    "tags": [
+      "Vin på tapp",
+      "Skiftende utvalg",
+      "Quiz",
+      "Produsentbesøk",
+      "Gavekort"
+    ],
+    "address": "Pilestredet 27, 0164 Oslo",
+    "hours": "Man–tir 17–23, ons 16–00, tor 15–00, fre–lør 15–01, søn 16–22",
+    "web": "https://www.glassetvinbar.no/",
+    "webLabel": "glassetvinbar.no",
+    "booking": "https://book.easytable.com/book/?id=14426&lang=auto",
+    "extra": "Aldersgrense 20 år. Mat- og drikkemeny ligger som PDF på nettsiden.",
+    "note": "Nettsiden oppgir ikke telefon eller e-post."
   }
 ]
