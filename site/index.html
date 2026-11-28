@@ -112,7 +112,21 @@ const shops=[
   address:"Bygdøy allé 56, 0265 Oslo",hours:"Ikke oppgitt på nettsiden",phone:"22 44 60 41",email:"post@fjelberg.no",
   web:"https://www.fjelberg.no/",webLabel:"fjelberg.no",
   extra:"Catering til selskap: sashimifat, skalldyrfat og nykokt hummer. Nettbutikk og levering hjem eller på jobb (sjekk postnummer på nettsiden).",
-  note:"Foodle oppgir åpningstider tirsdag–fredag 9–18 og lørdag 9–15, men de står ikke på butikkens egen nettside."}
+  note:"Foodle oppgir åpningstider tirsdag–fredag 9–18 og lørdag 9–15, men de står ikke på butikkens egen nettside."},
+ {id:"fromagerie",name:"Fromagerie",kind:"Ostebutikk og delikatesse",cat:"Mat",area:"Majorstuen",
+  awning:["#e0a526","#ffffff","#e0a526"],wall:"#fbf1d6",motif:"cheese",
+  desc:"Delikatessebutikk der kvalitet og håndverk står i sentrum. Ost er hovedfokuset, med et utvalg av kjøtt, spekemat og tilbehør ved siden av. Lager også gavekurver, ostefat og spekematfat til anledninger.",
+  tags:["Ost","Spekemat og kjøtt","Brød","Ferdigmat og tapas","Sjømat","Sjokolade","Gavekurver","Ostefat"],
+  address:"Valkyriegaten 9, 0366 Oslo",hours:"Man–fre 10–18, lør 10–17",phone:"22 60 19 95",email:"kontakt@fromagerie.no",
+  web:"https://fromagerie.no/",webLabel:"fromagerie.no",
+  extra:"Nettbutikk med henting i butikken eller hjemlevering fra 149 kr. Gratis frakt med Bring over 1 500 kr."},
+ {id:"georg-a-nilsen",name:"Georg A. Nilsen",kind:"Sjømat, vilt og delikatesse",cat:"Mat",area:"Majorstuen",
+  awning:["#0f6b6b","#ffffff","#0f6b6b"],wall:"#dcefee",motif:"fish",
+  desc:"Fiskebutikk som har holdt på i over 120 år og kaller seg Norges eldste. Butikken drives av eierne selv, med Tom Nilsen i fjerde generasjon. Hver morgen rundt klokka seks velger en av dem fersk sjømat på Fiskehallen i Oslo.",
+  tags:["Fersk sjømat","Vilt","Delikatesser","Levende hummer","Kokt hummer på bestilling","Catering"],
+  address:"Bogstadveien 39, 0366 Oslo",hours:"Man–fre 9–17, lør 9–16",phone:"22 46 50 16",email:"post@georganilsen.no",
+  web:"https://www.georganilsen.no/",webLabel:"georganilsen.no",
+  extra:"Inngang fra Schultz gate. Parkering i parkeringshuset på andre siden av Bogstadveien. Bestilling på telefon."}
 ];
 
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -135,6 +149,13 @@ function motif(m,x,y,w,h){
     pts.forEach(([a,b],i)=>{const cx=x+w*a,cy=y+h*b;
       s+=`<line x1="${cx}" y1="${cy}" x2="${x+w*.5}" y2="${y+h*.64}" stroke="#3f7d4a" stroke-width="2"/>`;
       s+=`<circle cx="${cx}" cy="${cy}" r="${h*.075}" fill="${i%3?"#d6336c":"#f06595"}"/><circle cx="${cx}" cy="${cy}" r="${h*.035}" fill="#a61e4d"/>`});
+    return s;
+  }
+  if(m==="cheese"){
+    let s=`<rect x="${x+w*.06}" y="${y+h*.7}" width="${w*.88}" height="${h*.06}" fill="#8a6a45"/>`;
+    s+=`<ellipse cx="${x+w*.3}" cy="${y+h*.58}" rx="${w*.17}" ry="${h*.06}" fill="#f2c14e"/><rect x="${x+w*.13}" y="${y+h*.58}" width="${w*.34}" height="${h*.12}" fill="#e8b23a"/><ellipse cx="${x+w*.3}" cy="${y+h*.58}" rx="${w*.17}" ry="${h*.06}" fill="#f7d978"/>`;
+    s+=`<path d="M${x+w*.55} ${y+h*.7} L${x+w*.88} ${y+h*.7} L${x+w*.88} ${y+h*.46} Z" fill="#f7d978"/><circle cx="${x+w*.8}" cy="${y+h*.62}" r="${h*.025}" fill="#e0a526"/><circle cx="${x+w*.72}" cy="${y+h*.66}" r="${h*.018}" fill="#e0a526"/>`;
+    s+=`<ellipse cx="${x+w*.5}" cy="${y+h*.36}" rx="${w*.12}" ry="${h*.045}" fill="#f4ecd8"/><rect x="${x+w*.38}" y="${y+h*.36}" width="${w*.24}" height="${h*.1}" fill="#ece0c2"/><ellipse cx="${x+w*.5}" cy="${y+h*.36}" rx="${w*.12}" ry="${h*.045}" fill="#faf5e8"/>`;
     return s;
   }
   if(m==="fish"){
