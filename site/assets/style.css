@@ -136,3 +136,7 @@ body.night .gig-time{color:#ffb199}
 body.night a.gig-title:hover{color:#ffb199}
 body.night input[type=search]{background:#1c1928;border-color:#2e2a3d;color:var(--ink)}
 body.night footer{border-top-color:#2e2a3d}
+
+.card .photo{margin:.6rem 0}
+.card .photo img{display:block;width:100%;max-height:420px;object-fit:cover;object-position:top;border-radius:8px}
+.card .photo figcaption{font-size:.8rem;color:#6b6f7a;margin-top:.3rem}

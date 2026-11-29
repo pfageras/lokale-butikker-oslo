@@ -275,6 +275,7 @@ function categoryPage(cat, items) {
       <h2>${esc(s.name)}</h2>
       ${labelsOf(s).length ? `<div class="labels">${labelsOf(s).map(l => `<button type="button" class="tag sm"${tc(l)} data-t="${esc(l)}" aria-pressed="${st.tags.includes(l)}" title="Vis alle med «${esc(l)}»">${esc(l)}</button>`).join("")}</div>` : ""}
       <p>${esc(s.desc)}</p>
+      ${s.photo ? `<figure class="photo"><a href="${esc(ROOT + "/" + s.photo.src)}" target="_blank" rel="noopener"><img src="${esc(ROOT + "/" + s.photo.src)}" alt="${esc(s.photo.alt || "")}" loading="lazy"></a>${s.photo.caption ? `<figcaption>${esc(s.photo.caption)}</figcaption>` : ""}</figure>` : ""}
       ${s.tags && s.tags.length ? `<ul class="tags" aria-label="Utvalg">${s.tags.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
       <dl>
         ${s.address ? `<dt>Adresse</dt><dd>${esc(s.address)}</dd>` : ""}

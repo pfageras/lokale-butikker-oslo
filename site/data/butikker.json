@@ -638,20 +638,28 @@
     ],
     "wall": "#f6ebdd",
     "motif": "deli",
-    "desc": "Familiebakeri med hjemmelagde, søramerikanske empanadas med smaker fra Chile, Argentina og Bolivia. Bakeriet har tradisjoner i Norge helt tilbake til 1980. Take-away på Skillebekk.",
+    "desc": "Familiebakeri drevet av familien Yañez-Munch, med tradisjon i Norge siden 1980. Empanadas fra hele Amerika: chilenske de pino og vegetar, mexicanske med chorizo, italienske panzerotti, argentinske med mozzarella og vårløk, og bolivianske salteñas. Take-away på Skillebekk.",
     "labels": [
-      "Levering"
+      "Levering",
+      "Catering"
     ],
     "tags": [
       "Empanadas",
       "Søramerikansk",
+      "Vegetar",
       "Take-away"
     ],
     "address": "Gabels gate 4B, 0272 Oslo",
     "hours": "Ons–søn 14–20, stengt man–tir.",
     "web": "https://wolt.com/nb/nor/oslo/restaurant/la-familia-empanadas-bakeri",
     "webLabel": "Wolt",
-    "extra": "Inngang fra Eivind Astrup gate. Levering via Wolt.",
-    "note": "Åpningstidene er hentet fra Wolt. Instagram-innlegget oppgir søndag 14–19. Inngangen er hentet fra Instagram, og den har jeg ikke klart å bekrefte."
+    "extra": "Leverer empanadas til alle typer arrangementer. To størrelser: liten 100 g og stor 180 g. Inngang fra Eivind Astrup gate. Levering via Wolt.",
+    "note": "Åpningstidene er hentet fra Wolt. Menyen på bildet oppgir ikke åpningstider.",
+    "phone": "909 30 169 (WhatsApp)",
+    "photo": {
+      "src": "img/la-familia-empanadas-meny.jpg",
+      "alt": "Menyplakat for La Familia Empanadas ved inngangen",
+      "caption": "Menyen ved inngangen, november 2026. Trykk for større bilde."
+    }
   }
 ]
