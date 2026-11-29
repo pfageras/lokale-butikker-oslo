@@ -623,5 +623,35 @@
     "web": "https://www.vinderensjomat.no/",
     "webLabel": "vinderensjomat.no",
     "extra": "Ligger på VinderenTorvet. Til høytider og større anledninger kan du forhåndsbestille på telefon og hente ferdig pakket i disken."
+  },
+  {
+    "id": "la-familia-empanadas",
+    "name": "La Familia Empanadas",
+    "sign": "La Familia",
+    "kind": "Bakeri og take-away",
+    "cat": "Mat",
+    "area": "Skillebekk",
+    "awning": [
+      "#d7892a",
+      "#c0392b",
+      "#d7892a"
+    ],
+    "wall": "#f6ebdd",
+    "motif": "deli",
+    "desc": "Familiebakeri med hjemmelagde, søramerikanske empanadas med smaker fra Chile, Argentina og Bolivia. Bakeriet har tradisjoner i Norge helt tilbake til 1980. Take-away på Skillebekk.",
+    "labels": [
+      "Levering"
+    ],
+    "tags": [
+      "Empanadas",
+      "Søramerikansk",
+      "Take-away"
+    ],
+    "address": "Gabels gate 4B, 0272 Oslo",
+    "hours": "Ons–søn 14–20, stengt man–tir.",
+    "web": "https://wolt.com/nb/nor/oslo/restaurant/la-familia-empanadas-bakeri",
+    "webLabel": "Wolt",
+    "extra": "Inngang fra Eivind Astrup gate. Levering via Wolt.",
+    "note": "Åpningstidene er hentet fra Wolt. Instagram-innlegget oppgir søndag 14–19. Inngangen er hentet fra Instagram, og den har jeg ikke klart å bekrefte."
   }
 ]
