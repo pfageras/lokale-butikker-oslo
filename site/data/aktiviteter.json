@@ -85,15 +85,43 @@
     "events": [
       {
         "date": "2026-11-30",
-        "title": "Artemas"
+        "title": "Artemas",
+        "url": "https://songkick.com/concerts/43136316-artemas-at-rockefeller"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Valkyrien Allstars",
+        "url": "https://songkick.com/concerts/43229831-valkyrien-allstars-at-rockefeller"
       },
       {
         "date": "2026-12-05",
-        "title": "Valentourettes"
+        "title": "Valentourettes",
+        "url": "https://songkick.com/concerts/43072521-valentourettes-at-rockefeller"
+      },
+      {
+        "date": "2026-12-06",
+        "title": "Tones",
+        "url": "https://songkick.com/concerts/43269581-tones-at-rockefeller"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Valter Nilsson",
+        "url": "https://songkick.com/concerts/43254188-valter-nilsson-at-rockefeller"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Penthouse Playboys",
+        "url": "https://songkick.com/concerts/43380884-penthouse-playboys-at-rockefeller"
+      },
+      {
+        "date": "2026-12-12",
+        "title": "Penthouse Playboys",
+        "url": "https://songkick.com/concerts/43380893-penthouse-playboys-at-rockefeller"
       },
       {
         "date": "2026-12-13",
-        "title": "Paris Paloma"
+        "title": "Paris Paloma",
+        "url": "https://songkick.com/concerts/43205348-paris-paloma-at-rockefeller"
       },
       {
         "date": "2026-12-19",
@@ -112,24 +140,162 @@
         ]
       },
       {
+        "date": "2026-12-21",
+        "title": "Young Neils",
+        "url": "https://songkick.com/concerts/43376635-young-neils-at-rockefeller"
+      },
+      {
+        "date": "2026-12-22",
+        "title": "Young Neils",
+        "url": "https://songkick.com/concerts/43376634-young-neils-at-rockefeller"
+      },
+      {
         "date": "2026-12-27",
-        "title": "Dirty Deeds"
+        "title": "Dirty Deeds",
+        "url": "https://songkick.com/concerts/43397310-dirty-deeds-at-rockefeller"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Nyttårsfest 2026 med Ezhel",
+        "url": "https://songkick.com/festivals/3235906-nyttarsfest/id/43421507-nyttrsfest-2026"
       },
       {
         "date": "2027-01-09",
-        "title": "Staxrud Allstars"
+        "title": "Staxrud Allstars",
+        "url": "https://songkick.com/concerts/43002871-staxrud-allstars-at-rockefeller"
       },
       {
-        "date": "2027-01-15",
-        "title": "Hannah Storm"
+        "date": "2027-01-16",
+        "title": "Valentourettes",
+        "url": "https://songkick.com/concerts/43382489-valentourettes-at-rockefeller"
+      },
+      {
+        "date": "2027-01-23",
+        "title": "Silent Disco Club",
+        "url": "https://songkick.com/concerts/43522734-silent-disco-club-at-rockefeller"
+      },
+      {
+        "date": "2027-01-29",
+        "title": "Stavangerkameratene",
+        "url": "https://songkick.com/concerts/43425469-stavangerkameratene-at-rockefeller"
+      },
+      {
+        "date": "2027-02-09",
+        "title": "Elder",
+        "url": "https://songkick.com/concerts/43265373-elder-at-rockefeller"
+      },
+      {
+        "date": "2027-02-12",
+        "title": "Ondt Blod",
+        "url": "https://songkick.com/concerts/43125155-ondt-blod-at-rockefeller"
+      },
+      {
+        "date": "2027-02-13",
+        "title": "Freddi Fender",
+        "url": "https://songkick.com/concerts/43418928-freddi-fender-at-rockefeller"
+      },
+      {
+        "date": "2027-02-14",
+        "title": "Tre Små Kinesere",
+        "url": "https://songkick.com/concerts/43541483-tre-sma-kinesere-at-rockefeller"
+      },
+      {
+        "date": "2027-02-17",
+        "title": "Monsen – slippfest",
+        "url": "https://songkick.com/festivals/3806864-monsen-slippfest/id/43432662-monsen-slippfest-2027"
+      },
+      {
+        "date": "2027-02-18",
+        "title": "Tarja Turunen",
+        "url": "https://songkick.com/concerts/43241842-tarja-turunen-at-rockefeller"
+      },
+      {
+        "date": "2027-02-19",
+        "title": "Uncle Acid & the Deadbeats",
+        "url": "https://songkick.com/concerts/43393867-uncle-acid-and-the-deadbeats-at-rockefeller"
+      },
+      {
+        "date": "2027-02-21",
+        "title": "Amble",
+        "url": "https://songkick.com/concerts/43215304-amble-at-rockefeller"
+      },
+      {
+        "date": "2027-02-23",
+        "title": "Whitechapel",
+        "url": "https://songkick.com/concerts/43090672-whitechapel-at-rockefeller"
+      },
+      {
+        "date": "2027-02-26",
+        "title": "APHACA",
+        "url": "https://songkick.com/concerts/43418956-aphaca-at-rockefeller"
+      },
+      {
+        "date": "2027-02-27",
+        "title": "Cooper Alan",
+        "url": "https://songkick.com/concerts/43520127-cooper-alan-at-rockefeller"
+      },
+      {
+        "date": "2027-02-28",
+        "title": "Cooper Alan",
+        "url": "https://songkick.com/concerts/43529544-cooper-alan-at-rockefeller"
+      },
+      {
+        "date": "2027-03-04",
+        "title": "Jacob Banks",
+        "url": "https://songkick.com/concerts/43484810-jacob-banks-at-rockefeller"
+      },
+      {
+        "date": "2027-03-05",
+        "title": "Hazlett",
+        "url": "https://songkick.com/concerts/43460785-hazlett-at-rockefeller"
+      },
+      {
+        "date": "2027-03-06",
+        "title": "Motorpsycho",
+        "url": "https://songkick.com/concerts/43467555-motorpsycho-at-rockefeller"
+      },
+      {
+        "date": "2027-03-07",
+        "title": "Chameleons",
+        "url": "https://songkick.com/concerts/43471884-chameleons-at-rockefeller"
+      },
+      {
+        "date": "2027-03-09",
+        "title": "Getdown Services",
+        "url": "https://songkick.com/concerts/43393893-getdown-services-at-rockefeller"
+      },
+      {
+        "date": "2027-03-10",
+        "title": "Saint Etienne",
+        "url": "https://songkick.com/concerts/43486356-saint-etienne-at-rockefeller"
+      },
+      {
+        "date": "2027-03-11",
+        "title": "Senjahopen",
+        "url": "https://songkick.com/concerts/43446290-senjahopen-at-rockefeller"
+      },
+      {
+        "date": "2027-03-13",
+        "title": "Thomas Stenström",
+        "url": "https://songkick.com/concerts/43402493-thomas-stenstrom-at-rockefeller"
+      },
+      {
+        "date": "2027-03-17",
+        "title": "Trentemøller",
+        "url": "https://songkick.com/concerts/43172730-trentemoller-at-rockefeller"
+      },
+      {
+        "date": "2027-03-18",
+        "title": "Acid Arab",
+        "url": "https://songkick.com/concerts/43536303-acid-arab-at-rockefeller"
       }
     ],
     "eventsMore": {
       "text": "Hele programmet",
       "url": "https://www.ticketmaster.no/artist/rockefeller-john-dee-sentrum-scene-billetter/872707"
     },
-    "eventsNote": "Utvalg hentet fra Rockefeller, Jambase, Songkick og Concert Archives. Listen er ikke nødvendigvis komplett.",
-    "eventsUpdated": "2026-11-28"
+    "eventsNote": "Hentet fra Songkicks kalender for Rockefeller (side 1 av 2), supplert med tidligere data fra rockefeller.no. Kvelder uten oppgitt artist og avlyste konserter er utelatt. John Dee er ikke med. Listen er ikke nødvendigvis komplett.",
+    "eventsUpdated": "2026-11-30"
   },
   {
     "id": "sentrum-scene",
@@ -158,10 +324,10 @@
       {
         "date": "2026-12-02",
         "title": "Susanne Sundfør",
+        "url": "https://www.rockefeller.no/events/susanne-sundfor/ACokjpFVFZ",
         "genres": [
           "Country"
-        ],
-        "url": "https://www.rockefeller.no/events/susanne-sundfor/ACokjpFVFZ"
+        ]
       },
       {
         "date": "2026-12-03",
@@ -170,11 +336,13 @@
       },
       {
         "date": "2026-12-05",
-        "title": "Thomas Dybdahl"
+        "title": "Thomas Dybdahl",
+        "url": "https://www.songkick.com/concerts/43376370-thomas-dybdahl-at-sentrum-scene"
       },
       {
         "date": "2026-12-10",
-        "title": "Makosir"
+        "title": "Makosir",
+        "url": "https://www.songkick.com/concerts/43402496-makosir-at-sentrum-scene"
       },
       {
         "date": "2026-12-11",
@@ -183,15 +351,231 @@
       },
       {
         "date": "2026-12-12",
-        "title": "Di Derre"
+        "title": "Di Derre",
+        "url": "https://www.songkick.com/concerts/42989841-di-derre-at-sentrum-scene"
+      },
+      {
+        "date": "2026-12-13",
+        "title": "Brad Williams",
+        "url": "https://www.songkick.com/concerts/42895644-brad-williams-at-sentrum-scene"
+      },
+      {
+        "date": "2026-12-15",
+        "title": "Aftenpodden",
+        "url": "https://www.songkick.com/concerts/43478677-aftenpodden-at-sentrum-scene"
+      },
+      {
+        "date": "2026-12-16",
+        "title": "Cory Wong",
+        "url": "https://www.songkick.com/concerts/43214515-cory-wong-at-sentrum-scene"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Seigmen",
+        "url": "https://www.songkick.com/concerts/43302432-seigmen-at-sentrum-scene"
+      },
+      {
+        "date": "2026-12-19",
+        "title": "Bigbang",
+        "url": "https://www.songkick.com/concerts/43265366-bigbang-at-sentrum-scene"
+      },
+      {
+        "date": "2027-01-15",
+        "title": "Donkeyboy",
+        "url": "https://www.songkick.com/concerts/43408975-donkeyboy-at-sentrum-scene"
+      },
+      {
+        "date": "2027-01-16",
+        "title": "Donkeyboy",
+        "url": "https://www.songkick.com/concerts/43239291-donkeyboy-at-sentrum-scene"
+      },
+      {
+        "date": "2027-01-19",
+        "title": "Stephen Lynch",
+        "url": "https://www.songkick.com/concerts/43437586-stephen-lynch-at-sentrum-scene"
+      },
+      {
+        "date": "2027-01-20",
+        "title": "Øystein Sunde",
+        "url": "https://www.songkick.com/concerts/43385357-oystein-sunde-at-sentrum-scene"
+      },
+      {
+        "date": "2027-01-22",
+        "title": "Øystein Sunde",
+        "url": "https://www.songkick.com/concerts/43293793-oystein-sunde-at-sentrum-scene"
+      },
+      {
+        "date": "2027-01-23",
+        "title": "Kamelen",
+        "url": "https://www.songkick.com/concerts/43393872-kamelen-at-sentrum-scene"
+      },
+      {
+        "date": "2027-01-24",
+        "title": "Øystein Sunde",
+        "url": "https://www.songkick.com/concerts/43278969-oystein-sunde-at-sentrum-scene"
+      },
+      {
+        "date": "2027-01-28",
+        "title": "Øystein Sunde",
+        "url": "https://www.songkick.com/concerts/43522722-oystein-sunde-at-sentrum-scene"
+      },
+      {
+        "date": "2027-01-29",
+        "title": "Tommy Tee",
+        "url": "https://www.songkick.com/concerts/43539797-tommy-tee-at-sentrum-scene"
+      },
+      {
+        "date": "2027-01-30",
+        "title": "Slomosa",
+        "url": "https://www.songkick.com/concerts/43438722-slomosa-at-sentrum-scene"
+      },
+      {
+        "date": "2027-01-31",
+        "title": "Adéla",
+        "url": "https://www.songkick.com/concerts/43378379-adela-at-sentrum-scene"
+      },
+      {
+        "date": "2027-02-04",
+        "title": "Imminence",
+        "url": "https://www.songkick.com/concerts/43298979-imminence-at-sentrum-scene"
+      },
+      {
+        "date": "2027-02-05",
+        "title": "Two Door Cinema Club",
+        "url": "https://www.songkick.com/concerts/43168110-two-door-cinema-club-at-sentrum-scene"
+      },
+      {
+        "date": "2027-02-13",
+        "title": "Bertine Zetlitz",
+        "url": "https://www.songkick.com/concerts/43449161-bertine-zetlitz-at-sentrum-scene"
+      },
+      {
+        "date": "2027-02-16",
+        "title": "Hollywood Undead",
+        "url": "https://www.songkick.com/festivals/3808399-hollywood-undead-euuk/id/43452457-hollywood-undead-euuk-2027"
+      },
+      {
+        "date": "2027-02-18",
+        "title": "Åge Sten Nilsen – The Show Must Go On",
+        "url": "https://www.songkick.com/concerts/43479155-age-sten-nilsen-at-sentrum-scene"
+      },
+      {
+        "date": "2027-02-19",
+        "title": "Gundelach",
+        "url": "https://www.songkick.com/concerts/43486358-gundelach-at-sentrum-scene"
+      },
+      {
+        "date": "2027-02-20",
+        "title": "Raga Rockers",
+        "url": "https://www.songkick.com/concerts/43524950-raga-rockers-at-sentrum-scene"
+      },
+      {
+        "date": "2027-02-24",
+        "title": "Cameron Whitcomb",
+        "url": "https://www.songkick.com/concerts/43402517-cameron-whitcomb-at-sentrum-scene"
+      },
+      {
+        "date": "2027-02-25",
+        "title": "Gilli",
+        "url": "https://www.songkick.com/concerts/43397302-gilli-at-sentrum-scene"
+      },
+      {
+        "date": "2027-02-26",
+        "title": "Rammsund",
+        "url": "https://www.songkick.com/concerts/43503558-rammsund-at-sentrum-scene"
+      },
+      {
+        "date": "2027-02-27",
+        "title": "KALEO",
+        "url": "https://www.songkick.com/concerts/43473864-kaleo-at-sentrum-scene"
+      },
+      {
+        "date": "2027-02-28",
+        "title": "Bella Kay",
+        "url": "https://www.songkick.com/concerts/43449890-bella-kay-at-sentrum-scene"
+      },
+      {
+        "date": "2027-03-01",
+        "title": "KALEO",
+        "url": "https://www.songkick.com/concerts/43298972-kaleo-at-sentrum-scene"
+      },
+      {
+        "date": "2027-03-02",
+        "title": "KALEO",
+        "url": "https://www.songkick.com/concerts/43298975-kaleo-at-sentrum-scene"
+      },
+      {
+        "date": "2027-03-04",
+        "title": "Bicep",
+        "url": "https://www.songkick.com/concerts/43481467-bicep-at-sentrum-scene"
+      },
+      {
+        "date": "2027-03-08",
+        "title": "Saxon",
+        "url": "https://www.songkick.com/concerts/43484032-saxon-at-sentrum-scene"
+      },
+      {
+        "date": "2027-03-09",
+        "title": "Passenger",
+        "url": "https://www.songkick.com/concerts/43380920-passenger-at-sentrum-scene"
+      },
+      {
+        "date": "2027-03-11",
+        "title": "Dagny",
+        "url": "https://www.songkick.com/concerts/43393902-dagny-at-sentrum-scene"
+      },
+      {
+        "date": "2027-03-12",
+        "title": "Dagny",
+        "url": "https://www.songkick.com/concerts/43393885-dagny-at-sentrum-scene"
+      },
+      {
+        "date": "2027-03-13",
+        "title": "Dagny",
+        "url": "https://www.songkick.com/concerts/43422819-dagny-at-sentrum-scene"
+      },
+      {
+        "date": "2027-03-14",
+        "title": "Kamelot + Cyhra",
+        "url": "https://www.songkick.com/concerts/43430658-kamelot-at-sentrum-scene"
+      },
+      {
+        "date": "2027-03-15",
+        "title": "Ane Brun",
+        "url": "https://www.songkick.com/concerts/43476776-ane-brun-at-sentrum-scene"
+      },
+      {
+        "date": "2027-03-19",
+        "title": "Lizzy McAlpine",
+        "url": "https://www.songkick.com/concerts/43432659-lizzy-mcalpine-at-sentrum-scene"
+      },
+      {
+        "date": "2027-03-20",
+        "title": "Nessa Barrett",
+        "url": "https://www.songkick.com/concerts/43441018-nessa-barrett-at-sentrum-scene"
+      },
+      {
+        "date": "2027-03-23",
+        "title": "Palaye Royale",
+        "url": "https://www.songkick.com/concerts/43447232-palaye-royale-at-sentrum-scene"
+      },
+      {
+        "date": "2027-03-24",
+        "title": "Carpenter Brut, Kittie og Violent Magic Orchestra",
+        "url": "https://www.songkick.com/concerts/43440995-carpenter-brut-at-sentrum-scene"
+      },
+      {
+        "date": "2027-04-10",
+        "title": "The Flaming Lips",
+        "url": "https://www.songkick.com/concerts/43519158-flaming-lips-at-sentrum-scene"
       }
     ],
     "eventsMore": {
       "text": "Hele programmet",
       "url": "https://www.songkick.com/venues/33495-sentrum-scene"
     },
-    "eventsNote": "Fra Songkick, Jambase og Rockefellers arrangementssider. Listen er ikke nødvendigvis komplett.",
-    "eventsUpdated": "2026-11-28"
+    "eventsNote": "Hentet fra Songkicks kalender for Sentrum Scene (side 1 av 2), supplert med tidligere data fra rockefeller.no. Listen er ikke nødvendigvis komplett.",
+    "eventsUpdated": "2026-11-30"
   },
   {
     "id": "opera-til-folket",
@@ -222,36 +606,6 @@
     "note": "Nettsiden oppgir ingen gateadresse.",
     "events": [
       {
-        "date": "2026-11-28",
-        "time": "15:00",
-        "title": "Lørdagsopera: Fra Strauss til Puccini",
-        "place": "Gamle Raadhus Scene",
-        "url": "https://operatilfolket.no/konserter/lordagsopera-fra-strauss-til-puccini/",
-        "genres": [
-          "Opera"
-        ]
-      },
-      {
-        "date": "2026-11-29",
-        "time": "13:00",
-        "title": "Opera for barna: Operamysteriet",
-        "place": "Sofienberg kirke",
-        "url": "https://operatilfolket.no/konserter/opera-for-barna-operamysteriet-2/",
-        "genres": [
-          "Opera"
-        ]
-      },
-      {
-        "date": "2026-11-29",
-        "time": "18:00",
-        "title": "Julekonsert med Arkadiakoret",
-        "place": "Gamle Raadhus Scene",
-        "url": "https://operatilfolket.no/konserter/julekonsert-med-arkadiakoret/",
-        "genres": [
-          "Jul"
-        ]
-      },
-      {
         "date": "2026-11-30",
         "time": "18:00",
         "title": "Encore: Dialoger",
@@ -274,6 +628,13 @@
         "title": "Who Said Burlesque? – Masks on!",
         "place": "Gamle Raadhus Scene",
         "url": "https://operatilfolket.no/konserter/who-said-burlesque-masks-on/"
+      },
+      {
+        "date": "2026-12-04",
+        "time": "12:00",
+        "title": "Lunsj med kultur: Rex Strykekvartett",
+        "place": "Gamle Raadhus Scene",
+        "url": "https://operatilfolket.no/konserter/lunsj-med-kultur-rex-strykekvartett/"
       },
       {
         "date": "2026-12-04",
@@ -307,11 +668,41 @@
         ]
       },
       {
+        "date": "2026-12-09",
+        "time": "18:00",
+        "title": "Tasters Club julefest",
+        "place": "Gamle Raadhus Scene",
+        "url": "https://operatilfolket.no/konserter/tasters-club-julefest/",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
         "date": "2026-12-11",
         "time": "12:00",
         "title": "Lunsj med kultur: Førjulskonsert",
         "place": "Gamle Raadhus Scene",
         "url": "https://operatilfolket.no/konserter/lunsj-med-kultur-forjulskonsert/",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-11",
+        "time": "18:00",
+        "title": "Juletrefest på Gamle Raadhus Scene",
+        "place": "Gamle Raadhus Scene",
+        "url": "https://operatilfolket.no/konserter/juletrefest-pa-gamle-raadhus-scene/",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-14",
+        "time": "19:00",
+        "title": "Jul på Gamle Rådhus Scene",
+        "place": "Gamle Raadhus Scene",
+        "url": "https://operatilfolket.no/konserter/jul-pa-gamle-radhus-scene/",
         "genres": [
           "Jul"
         ]
@@ -331,8 +722,8 @@
       "text": "Hele programmet",
       "url": "https://operatilfolket.no/konserter/"
     },
-    "eventsNote": "Fra Opera til folkets egen programside.",
-    "eventsUpdated": "2026-11-28"
+    "eventsNote": "Fra Opera til folkets programside for Gamle Raadhus Scene (hovedsiden /konserter/ kunne ikke leses denne gangen). Konserter på andre spillesteder kan mangle, og listen strekker seg bare til midten av desember.",
+    "eventsUpdated": "2026-11-30"
   },
   {
     "id": "parkteatret",
@@ -357,18 +748,6 @@
     "web": "https://www.parkteatret.no/",
     "webLabel": "parkteatret.no",
     "events": [
-      {
-        "date": "2026-11-28",
-        "time": "20:00",
-        "title": "Pearl & The Oysters",
-        "url": "https://www.parkteatret.no/arrangement/pearl-the-oysters"
-      },
-      {
-        "date": "2026-11-29",
-        "time": "12:00",
-        "title": "Badebygjengen",
-        "url": "https://www.parkteatret.no/arrangement/badebygjengen"
-      },
       {
         "date": "2026-12-01",
         "time": "19:00",
@@ -421,6 +800,18 @@
         ]
       },
       {
+        "date": "2026-12-10",
+        "time": "19:00",
+        "title": "Frode Grytten Beat Band",
+        "url": "https://www.parkteatret.no/arrangement/frode-grytten-beat-band-2"
+      },
+      {
+        "date": "2026-12-11",
+        "time": "19:00",
+        "title": "Sunturns",
+        "url": "https://www.parkteatret.no/arrangement/sunturns-5"
+      },
+      {
         "date": "2027-02-28",
         "time": "19:00",
         "title": "Marky Ramone",
@@ -431,14 +822,32 @@
         "time": "19:00",
         "title": "Isak Danielson",
         "url": "https://www.parkteatret.no/arrangement/isak-danielson"
+      },
+      {
+        "date": "2027-03-17",
+        "time": "19:00",
+        "title": "Cowboyfrokost",
+        "url": "https://www.parkteatret.no/arrangement/cowboyfrokost"
+      },
+      {
+        "date": "2027-04-03",
+        "time": "20:00",
+        "title": "AWESOMESAUCE",
+        "url": "https://www.parkteatret.no/arrangement/awesomesauce"
+      },
+      {
+        "date": "2027-04-16",
+        "time": "20:00",
+        "title": "Alle Mine Hunder",
+        "url": "https://www.parkteatret.no/arrangement/alle-mine-hunder"
       }
     ],
     "eventsMore": {
       "text": "Hele programmet",
       "url": "https://www.parkteatret.no/program"
     },
-    "eventsNote": "Fra Parkteatrets egen programside. Klokkeslett er når dørene åpner.",
-    "eventsUpdated": "2026-11-28",
+    "eventsNote": "Fra Parkteatrets forside (programsiden /program kunne ikke leses denne gangen). Klokkeslett er når dørene åpner. Forsiden viser bare et utvalg, så listen kan være ufullstendig, særlig etter midten av desember.",
+    "eventsUpdated": "2026-11-30",
     "note": "Nettsiden oppgir ikke telefon eller e-post på forsiden. Se kontaktsiden: parkteatret.no/kontakt-oss."
   },
   {
@@ -464,34 +873,6 @@
     "web": "https://www.herrnilsen.no/",
     "webLabel": "herrnilsen.no",
     "events": [
-      {
-        "date": "2026-11-28",
-        "time": "16:00",
-        "title": "Hanna Paulsberg & Oscar Grönberg spiller standardlåter",
-        "url": "https://herrnilsen.ticketco.events/no/en/e/hanna_paulsberg__oscar_grnberg_spiller_standardlaater",
-        "genres": [
-          "Jazz"
-        ]
-      },
-      {
-        "date": "2026-11-28",
-        "time": "21:00",
-        "title": "Gentle Groove – A tribute to Led Zeppelin",
-        "url": "https://herrnilsen.ticketco.events/no/en/e/gentle_groove__a_tribute_to_led_zeppelin_26",
-        "genres": [
-          "Rock"
-        ]
-      },
-      {
-        "date": "2026-11-29",
-        "time": "19:00",
-        "title": "Julegospel med Reflex Gospel Choir",
-        "url": "https://herrnilsen.ticketco.events/no/en/e/julegospel_med_reflex_gospel_choir",
-        "genres": [
-          "Gospel",
-          "Jul"
-        ]
-      },
       {
         "date": "2026-11-30",
         "time": "20:00",
@@ -578,14 +959,371 @@
         "time": "21:00",
         "title": "Spirit in the Dark – Superbells Live",
         "url": "https://herrnilsen.ticketco.events/no/en/e/spirit_in_the_dark__superbells_live-26"
+      },
+      {
+        "date": "2026-12-12",
+        "time": "16:00",
+        "title": "Ole Jacob Hystad kvintett",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/ole_jacob_hystad_kvintett"
+      },
+      {
+        "date": "2026-12-12",
+        "time": "21:00",
+        "title": "Bjølsen Valsemølle – førjulskonsert 2026",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/bjoelsen_valsemoelle__foerjulskonsert_2026",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-13",
+        "time": "19:00",
+        "title": "Swinging Big Band Xmas med Majken, Ingar, Eckhard og Sandvika storband",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/swinging_big_band_xmas_med_majken_ingar_eckhard_og_sandvika_storband26",
+        "genres": [
+          "Jazz",
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-14",
+        "time": "20:00",
+        "title": "Paal Flaata – julekonserten på Herr Nilsen vol. 1",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/paal_flaata__julekonserten_paa_herr_nilsen_vol1__mandag",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-15",
+        "time": "20:00",
+        "title": "Paal Flaata – julekonserten på Herr Nilsen vol. 2",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/paal_flaata__julekonserten_paa_herr_nilsen_vol2_tirsdag",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "time": "21:00",
+        "title": "Prima Vista Social Club: Juleshowet 11 år",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/prima_vista_social_club_juleshowet_11_aar_torsdag",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "time": "21:00",
+        "title": "Prima Vista Social Club: Juleshowet 11 år",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/prima_vista_social_club_juleshowet_11_aarfredag",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-19",
+        "time": "16:00",
+        "title": "Sinatra Songbook",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/sinatra_songbookf_26"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "21:00",
+        "title": "Onkel Tuka",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/onkel_tuka_26_1"
+      },
+      {
+        "date": "2026-12-20",
+        "time": "19:00",
+        "title": "Onkel Tuka",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/onkel_tuka__soendag"
+      },
+      {
+        "date": "2026-12-22",
+        "time": "20:00",
+        "title": "Bursdagskonsert for Chet Baker",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/bursdagskonsert_for_chet_baker26"
+      },
+      {
+        "date": "2026-12-30",
+        "time": "20:00",
+        "title": "Alexander Dokken + 44 – Muddy Waters' Hard Again og mer",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/alexander_dokken__44_muddy_waters_hard__again__og_mer"
+      },
+      {
+        "date": "2027-01-04",
+        "time": "20:00",
+        "title": "Fredrik Ødegård Sekstett",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/fredrik_oedegaard_sekstetten"
+      },
+      {
+        "date": "2027-01-05",
+        "time": "20:00",
+        "title": "Kjell B. Larsen – releasekonsert",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/kjell_b_larsen__releasekonsert_paa_herr_nilsen"
+      },
+      {
+        "date": "2027-01-06",
+        "time": "20:00",
+        "title": "Svimmel",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/svimmel"
+      },
+      {
+        "date": "2027-01-07",
+        "time": "21:00",
+        "title": "En hyllest til Björn Afzelius – med Peter Wemö",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/en_hyllest_til_bjrn_afzelius__med_peter_wem_27"
+      },
+      {
+        "date": "2027-01-08",
+        "time": "21:00",
+        "title": "Omar Omar",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/omar_omar__sofistikert_pop_i_verdensklasse_27"
+      },
+      {
+        "date": "2027-01-09",
+        "time": "21:00",
+        "title": "Halvor Lillo-Stenberg & Mannen på Trappa",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/halvor_lillostenberg__mann_27en_paa_trappa"
+      },
+      {
+        "date": "2027-01-11",
+        "time": "20:00",
+        "title": "Marlen Tjøsvoll",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/marlen_tjoesvoll"
+      },
+      {
+        "date": "2027-01-12",
+        "time": "20:00",
+        "title": "Marytown Consulting – Strategic Solutions for Cognitive Dissonance",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/marytown_consulting__strategic_solutions_for_cognitive_dissonance"
+      },
+      {
+        "date": "2027-01-14",
+        "time": "21:00",
+        "title": "The Songs of Dolly Parton",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/the_songs_of_dolly_parton_27"
+      },
+      {
+        "date": "2027-01-15",
+        "time": "21:00",
+        "title": "Oslo Plektrum – rocker i gang 2027!",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/oslo_plektrum__rocker_i_gang_2027"
+      },
+      {
+        "date": "2027-01-16",
+        "time": "21:00",
+        "title": "Den Paradorianske stat presenterer: Jungleboys",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/den_paradorianske_stat_presenterer_jungleboys"
+      },
+      {
+        "date": "2027-01-17",
+        "time": "19:00",
+        "title": "Østensjø storband med Kristoffer Kompen",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/oestensjoe_storband_27",
+        "genres": [
+          "Jazz"
+        ]
+      },
+      {
+        "date": "2027-01-19",
+        "time": "20:00",
+        "title": "Bluegrassaften: Terje Kinn's Bluegrass Meltdown + jam",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/bluegrassaften_terje_kinns_bluegrass_meltdown__jam_26",
+        "genres": [
+          "Country"
+        ]
+      },
+      {
+        "date": "2027-01-20",
+        "time": "20:00",
+        "title": "Happy Blue",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/happy_blue"
+      },
+      {
+        "date": "2027-01-21",
+        "time": "21:00",
+        "title": "Tove Bøygard Band – Fanderi – plateslippfest",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/tove_boeygard_band__fanderi__plateslippfest_paa_herr_nilsen"
+      },
+      {
+        "date": "2027-01-23",
+        "time": "21:00",
+        "title": "Mr. Pankow plays Chicago",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/mrpankow_plays_chicago27"
+      },
+      {
+        "date": "2027-01-26",
+        "time": "20:00",
+        "title": "Steinar Raknes & Mathias Eick",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/steinar_raknes__mathias_eick_27"
+      },
+      {
+        "date": "2027-01-28",
+        "time": "21:00",
+        "title": "Sarah Gardenvalley",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/sarah_gardenvalley_26"
+      },
+      {
+        "date": "2027-01-30",
+        "time": "21:00",
+        "title": "The Real Thing",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/the_real_thingx_27"
+      },
+      {
+        "date": "2027-01-31",
+        "time": "19:00",
+        "title": "Erik Smith med SSB – The Great Big Band Drummers",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/erik_smith_med_ssb__the_great_big_band_drummers_27",
+        "genres": [
+          "Jazz"
+        ]
+      },
+      {
+        "date": "2027-02-03",
+        "time": "20:00",
+        "title": "Elin Furubotn med Tuva Færden og Javid Afsari Rad",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/elin_furubotn_med_tuva_faerden_og_javid_afsari_rad"
+      },
+      {
+        "date": "2027-02-05",
+        "time": "21:00",
+        "title": "Rubber Soul Quartet & Anders Aarum – Beatles i funky souljazz-drakt",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/rubber_soul_quartet__anders_aarum__beatles_i_funky_souljazzdrakt",
+        "genres": [
+          "Jazz",
+          "Funk"
+        ]
+      },
+      {
+        "date": "2027-02-09",
+        "time": "20:00",
+        "title": "Åsmund Reistad",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/aasmund_reistad"
+      },
+      {
+        "date": "2027-02-11",
+        "time": "21:00",
+        "title": "Sigrun Loe Sparboe – slippkonsert",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/sigrun_loe_sparboe__slippkonsert"
+      },
+      {
+        "date": "2027-02-12",
+        "time": "21:00",
+        "title": "Unknown Legends – The Music of Neil Young",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/unknown_legends__the_music_of_neil_young"
+      },
+      {
+        "date": "2027-02-17",
+        "time": "20:00",
+        "title": "To brødre og en bass",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/to_broedre_og_en_bass_27"
+      },
+      {
+        "date": "2027-02-20",
+        "time": "21:00",
+        "title": "Trouble Boys – rockabilly på full guffe!",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/trouble_boys__rockabilly_paa_full_guffe",
+        "genres": [
+          "Rock"
+        ]
+      },
+      {
+        "date": "2027-02-27",
+        "time": "21:00",
+        "title": "Levi Henriksen & Babylon Badlands",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/levi_henriksen_babylon_badlands_feb_2027"
+      },
+      {
+        "date": "2027-03-08",
+        "time": "20:00",
+        "title": "Antti Kajander & The Spanish Castle – The Ultimate Blues Rock Experience",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/antti_kajander__the_spanish_castle__the_ultimate_blues_rock_experience",
+        "genres": [
+          "Blues",
+          "Rock"
+        ]
+      },
+      {
+        "date": "2027-03-09",
+        "time": "20:00",
+        "title": "Randy Brecker",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/randy-brecker-2027"
+      },
+      {
+        "date": "2027-03-10",
+        "time": "20:00",
+        "title": "Lene Kongsvik – «Til krampa tar meg»",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/lene_kongsvik_til_krampa_tar_meg"
+      },
+      {
+        "date": "2027-03-11",
+        "time": "21:00",
+        "title": "Tora Trio",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/tora_trio_27"
+      },
+      {
+        "date": "2027-03-13",
+        "time": "21:00",
+        "title": "De Stundesløse! – «Elsker det og tenker» slippkonsert",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/de_studeslose_elsker_det_og_tenker_slippkonsert"
+      },
+      {
+        "date": "2027-03-15",
+        "time": "20:00",
+        "title": "Lars Bremnes duo",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/lars_bremnes_duo"
+      },
+      {
+        "date": "2027-03-20",
+        "time": "21:00",
+        "title": "FORQ – verdensklasse-fusion",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/forq__verdensklassefusion"
+      },
+      {
+        "date": "2027-03-27",
+        "time": "21:00",
+        "title": "Young Fogertys",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/young_fogertys_27"
+      },
+      {
+        "date": "2027-04-01",
+        "time": "21:00",
+        "title": "Jærnhand feat. Lucas Fox (original Motörhead-trommis)",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/jaernhand_feat_lucas_fox_original_motrhead_drummer"
+      },
+      {
+        "date": "2027-04-14",
+        "time": "20:00",
+        "title": "Stiko Per Larsson",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/stiko_per_larsson"
+      },
+      {
+        "date": "2027-05-16",
+        "time": "20:00",
+        "title": "Greg Howe – Extraction European Tour 2027",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/greg_howe__extraction_european_tour_2027"
+      },
+      {
+        "date": "2027-06-04",
+        "time": "21:00",
+        "title": "How Sweet It Is – en hyllest til James Taylor og Carole King",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/how_sweet_it_is__en_hyllest_til_james_taylor_og_carole_king_27"
+      },
+      {
+        "date": "2027-06-26",
+        "time": "21:00",
+        "title": "Buffalo Soldiers Jubilee Reggae Band",
+        "url": "https://herrnilsen.ticketco.events/no/nb/m/e/buffalo_soldiers_jubilee_reggae_band"
       }
     ],
     "eventsMore": {
       "text": "Hele programmet",
       "url": "https://herrnilsen.ticketco.events/no/en"
     },
-    "eventsNote": "Fra Herr Nilsens billettside hos TicketCo.",
-    "eventsUpdated": "2026-11-28",
+    "eventsNote": "Fra Herr Nilsens billettside hos TicketCo (alle tre sider av programmet).",
+    "eventsUpdated": "2026-11-30",
     "note": "Klubbens egen nettside kunne ikke leses. Beskrivelsen er fra VisitOslo og Wikipedia. Åpningstider og telefon er ikke bekreftet, og står derfor ikke på kortet."
   },
   {
@@ -621,6 +1359,10 @@
         ]
       },
       {
+        "date": "2026-12-04",
+        "title": "Fakethias"
+      },
+      {
         "date": "2026-12-05",
         "time": "19:00",
         "title": "Vepsestikk"
@@ -645,6 +1387,10 @@
         "title": "Elias Akselsen"
       },
       {
+        "date": "2026-12-12",
+        "title": "ULD etterfest 2026"
+      },
+      {
         "date": "2026-12-19",
         "time": "23:00",
         "title": "Prof. Stranger & Posner"
@@ -657,14 +1403,42 @@
       {
         "date": "2027-02-04",
         "title": "Scientist"
+      },
+      {
+        "date": "2027-02-11",
+        "title": "Marianne Engebretsen"
+      },
+      {
+        "date": "2027-02-12",
+        "title": "RIVER (SWE)"
+      },
+      {
+        "date": "2027-03-06",
+        "title": "Fanny Avonne"
+      },
+      {
+        "date": "2027-03-08",
+        "title": "Emei"
+      },
+      {
+        "date": "2027-04-07",
+        "title": "Ye Vagabonds"
+      },
+      {
+        "date": "2027-04-08",
+        "title": "Florrie"
+      },
+      {
+        "date": "2027-05-22",
+        "title": "Codeine"
       }
     ],
     "eventsMore": {
       "text": "Hele programmet",
       "url": "https://www.blaaoslo.no/"
     },
-    "eventsNote": "Blås egen side viste ikke programmet. Listen er satt sammen fra Ticketmaster, Songkick, Jambase og Bandsintown, og er ikke nødvendigvis komplett.",
-    "eventsUpdated": "2026-11-28",
+    "eventsNote": "Blås egen side kunne ikke leses. Listen er satt sammen fra Songkick og tidligere innhentede data (Ticketmaster, Jambase, Bandsintown), og er ikke nødvendigvis komplett.",
+    "eventsUpdated": "2026-11-30",
     "note": "Nettsiden oppgir ikke telefon eller e-post på forsiden. Se kontaktsiden: blaaoslo.no/kontakt-oss."
   },
   {
@@ -692,13 +1466,10 @@
     "webLabel": "cosmopolite.no",
     "events": [
       {
-        "date": "2026-11-29",
-        "title": "Stacey Kent"
-      },
-      {
         "date": "2026-12-06",
         "time": "12:00",
-        "title": "CosmopoLITEN: Du og jeg og vi 2-3-4 (for barn)"
+        "title": "CosmopoLITEN: Du og jeg og vi 2-3-4 (for barn)",
+        "url": "https://cosmopolite.no/en/program/cosmopolite/2026/desember/cosmopoliten-du-og-jeg-og-vi-2-3-4"
       },
       {
         "date": "2026-12-06",
@@ -743,18 +1514,18 @@
       },
       {
         "date": "2026-12-16",
-        "title": "Vokalgruppen Host – Julileumskonsert",
-        "genres": [
-          "Pop",
-          "Jul"
-        ]
-      },
-      {
-        "date": "2026-12-16",
         "time": "21:00",
         "title": "Verdens beste show 3",
         "genres": [
           "Humor"
+        ]
+      },
+      {
+        "date": "2026-12-16",
+        "title": "Vokalgruppen Host – Julileumskonsert",
+        "genres": [
+          "Pop",
+          "Jul"
         ]
       },
       {
@@ -792,7 +1563,25 @@
       },
       {
         "date": "2027-01-21",
-        "title": "Djangofestivalen 2027 (21.–23. januar)"
+        "time": "20:00",
+        "title": "Djangofestivalen 2027: Hot Club de Norvège m/ Ola Kvernberg + Adrien Moignard Gipsy 4tet",
+        "url": "https://www.visitoslo.com/event/djangofestival-2027-cosmopolite"
+      },
+      {
+        "date": "2027-01-22",
+        "time": "20:00",
+        "title": "Djangofestivalen 2027: Gustav Skaaret & Renaud Crols Quintet + Rocky Gresset Trio m/ Ola Kvernberg",
+        "url": "https://www.visitoslo.com/event/djangofestival-2027-cosmopolite"
+      },
+      {
+        "date": "2027-01-23",
+        "time": "20:00",
+        "title": "Djangofestivalen 2027: Dario Napoli Quartet feat. Baiju Bhatt + Ola Kvernberg Gipsy Ensemble",
+        "url": "https://www.visitoslo.com/event/djangofestival-2027-cosmopolite"
+      },
+      {
+        "date": "2027-03-04",
+        "title": "Madison McFerrin"
       },
       {
         "date": "2027-03-18",
@@ -801,14 +1590,18 @@
       {
         "date": "2027-04-02",
         "title": "MARIAM: Amadou & Mariam"
+      },
+      {
+        "date": "2027-04-21",
+        "title": "Hang Massive"
       }
     ],
     "eventsMore": {
       "text": "Hele programmet",
       "url": "https://cosmopolite.no/program"
     },
-    "eventsNote": "Cosmopolites egen side kunne ikke leses direkte. Listen er satt sammen fra programsiden slik søkemotoren viser den, Songkick, VisitOslo, Hva skjer i Oslo og Teaterfabrikken. Sjanger er Cosmopolites egne tagger.",
-    "eventsUpdated": "2026-11-28"
+    "eventsNote": "Cosmopolites programside kunne ikke leses direkte. Listen er satt sammen fra Cosmopolites enkeltsider, Songkick, VisitOslo og tidligere innhentede data. Sjanger er Cosmopolites egne tagger der de er kjent. Listen er ikke nødvendigvis komplett.",
+    "eventsUpdated": "2026-11-30"
   },
   {
     "id": "det-andre-teatret",
@@ -836,46 +1629,131 @@
     "webLabel": "detandreteatret.no",
     "events": [
       {
-        "date": "2026-11-28",
-        "time": "13:00",
-        "title": "Fantasikontoret",
-        "url": "https://detandreteatret.no/forestillinger/fantasikontoret?spilletid=181918"
-      },
-      {
-        "date": "2026-11-28",
-        "time": "19:00",
-        "title": "Jævla klassiker",
-        "url": "https://detandreteatret.no/forestillinger/jævla-klassiker?spilletid=183660"
-      },
-      {
-        "date": "2026-11-28",
-        "time": "22:00",
-        "title": "Olli Wermskogs Improvors",
-        "url": "https://detandreteatret.no/forestillinger/olli-wermskogs-improvors?spilletid=181302"
-      },
-      {
         "date": "2026-12-02",
         "time": "19:30",
         "title": "Maestro Impro",
+        "place": "Hovedscenen",
         "url": "https://detandreteatret.no/forestillinger/maestro-impro?spilletid=178643"
       },
       {
         "date": "2026-12-03",
         "time": "19:00",
         "title": "Tre nøtter til HVEM?!",
+        "place": "Hovedscenen",
         "url": "https://detandreteatret.no/forestillinger/tre-nøtter-til-who?spilletid=194212"
       },
       {
         "date": "2026-12-04",
         "time": "19:00",
         "title": "Tre nøtter til HVEM?! (premiere)",
+        "place": "Hovedscenen",
         "url": "https://detandreteatret.no/forestillinger/tre-nøtter-til-who?spilletid=184445"
       },
       {
         "date": "2026-12-04",
         "time": "21:00",
         "title": "Juleimpro",
+        "place": "Hovedscenen",
         "url": "https://detandreteatret.no/forestillinger/late-night-juleimpro?spilletid=185427"
+      },
+      {
+        "date": "2026-12-05",
+        "time": "13:00",
+        "title": "Ønskelista",
+        "place": "Hovedscenen",
+        "url": "https://detandreteatret.no/forestillinger/ønskelista?spilletid=185163"
+      },
+      {
+        "date": "2026-12-05",
+        "time": "19:00",
+        "title": "Tre nøtter til HVEM?!",
+        "place": "Hovedscenen",
+        "url": "https://detandreteatret.no/forestillinger/tre-nøtter-til-who?spilletid=184988"
+      },
+      {
+        "date": "2026-12-05",
+        "time": "21:00",
+        "title": "Juleimpro",
+        "place": "Hovedscenen",
+        "url": "https://detandreteatret.no/forestillinger/late-night-juleimpro?spilletid=185428"
+      },
+      {
+        "date": "2026-12-08",
+        "title": "Tre nøtter til HVEM?!",
+        "place": "Hovedscenen",
+        "url": "https://detandreteatret.no/forestillinger/tre-nøtter-til-who?spilletid=184989"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Tre nøtter til HVEM?!",
+        "place": "Hovedscenen",
+        "url": "https://detandreteatret.no/forestillinger/tre-nøtter-til-who?spilletid=184990"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Tre nøtter til HVEM?!",
+        "place": "Hovedscenen",
+        "url": "https://detandreteatret.no/forestillinger/tre-nøtter-til-who?spilletid=184992"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Tre nøtter til HVEM?!",
+        "place": "Hovedscenen",
+        "url": "https://detandreteatret.no/forestillinger/tre-nøtter-til-who?spilletid=184993"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Tre nøtter til HVEM?!",
+        "place": "Hovedscenen",
+        "url": "https://detandreteatret.no/forestillinger/tre-nøtter-til-who?spilletid=184994"
+      },
+      {
+        "date": "2026-12-12",
+        "title": "Tre nøtter til HVEM?!",
+        "place": "Hovedscenen",
+        "url": "https://detandreteatret.no/forestillinger/tre-nøtter-til-who?spilletid=184995"
+      },
+      {
+        "date": "2026-12-15",
+        "title": "Tre nøtter til HVEM?!",
+        "place": "Hovedscenen",
+        "url": "https://detandreteatret.no/forestillinger/tre-nøtter-til-who?spilletid=184996"
+      },
+      {
+        "date": "2026-12-16",
+        "title": "Tre nøtter til HVEM?!",
+        "place": "Hovedscenen",
+        "url": "https://detandreteatret.no/forestillinger/tre-nøtter-til-who?spilletid=194121"
+      },
+      {
+        "date": "2026-12-16",
+        "title": "Tre nøtter til HVEM?!",
+        "place": "Hovedscenen",
+        "url": "https://detandreteatret.no/forestillinger/tre-nøtter-til-who?spilletid=184997"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "Tre nøtter til HVEM?!",
+        "place": "Hovedscenen",
+        "url": "https://detandreteatret.no/forestillinger/tre-nøtter-til-who?spilletid=184998"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "Tre nøtter til HVEM?!",
+        "place": "Hovedscenen",
+        "url": "https://detandreteatret.no/forestillinger/tre-nøtter-til-who?spilletid=184999"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Tre nøtter til HVEM?!",
+        "place": "Hovedscenen",
+        "url": "https://detandreteatret.no/forestillinger/tre-nøtter-til-who?spilletid=185000"
+      },
+      {
+        "date": "2026-12-19",
+        "title": "Tre nøtter til HVEM?!",
+        "place": "Hovedscenen",
+        "url": "https://detandreteatret.no/forestillinger/tre-nøtter-til-who?spilletid=185001"
       },
       {
         "date": "2027-01-12",
@@ -894,8 +1772,8 @@
       "text": "Hele programmet",
       "url": "https://detandreteatret.no/program"
     },
-    "eventsNote": "Fra teatrets egen nettside.",
-    "eventsUpdated": "2026-11-28",
+    "eventsNote": "Fra teatrets forside og forestillingssiden for Tre nøtter til HVEM?! (programsiden kunne ikke hentes denne gangen). Januar-forestillingene er videreført fra forrige oppdatering. Listen er trolig ufullstendig, særlig etter 5. desember.",
+    "eventsUpdated": "2026-11-30",
     "note": "Teatret driver med impro, ikke standup."
   },
   {
@@ -924,30 +1802,6 @@
     "webLabel": "latter.no",
     "events": [
       {
-        "date": "2026-11-28",
-        "time": "17:00",
-        "title": "Finn tre feil",
-        "url": "https://latter.no/forestillinger/finn-tre-feil?date=2026-11-28&locationId=2650"
-      },
-      {
-        "date": "2026-11-28",
-        "time": "18:30",
-        "title": "Alle gode ting er tre",
-        "url": "https://latter.no/forestillinger/alle-gode-ting-er-tre?date=2026-11-28&locationId=2650"
-      },
-      {
-        "date": "2026-11-28",
-        "time": "19:00",
-        "title": "Finn tre feil (utsolgt)",
-        "url": "https://latter.no/forestillinger/finn-tre-feil?date=2026-11-28&locationId=2650"
-      },
-      {
-        "date": "2026-11-28",
-        "time": "20:30",
-        "title": "Standup på Latter (utsolgt)",
-        "url": "https://latter.no/forestillinger/stand-up-på-klubbscenen-3?date=2026-11-28&locationId=2650"
-      },
-      {
         "date": "2026-12-06",
         "title": "Jula er nær – en julekonsert",
         "url": "https://latter.no/forestillinger/jula-er-nær-en-julekonsert?date=2026-12-06"
@@ -959,12 +1813,12 @@
       },
       {
         "date": "2027-01-21",
-        "title": "Verdens beste jenter (fra 21. januar)",
+        "title": "Verdens beste jenter (21. januar–13. mai)",
         "url": "https://latter.no/forestillinger/verdens-beste-jenter"
       },
       {
         "date": "2027-01-28",
-        "title": "Fire bokstaver",
+        "title": "Fire bokstaver (28. januar–13. februar)",
         "url": "https://latter.no/forestillinger/fire-bokstaver?date=2027-01-28"
       },
       {
@@ -974,8 +1828,13 @@
       },
       {
         "date": "2027-02-04",
-        "title": "BitterSweet",
+        "title": "BitterSweet (4.–6. februar)",
         "url": "https://latter.no/forestillinger/bitter-sweet?date=2027-02-04"
+      },
+      {
+        "date": "2027-02-11",
+        "title": "Kvinneguiden – Bjørn-Henning Ødegaard prøver å forstå (11. februar–13. mars)",
+        "url": "https://latter.no/forestillinger/kvinneguiden-bjørn-henning-prøver-å-forstå?date=2027-02-11"
       },
       {
         "date": "2027-02-16",
@@ -986,14 +1845,44 @@
         "date": "2027-02-17",
         "title": "Patrick Spicer – EU Tour 2027",
         "url": "https://latter.no/forestillinger/patrick-spicer-eu-tour-2027?date=2027-02-17"
+      },
+      {
+        "date": "2027-03-04",
+        "title": "Verdens verste menneske? (4. mars–3. april)",
+        "url": "https://latter.no/forestillinger/verdens-verste-menneske?date=2027-03-04"
+      },
+      {
+        "date": "2027-04-14",
+        "title": "Nour El Refai – Glows in the dark",
+        "url": "https://latter.no/forestillinger/glows-in-the-dark?date=2027-04-14"
+      },
+      {
+        "date": "2027-04-28",
+        "title": "Andrew Ryan – Live in Europe",
+        "url": "https://latter.no/forestillinger/live-in-europe?date=2027-04-28"
+      },
+      {
+        "date": "2027-09-02",
+        "title": "Short King (2.–11. september)",
+        "url": "https://latter.no/forestillinger/short-king?date=2027-09-02"
+      },
+      {
+        "date": "2027-10-13",
+        "title": "Ross Noble – Cranium of Curiosities",
+        "url": "https://latter.no/forestillinger/cranium-of-curiosities?date=2027-10-13"
+      },
+      {
+        "date": "2028-06-07",
+        "title": "Heino Hansen – De kalder mig Heino",
+        "url": "https://latter.no/forestillinger/heino-hansen-de-kalder-mig-heino?date=2028-06-07"
       }
     ],
     "eventsMore": {
       "text": "Hele programmet",
       "url": "https://www.latter.no/"
     },
-    "eventsNote": "Fra Latters egen nettside. Forestillinger med lang spilleperiode står med første dato. Forestillinger som allerede går (som Lykkelig deprimert og Dr. Bergland) er ikke med.",
-    "eventsUpdated": "2026-11-28"
+    "eventsNote": "Fra Latters programside (latter.no/forestillinger). Forestillinger med lang spilleperiode står med første dato. Forestillinger som allerede går (Julelatter 2026, Finn tre feil, Alle gode ting er tre, Henrik & Jørgen-showet, Lykkelig deprimert, Dr. Bergland, Standup på Latter og vinkurs) er ikke med. Klokkeslett vises ikke på oversikten.",
+    "eventsUpdated": "2026-11-30"
   },
   {
     "id": "kulturkirken-jakob",
@@ -1021,34 +1910,6 @@
     "web": "https://www.jakob.no/",
     "webLabel": "jakob.no",
     "events": [
-      {
-        "date": "2026-11-28",
-        "time": "20:00",
-        "title": "Gjermund Larsen Trio: Christmas Sessions",
-        "url": "https://www.jakob.no/program/gjermund-larsen-trio-christmas-sessions-1",
-        "genres": [
-          "Folk",
-          "Jul"
-        ]
-      },
-      {
-        "date": "2026-11-29",
-        "time": "13:00",
-        "title": "Familiejulekonsert med Sarah Camille",
-        "url": "https://www.jakob.no/program/familiejulekonsert-med-sarah-camille",
-        "genres": [
-          "Jul"
-        ]
-      },
-      {
-        "date": "2026-11-29",
-        "time": "20:00",
-        "title": "Julesalmemesse",
-        "url": "https://www.jakob.no/program/julesalmemesse-7",
-        "genres": [
-          "Jul"
-        ]
-      },
       {
         "date": "2026-11-30",
         "time": "20:00",
@@ -1148,14 +2009,32 @@
         "genres": [
           "Jul"
         ]
+      },
+      {
+        "date": "2026-12-15",
+        "time": "19:00",
+        "title": "Natt i Betlehem – Solveig Slettahjell og KORK (utsolgt)",
+        "url": "https://www.jakob.no/program/natt-i-betlehem-solveig-slettahjell-og-kork-1",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "time": "21:30",
+        "title": "Iver Kleive: Hyrdenes tilbedelse",
+        "url": "https://www.jakob.no/program/iver-kleive-hyrdenes-tilbedelse-5",
+        "genres": [
+          "Jul"
+        ]
       }
     ],
     "eventsMore": {
       "text": "Hele programmet",
       "url": "https://www.jakob.no/program"
     },
-    "eventsNote": "Fra Kulturkirken Jakobs egen programside. Sjanger er satt ut fra arrangementenes beskrivelser.",
-    "eventsUpdated": "2026-11-28"
+    "eventsNote": "Fra Kulturkirken Jakobs programside (første side, til 12. desember) og enkeltsider for arrangementene 15. og 20. desember. Natt i desember (13. desember) er videreført fra forrige oppdatering. Senere arrangementer kan mangle.",
+    "eventsUpdated": "2026-11-30"
   },
   {
     "id": "oslo-spektrum",
@@ -1183,9 +2062,24 @@
     "webLabel": "oslospektrum.no",
     "events": [
       {
-        "date": "2026-11-28",
-        "title": "Lars Winnerbäck",
-        "url": "https://oslospektrum.no/arrangementer/lars-winnerback-2/"
+        "date": "2026-12-05",
+        "title": "Julestemning med Lise Davidsen",
+        "url": "https://oslospektrum.no/arrangementer/julestemning-med-lise-davidsen/",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-06",
+        "time": "14:00",
+        "title": "Emma",
+        "url": "https://oslospektrum.no/arrangementer/emma/"
+      },
+      {
+        "date": "2026-12-06",
+        "time": "18:00",
+        "title": "Emma (utsolgt)",
+        "url": "https://oslospektrum.no/arrangementer/emma/"
       },
       {
         "date": "2026-12-11",
@@ -1196,9 +2090,38 @@
         ]
       },
       {
+        "date": "2026-12-13",
+        "title": "Secret Garden – Sacred Night",
+        "url": "https://oslospektrum.no/arrangementer/secret-garden-sacred-night/",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
         "date": "2026-12-15",
         "title": "Helene Bøksle og Sølvguttene",
-        "url": "https://oslospektrum.no/arrangementer/helene-boksle-og-solvguttene/"
+        "url": "https://oslospektrum.no/arrangementer/helene-boksle-og-solvguttene/",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-16",
+        "title": "Kurt Nilsen – julekonsert (16. og 17. desember)",
+        "url": "https://oslospektrum.no/arrangementer/kurt-nilsen-julekonsert-2026/",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Putti Plutti Pott og Julenissens skjegg (18.–20. desember)",
+        "url": "https://oslospektrum.no/arrangementer/putti-plutti-pott-og-julenissens-skjegg/"
+      },
+      {
+        "date": "2027-01-22",
+        "title": "Delara (utsolgt)",
+        "url": "https://oslospektrum.no/arrangementer/delara/"
       },
       {
         "date": "2027-01-30",
@@ -1207,18 +2130,38 @@
       },
       {
         "date": "2027-02-06",
-        "title": "Roc Boyz",
+        "title": "Roc Boyz (utsolgt)",
         "url": "https://oslospektrum.no/arrangementer/roc-boyz/"
       },
       {
+        "date": "2027-02-27",
+        "title": "oskar med k",
+        "url": "https://oslospektrum.no/arrangementer/oskar-med-k/"
+      },
+      {
+        "date": "2027-03-04",
+        "title": "Outlander in Concert – Echoes Through the Highlands",
+        "url": "https://oslospektrum.no/arrangementer/outlander-in-concert-echoes-of-the-highlands/"
+      },
+      {
         "date": "2027-03-06",
-        "title": "Tobias Sten",
+        "title": "Tobias Sten (utsolgt)",
         "url": "https://oslospektrum.no/arrangementer/tobias-sten-2/"
       },
       {
         "date": "2027-03-12",
         "title": "Soppgirobygget",
         "url": "https://oslospektrum.no/arrangementer/soppgirobygget/"
+      },
+      {
+        "date": "2027-03-13",
+        "title": "Manowar",
+        "url": "https://oslospektrum.no/arrangementer/manowar/"
+      },
+      {
+        "date": "2027-03-16",
+        "title": "James Blunt",
+        "url": "https://oslospektrum.no/arrangementer/james-blunt/"
       },
       {
         "date": "2027-03-20",
@@ -1231,9 +2174,19 @@
         "url": "https://oslospektrum.no/arrangementer/brandi-carlile/"
       },
       {
+        "date": "2027-03-28",
+        "title": "Megadeth – Breakout: Hibernation of the Nations Europe Tour 2027",
+        "url": "https://oslospektrum.no/arrangementer/megadeth-breakout-hibernation-of-the-nations-europe-tour-2027/"
+      },
+      {
         "date": "2027-04-03",
         "title": "Honningbarna",
         "url": "https://oslospektrum.no/arrangementer/honningbarna/"
+      },
+      {
+        "date": "2027-04-09",
+        "title": "Lind, Nilsen, Fuentes, Holm (9. og 10. april)",
+        "url": "https://oslospektrum.no/arrangementer/lind-nilsen-fuentes-holm/"
       },
       {
         "date": "2027-04-17",
@@ -1244,6 +2197,24 @@
         "date": "2027-04-23",
         "title": "Simple Minds",
         "url": "https://oslospektrum.no/arrangementer/simple-minds/"
+      },
+      {
+        "date": "2027-04-24",
+        "title": "The World of Hans Zimmer – A New Dimension (utsolgt)",
+        "url": "https://oslospektrum.no/arrangementer/the-world-of-hans-zimmer-a-new-dimension/"
+      },
+      {
+        "date": "2027-04-29",
+        "title": "In Flames + Trivium",
+        "url": "https://oslospektrum.no/arrangementer/in-flames-special-guest-trivium/"
+      },
+      {
+        "date": "2027-05-02",
+        "title": "Bill Bailey: Vaudevillean",
+        "url": "https://oslospektrum.no/arrangementer/bill-bailey-vaudevillean/",
+        "genres": [
+          "Humor"
+        ]
       },
       {
         "date": "2027-05-03",
@@ -1261,17 +2232,67 @@
         "url": "https://oslospektrum.no/arrangementer/jorja-smith/"
       },
       {
+        "date": "2027-06-09",
+        "title": "André Rieu",
+        "url": "https://oslospektrum.no/arrangementer/andre-rieu-2/"
+      },
+      {
+        "date": "2027-06-19",
+        "title": "The Send",
+        "url": "https://oslospektrum.no/arrangementer/the-send/"
+      },
+      {
+        "date": "2027-07-28",
+        "title": "Santana – Planet of Free Will Global Tour 2027",
+        "url": "https://oslospektrum.no/arrangementer/santana-planet-of-free-will-global-tour-2027/"
+      },
+      {
+        "date": "2027-09-10",
+        "title": "Ronan Keating – «Just Getting Started» World Tour",
+        "url": "https://oslospektrum.no/arrangementer/ronan-keating/"
+      },
+      {
         "date": "2027-10-02",
         "title": "Matoma presents: Timeless",
         "url": "https://oslospektrum.no/arrangementer/matoma-presents-timeless/"
+      },
+      {
+        "date": "2027-10-06",
+        "title": "Till Lindemann",
+        "url": "https://oslospektrum.no/arrangementer/till-lindemann/"
+      },
+      {
+        "date": "2027-10-14",
+        "title": "Within Temptation: Through Fire & Ashes Tour 2027",
+        "url": "https://oslospektrum.no/arrangementer/within-temptation-through-fire-ashes-tour-2027/"
+      },
+      {
+        "date": "2027-11-11",
+        "title": "Cezinando",
+        "url": "https://oslospektrum.no/arrangementer/cezinando/"
+      },
+      {
+        "date": "2027-11-13",
+        "title": "Hagle",
+        "url": "https://oslospektrum.no/arrangementer/hagle/"
+      },
+      {
+        "date": "2027-12-14",
+        "title": "Powerwolf",
+        "url": "https://oslospektrum.no/arrangementer/powerwolf/"
+      },
+      {
+        "date": "2028-04-29",
+        "title": "Hanna & Lone: SPEKTRUM? Samma det vel!",
+        "url": "https://oslospektrum.no/arrangementer/hanna-lone-spektrum-samma-det-vel/"
       }
     ],
     "eventsMore": {
       "text": "Alle arrangementer",
       "url": "https://oslospektrum.no/arrangementer/"
     },
-    "eventsNote": "Fra Oslo Spektrums egen arrangementsside, som ikke oppgir klokkeslett. In Flames, Within Temptation og Santana står der uten fullstendig dato og er ikke tatt med.",
-    "eventsUpdated": "2026-11-28"
+    "eventsNote": "Fra Oslo Spektrums egen arrangementsliste (forsiden), som stort sett ikke oppgir klokkeslett. Konferanse og håndball-NM er utelatt, og Karpe (august 2028, uten dato) er ikke tatt med.",
+    "eventsUpdated": "2026-11-30"
   },
   {
     "id": "fore",
@@ -1333,16 +2354,14 @@
     "webLabel": "vulkanarena.no",
     "events": [
       {
-        "date": "2026-11-28",
-        "title": "The Hardkiss"
-      },
-      {
         "date": "2026-12-04",
-        "title": "Kristi Brud"
+        "title": "Kristi Brud",
+        "url": "https://www.songkick.com/concerts/43382486-kristi-brud-at-vulkan-arena"
       },
       {
         "date": "2026-12-05",
-        "title": "Paul Oakenfold"
+        "title": "Paul Oakenfold",
+        "url": "https://www.songkick.com/concerts/43447219-paul-oakenfold-at-vulkan-arena"
       },
       {
         "date": "2026-12-11",
@@ -1351,15 +2370,112 @@
       },
       {
         "date": "2026-12-18",
-        "title": "Death By Unga Bunga"
+        "title": "Death By Unga Bunga",
+        "url": "https://www.songkick.com/concerts/43414449-death-by-unga-bunga-at-vulkan-arena"
+      },
+      {
+        "date": "2027-01-08",
+        "title": "Runway Rock Fest 2027 (Eclipse, Chez Kane)",
+        "url": "https://www.songkick.com/festivals/3798972-runway-rock-fest/id/43479159-runway-rock-fest-2027",
+        "genres": [
+          "Rock"
+        ]
+      },
+      {
+        "date": "2027-01-09",
+        "title": "Žemaitukai",
+        "url": "https://www.songkick.com/concerts/43401055-zemaitukai-at-vulkan-arena"
+      },
+      {
+        "date": "2027-01-15",
+        "title": "Hjerteslag",
+        "url": "https://www.songkick.com/concerts/43454119-hjerteslag-at-vulkan-arena"
+      },
+      {
+        "date": "2027-01-23",
+        "title": "Moyka",
+        "url": "https://www.songkick.com/concerts/43467553-moyka-at-vulkan-arena"
+      },
+      {
+        "date": "2027-01-29",
+        "title": "Nifra og Rocketman",
+        "url": "https://www.songkick.com/concerts/43502401-nifra-at-vulkan-arena"
+      },
+      {
+        "date": "2027-02-04",
+        "title": "Geoff Tate",
+        "url": "https://www.songkick.com/concerts/43386758-geoff-tate-at-vulkan-arena"
+      },
+      {
+        "date": "2027-02-05",
+        "title": "Almost Monday",
+        "url": "https://www.songkick.com/concerts/43413413-almost-monday-at-vulkan-arena"
+      },
+      {
+        "date": "2027-02-18",
+        "title": "U.D.O.",
+        "url": "https://www.songkick.com/concerts/43183552-udo-at-vulkan-arena"
+      },
+      {
+        "date": "2027-02-26",
+        "title": "Bargee",
+        "url": "https://www.songkick.com/concerts/43484045-bargee-at-vulkan-arena"
+      },
+      {
+        "date": "2027-03-05",
+        "title": "Kid Francescoli",
+        "url": "https://www.songkick.com/concerts/43263267-kid-francescoli-at-vulkan-arena"
+      },
+      {
+        "date": "2027-03-07",
+        "title": "Kula Shaker",
+        "url": "https://www.songkick.com/concerts/43462763-kula-shaker-at-vulkan-arena"
+      },
+      {
+        "date": "2027-03-13",
+        "title": "KØBER",
+        "url": "https://www.songkick.com/concerts/43516908-kober-at-vulkan-arena"
+      },
+      {
+        "date": "2027-03-16",
+        "title": "Delta Goodrem",
+        "url": "https://www.songkick.com/concerts/43332448-delta-goodrem-at-vulkan-arena"
+      },
+      {
+        "date": "2027-03-29",
+        "title": "Alexandra Kay",
+        "url": "https://www.songkick.com/concerts/43299686-alexandra-kay-at-vulkan-arena"
+      },
+      {
+        "date": "2027-04-09",
+        "title": "Shrek Rave",
+        "url": "https://www.songkick.com/concerts/43455724-shrek-rave-at-vulkan-arena",
+        "genres": [
+          "Elektronisk"
+        ]
+      },
+      {
+        "date": "2027-04-14",
+        "title": "Moonspell, Iotunn og Todomal",
+        "url": "https://www.songkick.com/concerts/43449154-moonspell-at-vulkan-arena"
+      },
+      {
+        "date": "2027-05-27",
+        "title": "Tyler Hilton",
+        "url": "https://www.songkick.com/concerts/43442479-tyler-hilton-at-vulkan-arena"
+      },
+      {
+        "date": "2027-06-04",
+        "title": "Crush 40",
+        "url": "https://www.songkick.com/concerts/43403847-crush-40-at-vulkan-arena"
       }
     ],
     "eventsMore": {
       "text": "Hele programmet",
       "url": "https://vulkanarena.no/program"
     },
-    "eventsNote": "Vulkan Arenas egen programside viste ikke datoer. Dette er de fem neste av 26 kommende konserter ifølge Songkick.",
-    "eventsUpdated": "2026-11-28",
+    "eventsNote": "Hentet fra Songkicks kalender for Vulkan Arena (vulkanarena.no/program kunne ikke hentes). Avlyste konserter er utelatt. Listen er ikke nødvendigvis komplett.",
+    "eventsUpdated": "2026-11-30",
     "note": "VisitOslo oppgir adressen Maridalsveien 13 B. Adressen over er fra Vulkan Arenas egen nettside."
   },
   {
@@ -1424,35 +2540,6 @@
     "webLabel": "operaen.no",
     "events": [
       {
-        "date": "2026-11-28",
-        "time": "18:00",
-        "title": "Nøtteknekkeren",
-        "url": "https://www.operaen.no/en/Productions/the-nutcracker-ballet/",
-        "genres": [
-          "Ballett",
-          "Jul"
-        ]
-      },
-      {
-        "date": "2026-11-29",
-        "time": "18:30",
-        "title": "Sámi juovllat – Kajsa Balto og Frode Fjellheim (utsolgt)",
-        "url": "https://www.operaen.no/en/Productions/samisk-jul-med-kajsa-balto-og-frode-fjellheim/",
-        "genres": [
-          "Jul"
-        ],
-        "place": "Annen scene"
-      },
-      {
-        "date": "2026-11-29",
-        "time": "19:00",
-        "title": "Geneva Camerata: Dance of the Sun",
-        "url": "https://www.operaen.no/en/Productions/geneva-camerata-dance-of-the-sun-concert/",
-        "genres": [
-          "Klassisk"
-        ]
-      },
-      {
         "date": "2026-11-30",
         "time": "19:00",
         "title": "Orfeus i underverdenen",
@@ -1474,7 +2561,7 @@
       {
         "date": "2026-12-03",
         "time": "19:00",
-        "title": "Orfeus i underverdenen",
+        "title": "Orfeus i underverdenen (utsolgt)",
         "url": "https://www.operaen.no/en/Productions/orpheus-in-the-underworld-opera/",
         "genres": [
           "Opera"
@@ -1484,38 +2571,186 @@
         "date": "2026-12-04",
         "time": "18:30",
         "title": "På tå hev",
+        "place": "Annen scene",
         "url": "https://www.operaen.no/en/Productions/pa-ta-hev-ballet/",
         "genres": [
           "Ballett"
-        ],
-        "place": "Annen scene"
+        ]
       },
       {
         "date": "2026-12-05",
         "time": "14:00",
         "title": "På tå hev",
+        "place": "Annen scene",
         "url": "https://www.operaen.no/en/Productions/pa-ta-hev-ballet/",
         "genres": [
           "Ballett"
-        ],
-        "place": "Annen scene"
+        ]
+      },
+      {
+        "date": "2026-12-05",
+        "time": "17:00",
+        "title": "På tå hev",
+        "place": "Annen scene",
+        "url": "https://www.operaen.no/en/Productions/pa-ta-hev-ballet/",
+        "genres": [
+          "Ballett"
+        ]
       },
       {
         "date": "2026-12-07",
         "time": "20:00",
         "title": "Unge operasangere feirer jul",
+        "place": "Trefoldighetskirken",
         "url": "https://www.operaen.no/en/Productions/Young-Opera-Singers-Celebrate-Christmas-concert/",
         "genres": [
           "Opera",
           "Jul"
-        ],
-        "place": "Trefoldighetskirken"
+        ]
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-16",
+        "time": "18:00",
+        "title": "Light a candle!",
+        "place": "Trefoldighetskirken",
+        "url": "https://www.operaen.no/en/Productions/light-a-candle-concert/"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "18:00",
+        "title": "Gerald Finley i Operaen",
+        "url": "https://billett.operaen.no/en/buyingflow/tickets/45861/93373/"
+      },
+      {
+        "date": "2026-12-20",
+        "time": "16:30",
+        "title": "Ina Wroldsen – The Business of Christmas 2026 (utsolgt)",
+        "url": "https://www.operaen.no/en/Productions/ina-wroldsen---the-business-of-christmas-2026-concert/",
+        "genres": [
+          "Jul"
+        ]
+      },
+      {
+        "date": "2026-12-29",
+        "time": "18:00",
+        "title": "La bohème (utsolgt)",
+        "url": "https://www.operaen.no/en/Productions/la-boheme-opera/",
+        "genres": [
+          "Opera"
+        ]
+      },
+      {
+        "date": "2027-01-07",
+        "time": "18:00",
+        "title": "Dissimilis: You and Me and Life",
+        "place": "Annen scene",
+        "url": "https://billett.operaen.no/en/buyingflow/tickets/45840/93368/"
+      },
+      {
+        "date": "2027-01-08",
+        "time": "18:00",
+        "title": "Dissimilis: You and Me and Life",
+        "place": "Annen scene",
+        "url": "https://billett.operaen.no/en/buyingflow/tickets/45840/93370/"
+      },
+      {
+        "date": "2027-01-10",
+        "time": "18:00",
+        "title": "Ragnhild Hemsing: VETRA",
+        "url": "https://billett.operaen.no/en/buyingflow/tickets/45854/93360/"
+      },
+      {
+        "date": "2027-01-17",
+        "time": "17:30",
+        "title": "Olafur Arnalds: Falling Apart Together (utsolgt)",
+        "url": "https://www.operaen.no/en/Productions/olafur-arnalds-falling-apart-together-concert/"
+      },
+      {
+        "date": "2027-01-22",
         "time": "19:00",
-        "title": "Orfeus i underverdenen",
-        "url": "https://www.operaen.no/en/Productions/orpheus-in-the-underworld-opera/",
+        "title": "Das Rheingold",
+        "url": "https://billett.operaen.no/en/buyingflow/tickets/45789/93181/",
+        "genres": [
+          "Opera"
+        ]
+      },
+      {
+        "date": "2027-01-23",
+        "time": "14:00",
+        "title": "The Night Folk (utsolgt)",
+        "place": "Annen scene",
+        "url": "https://www.operaen.no/en/Productions/the-night-folk-opera/",
+        "genres": [
+          "Opera"
+        ]
+      },
+      {
+        "date": "2027-01-23",
+        "time": "18:00",
+        "title": "En kveld med Fazil Say",
+        "url": "https://billett.operaen.no/en/buyingflow/tickets/45863/93375/"
+      },
+      {
+        "date": "2027-01-24",
+        "time": "15:00",
+        "title": "Das Rheingold",
+        "url": "https://billett.operaen.no/en/buyingflow/tickets/45789/93180/",
+        "genres": [
+          "Opera"
+        ]
+      },
+      {
+        "date": "2027-01-25",
+        "time": "18:00",
+        "title": "The Night Folk",
+        "place": "Annen scene",
+        "url": "https://billett.operaen.no/en/buyingflow/tickets/45822/93311/",
+        "genres": [
+          "Opera"
+        ]
+      },
+      {
+        "date": "2027-01-28",
+        "time": "19:00",
+        "title": "Das Rheingold",
+        "url": "https://billett.operaen.no/en/buyingflow/tickets/45789/93183/",
+        "genres": [
+          "Opera"
+        ]
+      },
+      {
+        "date": "2027-01-29",
+        "time": "19:00",
+        "title": "Balanchine: Jewels",
+        "url": "https://billett.operaen.no/en/buyingflow/tickets/45793/93211/",
+        "genres": [
+          "Ballett"
+        ]
+      },
+      {
+        "date": "2027-01-30",
+        "time": "14:00",
+        "title": "The Night Folk",
+        "place": "Annen scene",
+        "url": "https://billett.operaen.no/en/buyingflow/tickets/45822/93314/",
+        "genres": [
+          "Opera"
+        ]
+      },
+      {
+        "date": "2027-01-30",
+        "time": "18:00",
+        "title": "Balanchine: Jewels",
+        "url": "https://billett.operaen.no/en/buyingflow/tickets/45793/93213/",
+        "genres": [
+          "Ballett"
+        ]
+      },
+      {
+        "date": "2027-01-31",
+        "time": "15:00",
+        "title": "Das Rheingold",
+        "url": "https://billett.operaen.no/en/buyingflow/tickets/45789/93184/",
         "genres": [
           "Opera"
         ]
@@ -1525,7 +2760,7 @@
       "text": "Hele programmet",
       "url": "https://www.operaen.no/en/program/"
     },
-    "eventsNote": "Fra Operaens egen programside. Utsolgte forestillinger av Nøtteknekkeren er bare tatt med én gang. Lenkene går til forestillingen, ikke den enkelte datoen.",
-    "eventsUpdated": "2026-11-28"
+    "eventsNote": "Fra Operaens egen programside (engelsk), tatt med til og med januar 2027. Utsolgte forestillinger som går flere ganger (Nøtteknekkeren, Orfeus, La bohème m.fl.) er bare tatt med én gang. Noen lenker går til billettkjøp for den enkelte datoen.",
+    "eventsUpdated": "2026-11-30"
   }
 ]
