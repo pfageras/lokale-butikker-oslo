@@ -1,0 +1,36 @@
+[
+  {
+    "id": "sabotage",
+    "name": "Sabotage",
+    "kind": "Restaurant",
+    "cat": "Restaurant",
+    "area": "Fredensborg",
+    "awning": [
+      "#6a3d9a",
+      "#ffffff",
+      "#6a3d9a"
+    ],
+    "wall": "#f1ecf5",
+    "motif": "dining",
+    "desc": "Tre kvinner, tre røtter, én restaurant: norsk enkelhet og natur, fransk teknikk og eleganse, polsk komfort og vertskap. Åpnet i midten av september 2026 i de gamle lokalene til Pjoltergeist og Hyde. Kjøkkensjef Sonja Kristensen, vinsjef Aurélie Taheri og daglig leder Joanna Maria Mann kommer alle fra Kontrast.",
+    "labels": [
+      "Bordbestilling"
+    ],
+    "tags": [
+      "Ny 2026",
+      "Sesongmeny",
+      "Fransk",
+      "Polsk",
+      "Norsk"
+    ],
+    "address": "Rosteds gate 15B, 0178 Oslo",
+    "phone": "456 55 816",
+    "email": "booking@restaurant-sabotage.no",
+    "hours": "Ons–lør 17:30–00:00, stengt søn–tir.",
+    "web": "https://restaurant-sabotage.no/",
+    "webLabel": "restaurant-sabotage.no",
+    "booking": "https://tabl.no/venues/sabotage",
+    "bookingLabel": "Bestill bord (TABL)",
+    "extra": "DN kalte Sabotage «årets viktigste nyåpning» i oktober 2026, og Aftenposten Vink har den på listen over årets beste nye spisesteder."
+  }
+]

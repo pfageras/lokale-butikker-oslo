@@ -84,5 +84,14 @@
         "url": "https://www.skiforeningen.no/"
       }
     }
+  },
+  {
+    "slug": "skal-proves",
+    "title": "Skal prøves",
+    "nav": "Skal prøves",
+    "lead": "Restauranter jeg har lyst til å prøve. Når de er testet, flyttes de til Restauranter.",
+    "item": "sted",
+    "accent": "#6a3d9a",
+    "accentDeep": "#432463"
   }
 ]
