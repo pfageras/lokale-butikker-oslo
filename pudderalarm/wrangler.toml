@@ -1,0 +1,26 @@
+name = "pudderalarm"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+
+# Hvert 10. minutt. Hver kjøring henter en liten bunke prognoser (gratisplanen
+# tillater 50 utgående kall per kjøring), vurderer varsler én gang i timen
+# og sender det som ligger i køen.
+[triggers]
+crons = ["*/10 * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "pudderalarm"
+database_id = "SETT-INN-ID-FRA-wrangler-d1-create"
+
+[vars]
+SITE_URL = "https://pudderalarm.SETT-INN.workers.dev"
+MET_USER_AGENT = "pudderalarm/1.0 SETT-INN-EPOST"
+EMAIL_FROM = "Pudderalarm <varsel@SETT-INN-DOMENE>"
+TELEGRAM_BOT = "SETT_INN_BOTNAVN"
+BATCH_SIZE = "10"
+SUBREQUEST_BUDGET = "45"
+USE_FNUGG = "true"
+
+# Hemmeligheter settes med `wrangler secret put`:
+# TELEGRAM_TOKEN, TELEGRAM_SECRET, RESEND_API_KEY, ADMIN_KEY
